@@ -1,0 +1,1601 @@
+Order ID,Order Date,Ship Date,Customer ID,Segment,Region,City,Category,Product,Quantity,Unit Price,Discount,Sales,Profit,Payment Mode
+ORD-10001,2024-01-01,2024-01-02,CUST-1008,Corporate,North,Chandigarh,Clothing,Denim Jeans,1,1499,0.05,1424.05,447.73,Card
+ORD-10002,2024-01-02,2024-01-03,CUST-1063,Corporate,East,Bhubaneswar,Clothing,Cotton T-Shirt,3,599,0,1797,757.02,UPI
+ORD-10003,2024-01-02,2024-01-08,CUST-1164,Consumer,East,Bhubaneswar,Office Supplies,Gel Pen Set,2,199,0.05,378.1,149.16,Cash on Delivery
+ORD-10004,2024-01-03,2024-01-06,CUST-1324,Home Office,West,Surat,Clothing,Formal Shirt,2,999,0,1998,758.84,UPI
+ORD-10005,2024-01-04,2024-01-09,CUST-1172,Home Office,West,Surat,Clothing,Running Shoes,3,2999,0.05,8547.15,1912.21,UPI
+ORD-10006,2024-01-04,2024-01-11,CUST-1291,Consumer,East,Kolkata,Office Supplies,Gel Pen Set,1,199,0.05,189.05,101.85,UPI
+ORD-10007,2024-01-06,2024-01-08,CUST-1123,Corporate,South,Chennai,Office Supplies,Notebook Pack,1,299,0.1,269.1,93.7,Card
+ORD-10008,2024-01-07,2024-01-10,CUST-1207,Consumer,West,Surat,Clothing,Hoodie,5,1299,0,6495,2120.65,UPI
+ORD-10009,2024-01-07,2024-01-13,CUST-1446,Corporate,North,Jaipur,Clothing,Running Shoes,2,2999,0.05,5698.1,1295.04,Card
+ORD-10010,2024-01-07,2024-01-09,CUST-1342,Consumer,East,Guwahati,Clothing,Cotton T-Shirt,2,599,0.05,1138.1,434.31,UPI
+ORD-10011,2024-01-07,2024-01-10,CUST-1031,Consumer,West,Pune,Furniture,Bean Bag,4,2499,0.05,9496.2,1484.06,Card
+ORD-10012,2024-01-08,2024-01-15,CUST-1089,Corporate,North,Chandigarh,Clothing,Hoodie,1,1299,0.1,1169.1,280.88,Cash on Delivery
+ORD-10013,2024-01-08,2024-01-10,CUST-1384,Consumer,East,Bhubaneswar,Office Supplies,Whiteboard,1,1199,0.05,1139.05,223.6,UPI
+ORD-10014,2024-01-09,2024-01-10,CUST-1377,Consumer,South,Kochi,Furniture,Shoe Rack,3,1899,0.1,5127.3,467.05,UPI
+ORD-10015,2024-01-10,2024-01-15,CUST-1250,Consumer,North,Jaipur,Furniture,Shoe Rack,1,1899,0,1899,311.98,UPI
+ORD-10016,2024-01-10,2024-01-12,CUST-1231,Corporate,South,Bengaluru,Electronics,Power Bank,1,1299,0.05,1234.05,235.93,UPI
+ORD-10017,2024-01-10,2024-01-15,CUST-1305,Home Office,East,Kolkata,Office Supplies,Whiteboard,2,1199,0,2398,618.63,UPI
+ORD-10018,2024-01-10,2024-01-17,CUST-1438,Home Office,North,Jaipur,Furniture,Office Chair,1,6999,0,6999,810.61,Cash on Delivery
+ORD-10019,2024-01-11,2024-01-18,CUST-1140,Corporate,South,Kochi,Clothing,Hoodie,3,1299,0,3897,1256.08,UPI
+ORD-10020,2024-01-11,2024-01-16,CUST-1033,Consumer,South,Hyderabad,Office Supplies,Printer Paper A4,2,349,0,698,176.24,UPI
+ORD-10021,2024-01-11,2024-01-13,CUST-1110,Corporate,West,Pune,Office Supplies,Desk Organizer,1,599,0.1,539.1,163.66,Cash on Delivery
+ORD-10022,2024-01-11,2024-01-17,CUST-1034,Consumer,South,Chennai,Electronics,Smartwatch,1,4499,0.2,3599.2,26.34,UPI
+ORD-10023,2024-01-11,2024-01-13,CUST-1307,Consumer,West,Mumbai,Office Supplies,Gel Pen Set,1,199,0.15,169.15,29.25,UPI
+ORD-10024,2024-01-12,2024-01-13,CUST-1258,Corporate,West,Pune,Electronics,Bluetooth Speaker,1,2799,0.1,2519.1,284.61,UPI
+ORD-10025,2024-01-12,2024-01-14,CUST-1016,Consumer,East,Bhubaneswar,Office Supplies,Notebook Pack,1,299,0.1,269.1,40.84,UPI
+ORD-10026,2024-01-12,2024-01-18,CUST-1047,Home Office,South,Kochi,Electronics,Mechanical Keyboard,5,3299,0.1,14845.5,1185.1,UPI
+ORD-10027,2024-01-12,2024-01-17,CUST-1205,Consumer,West,Mumbai,Clothing,Formal Shirt,2,999,0.1,1798.2,480.47,Cash on Delivery
+ORD-10028,2024-01-12,2024-01-15,CUST-1237,Consumer,East,Guwahati,Clothing,Formal Shirt,1,999,0,999,353.4,Card
+ORD-10029,2024-01-14,2024-01-15,CUST-1079,Consumer,West,Pune,Office Supplies,Desk Organizer,4,599,0.15,2036.6,381.3,Cash on Delivery
+ORD-10030,2024-01-14,2024-01-17,CUST-1087,Consumer,North,Delhi,Office Supplies,Whiteboard,5,1199,0.1,5395.5,878.7,UPI
+ORD-10031,2024-01-14,2024-01-16,CUST-1208,Consumer,South,Bengaluru,Clothing,Running Shoes,2,2999,0.15,5098.3,688.34,Net Banking
+ORD-10032,2024-01-14,2024-01-17,CUST-1288,Home Office,West,Pune,Clothing,Running Shoes,1,2999,0.05,2849.05,652.08,Card
+ORD-10033,2024-01-15,2024-01-16,CUST-1135,Consumer,South,Kochi,Office Supplies,Stapler,4,249,0,996,371.47,Cash on Delivery
+ORD-10034,2024-01-15,2024-01-22,CUST-1213,Consumer,North,Lucknow,Office Supplies,Whiteboard,2,1199,0,2398,645.04,UPI
+ORD-10035,2024-01-16,2024-01-22,CUST-1019,Consumer,East,Patna,Clothing,Denim Jeans,2,1499,0,2998,1050.92,Card
+ORD-10036,2024-01-17,2024-01-23,CUST-1052,Consumer,West,Surat,Office Supplies,Notebook Pack,1,299,0.15,254.15,56.12,UPI
+ORD-10037,2024-01-18,2024-01-20,CUST-1063,Consumer,West,Surat,Office Supplies,Desk Organizer,3,599,0.1,1617.3,374.23,UPI
+ORD-10038,2024-01-19,2024-01-23,CUST-1334,Corporate,South,Chennai,Furniture,Bookshelf,2,4599,0.05,8738.1,795.58,Cash on Delivery
+ORD-10039,2024-01-19,2024-01-26,CUST-1274,Home Office,West,Ahmedabad,Office Supplies,Desk Organizer,1,599,0.15,509.15,60.96,Cash on Delivery
+ORD-10040,2024-01-20,2024-01-26,CUST-1024,Corporate,North,Delhi,Electronics,Bluetooth Speaker,1,2799,0,2799,524.21,UPI
+ORD-10041,2024-01-21,2024-01-28,CUST-1187,Corporate,North,Chandigarh,Electronics,Wireless Earbuds,4,1999,0.05,7596.2,1330.13,Card
+ORD-10042,2024-01-21,2024-01-28,CUST-1188,Consumer,North,Chandigarh,Clothing,Running Shoes,1,2999,0,2999,780.05,UPI
+ORD-10043,2024-01-21,2024-01-22,CUST-1009,Consumer,North,Delhi,Furniture,Office Chair,5,6999,0,34995,4226.66,Cash on Delivery
+ORD-10044,2024-01-22,2024-01-27,CUST-1343,Corporate,East,Guwahati,Electronics,Smartwatch,1,4499,0.1,4049.1,328.04,Cash on Delivery
+ORD-10045,2024-01-23,2024-01-29,CUST-1047,Consumer,North,Jaipur,Electronics,Laptop Backpack,1,1499,0.05,1424.05,362.35,Card
+ORD-10046,2024-01-23,2024-01-26,CUST-1162,Consumer,West,Surat,Office Supplies,Printer Paper A4,2,349,0,698,228.3,UPI
+ORD-10047,2024-01-23,2024-01-30,CUST-1188,Corporate,West,Pune,Furniture,Shoe Rack,2,1899,0.1,3418.2,313.52,UPI
+ORD-10048,2024-01-23,2024-01-24,CUST-1045,Home Office,South,Bengaluru,Electronics,Mechanical Keyboard,1,3299,0,3299,572.46,Card
+ORD-10049,2024-01-24,2024-01-25,CUST-1430,Consumer,South,Kochi,Electronics,Mechanical Keyboard,1,3299,0,3299,600.36,UPI
+ORD-10050,2024-01-24,2024-01-30,CUST-1108,Consumer,South,Hyderabad,Electronics,Laptop Backpack,2,1499,0.05,2848.1,722.97,Cash on Delivery
+ORD-10051,2024-01-24,2024-01-31,CUST-1371,Home Office,East,Patna,Electronics,Wireless Earbuds,2,1999,0.05,3798.1,703.19,UPI
+ORD-10052,2024-01-25,2024-01-31,CUST-1263,Consumer,West,Surat,Electronics,Wireless Earbuds,1,1999,0.05,1899.05,308.49,Cash on Delivery
+ORD-10053,2024-01-26,2024-01-30,CUST-1398,Corporate,North,Chandigarh,Electronics,Bluetooth Speaker,1,2799,0,2799,533.28,Net Banking
+ORD-10054,2024-01-29,2024-01-30,CUST-1001,Home Office,North,Lucknow,Clothing,Running Shoes,2,2999,0.15,5098.3,678.88,Net Banking
+ORD-10055,2024-01-29,2024-01-31,CUST-1446,Consumer,South,Bengaluru,Clothing,Hoodie,1,1299,0.15,1104.15,247.04,Card
+ORD-10056,2024-01-29,2024-02-05,CUST-1103,Home Office,South,Chennai,Furniture,Shoe Rack,1,1899,0.1,1709.1,185.23,UPI
+ORD-10057,2024-02-01,2024-02-05,CUST-1270,Consumer,West,Surat,Electronics,Mechanical Keyboard,1,3299,0,3299,568.03,Card
+ORD-10058,2024-02-01,2024-02-05,CUST-1250,Corporate,South,Bengaluru,Clothing,Hoodie,1,1299,0.15,1104.15,202.21,UPI
+ORD-10059,2024-02-01,2024-02-05,CUST-1248,Corporate,East,Bhubaneswar,Clothing,Denim Jeans,1,1499,0.2,1199.2,235.15,Card
+ORD-10060,2024-02-01,2024-02-05,CUST-1293,Corporate,South,Kochi,Clothing,Cotton T-Shirt,2,599,0.05,1138.1,370.99,Net Banking
+ORD-10061,2024-02-02,2024-02-06,CUST-1040,Consumer,North,Jaipur,Furniture,Bookshelf,2,4599,0.1,8278.2,415.65,Card
+ORD-10062,2024-02-02,2024-02-09,CUST-1188,Home Office,East,Bhubaneswar,Electronics,Wireless Earbuds,1,1999,0.05,1899.05,347.08,Cash on Delivery
+ORD-10063,2024-02-02,2024-02-03,CUST-1141,Consumer,West,Pune,Electronics,Wireless Earbuds,5,1999,0.1,8995.5,1130.64,Cash on Delivery
+ORD-10064,2024-02-03,2024-02-06,CUST-1434,Home Office,North,Chandigarh,Electronics,Mechanical Keyboard,3,3299,0,9897,1707.02,Card
+ORD-10065,2024-02-03,2024-02-04,CUST-1436,Consumer,West,Pune,Clothing,Formal Shirt,1,999,0,999,321.06,Cash on Delivery
+ORD-10066,2024-02-04,2024-02-09,CUST-1315,Consumer,South,Chennai,Clothing,Formal Shirt,1,999,0,999,391.04,Card
+ORD-10067,2024-02-04,2024-02-09,CUST-1127,Corporate,South,Hyderabad,Clothing,Cotton T-Shirt,4,599,0.2,1916.8,444.57,Net Banking
+ORD-10068,2024-02-05,2024-02-07,CUST-1070,Home Office,North,Chandigarh,Furniture,Study Table,1,8499,0.1,7649.1,39.29,UPI
+ORD-10069,2024-02-06,2024-02-07,CUST-1287,Consumer,East,Guwahati,Office Supplies,Gel Pen Set,2,199,0,398,131.07,Card
+ORD-10070,2024-02-06,2024-02-10,CUST-1416,Consumer,East,Guwahati,Furniture,Shoe Rack,3,1899,0.1,5127.3,448.52,UPI
+ORD-10071,2024-02-07,2024-02-09,CUST-1063,Corporate,West,Ahmedabad,Office Supplies,Stapler,1,249,0.2,199.2,49.46,Cash on Delivery
+ORD-10072,2024-02-07,2024-02-14,CUST-1010,Home Office,South,Chennai,Clothing,Formal Shirt,2,999,0.2,1598.4,254.48,Card
+ORD-10073,2024-02-07,2024-02-08,CUST-1062,Corporate,South,Kochi,Clothing,Cotton T-Shirt,2,599,0,1198,467.21,UPI
+ORD-10074,2024-02-07,2024-02-10,CUST-1032,Corporate,West,Mumbai,Office Supplies,Notebook Pack,5,299,0.1,1345.5,372.0,UPI
+ORD-10075,2024-02-07,2024-02-10,CUST-1040,Home Office,South,Bengaluru,Electronics,Bluetooth Speaker,2,2799,0,5598,1094.24,Cash on Delivery
+ORD-10076,2024-02-08,2024-02-10,CUST-1442,Consumer,North,Jaipur,Electronics,Mechanical Keyboard,1,3299,0.15,2804.15,66.96,Card
+ORD-10077,2024-02-10,2024-02-16,CUST-1181,Consumer,East,Patna,Office Supplies,Printer Paper A4,1,349,0,349,79.93,Net Banking
+ORD-10078,2024-02-11,2024-02-18,CUST-1117,Corporate,South,Hyderabad,Office Supplies,Desk Organizer,2,599,0.05,1138.1,305.68,UPI
+ORD-10079,2024-02-11,2024-02-18,CUST-1071,Corporate,South,Bengaluru,Office Supplies,Gel Pen Set,2,199,0.05,378.1,141.33,Net Banking
+ORD-10080,2024-02-11,2024-02-13,CUST-1183,Corporate,South,Chennai,Furniture,Study Table,1,8499,0.2,6799.2,-510.97,Net Banking
+ORD-10081,2024-02-11,2024-02-16,CUST-1389,Consumer,West,Mumbai,Electronics,Laptop Backpack,1,1499,0.05,1424.05,395.53,Cash on Delivery
+ORD-10082,2024-02-11,2024-02-14,CUST-1247,Home Office,North,Lucknow,Clothing,Denim Jeans,5,1499,0,7495,2627.59,Cash on Delivery
+ORD-10083,2024-02-12,2024-02-18,CUST-1160,Corporate,West,Mumbai,Office Supplies,Gel Pen Set,1,199,0.05,189.05,87.18,Card
+ORD-10084,2024-02-13,2024-02-18,CUST-1426,Consumer,North,Chandigarh,Electronics,Smartwatch,2,4499,0.1,8098.2,729.5,Card
+ORD-10085,2024-02-13,2024-02-16,CUST-1049,Consumer,West,Surat,Electronics,Mechanical Keyboard,1,3299,0.2,2639.2,-13.35,UPI
+ORD-10086,2024-02-13,2024-02-19,CUST-1448,Consumer,East,Patna,Clothing,Denim Jeans,1,1499,0.05,1424.05,408.17,UPI
+ORD-10087,2024-02-13,2024-02-17,CUST-1261,Consumer,North,Jaipur,Office Supplies,Gel Pen Set,1,199,0.1,179.1,85.62,UPI
+ORD-10088,2024-02-14,2024-02-16,CUST-1014,Consumer,North,Jaipur,Office Supplies,Stapler,1,249,0.1,224.1,47.26,Net Banking
+ORD-10089,2024-02-14,2024-02-17,CUST-1358,Corporate,South,Kochi,Office Supplies,Printer Paper A4,1,349,0.05,331.55,66.34,Net Banking
+ORD-10090,2024-02-15,2024-02-21,CUST-1428,Consumer,South,Hyderabad,Electronics,Bluetooth Speaker,1,2799,0,2799,594.95,Net Banking
+ORD-10091,2024-02-16,2024-02-19,CUST-1165,Consumer,West,Mumbai,Furniture,Study Table,4,8499,0,33996,3381.2,Card
+ORD-10092,2024-02-16,2024-02-19,CUST-1353,Corporate,East,Kolkata,Furniture,Study Table,2,8499,0,16998,1668.26,Net Banking
+ORD-10093,2024-02-16,2024-02-20,CUST-1248,Corporate,East,Patna,Office Supplies,Stapler,2,249,0.15,423.3,107.57,UPI
+ORD-10094,2024-02-16,2024-02-20,CUST-1442,Home Office,South,Bengaluru,Office Supplies,Whiteboard,2,1199,0,2398,660.65,Cash on Delivery
+ORD-10095,2024-02-19,2024-02-25,CUST-1094,Consumer,North,Lucknow,Electronics,Laptop Backpack,1,1499,0.1,1349.1,266.1,Net Banking
+ORD-10096,2024-02-21,2024-02-25,CUST-1384,Consumer,East,Guwahati,Office Supplies,Printer Paper A4,1,349,0,349,131.12,Card
+ORD-10097,2024-02-21,2024-02-27,CUST-1272,Consumer,West,Pune,Office Supplies,Desk Organizer,1,599,0.05,569.05,158.26,UPI
+ORD-10098,2024-02-22,2024-02-23,CUST-1087,Home Office,South,Kochi,Furniture,Bean Bag,3,2499,0,7497,1523.65,UPI
+ORD-10099,2024-02-23,2024-02-28,CUST-1433,Consumer,North,Delhi,Office Supplies,Stapler,1,249,0.1,224.1,79.45,Cash on Delivery
+ORD-10100,2024-02-24,2024-02-29,CUST-1254,Corporate,North,Lucknow,Clothing,Denim Jeans,2,1499,0.05,2848.1,896.95,UPI
+ORD-10101,2024-02-25,2024-03-01,CUST-1338,Consumer,South,Hyderabad,Office Supplies,Printer Paper A4,4,349,0.1,1256.4,246.91,UPI
+ORD-10102,2024-02-25,2024-03-01,CUST-1368,Consumer,South,Hyderabad,Clothing,Cotton T-Shirt,4,599,0.05,2276.2,832.02,UPI
+ORD-10103,2024-02-26,2024-02-28,CUST-1045,Corporate,West,Surat,Clothing,Hoodie,1,1299,0.05,1234.05,333.16,Cash on Delivery
+ORD-10104,2024-02-26,2024-03-02,CUST-1204,Corporate,South,Kochi,Clothing,Denim Jeans,1,1499,0,1499,530.54,Card
+ORD-10105,2024-02-26,2024-02-27,CUST-1332,Consumer,West,Mumbai,Clothing,Cotton T-Shirt,2,599,0.05,1138.1,380.5,UPI
+ORD-10106,2024-02-26,2024-02-28,CUST-1443,Corporate,West,Pune,Office Supplies,Desk Organizer,1,599,0,599,231.01,UPI
+ORD-10107,2024-02-26,2024-03-01,CUST-1229,Consumer,North,Lucknow,Office Supplies,Gel Pen Set,1,199,0,199,109.65,UPI
+ORD-10108,2024-02-26,2024-03-01,CUST-1179,Corporate,South,Hyderabad,Electronics,Wireless Earbuds,2,1999,0,3998,897.42,Card
+ORD-10109,2024-02-27,2024-02-28,CUST-1108,Consumer,West,Surat,Clothing,Cotton T-Shirt,4,599,0.1,2156.4,691.64,UPI
+ORD-10110,2024-02-28,2024-03-03,CUST-1370,Home Office,East,Kolkata,Electronics,Bluetooth Speaker,2,2799,0,5598,1130.86,Card
+ORD-10111,2024-02-28,2024-03-04,CUST-1277,Consumer,South,Kochi,Electronics,Laptop Backpack,2,1499,0,2998,873.73,UPI
+ORD-10112,2024-02-28,2024-02-29,CUST-1307,Corporate,North,Delhi,Electronics,Power Bank,1,1299,0,1299,323.28,Card
+ORD-10113,2024-02-29,2024-03-07,CUST-1307,Corporate,North,Delhi,Office Supplies,Whiteboard,1,1199,0,1199,296.53,Card
+ORD-10114,2024-03-01,2024-03-06,CUST-1019,Corporate,East,Guwahati,Clothing,Cotton T-Shirt,2,599,0.05,1138.1,388.12,Card
+ORD-10115,2024-03-02,2024-03-06,CUST-1241,Corporate,North,Lucknow,Furniture,Study Table,2,8499,0.15,14448.3,-486.14,UPI
+ORD-10116,2024-03-02,2024-03-08,CUST-1017,Corporate,North,Lucknow,Electronics,Mechanical Keyboard,4,3299,0.15,11216.6,429.66,Card
+ORD-10117,2024-03-03,2024-03-08,CUST-1231,Consumer,South,Chennai,Clothing,Running Shoes,2,2999,0.1,5398.2,972.83,Card
+ORD-10118,2024-03-03,2024-03-06,CUST-1025,Consumer,West,Ahmedabad,Office Supplies,Gel Pen Set,3,199,0.05,567.15,200.57,UPI
+ORD-10119,2024-03-05,2024-03-12,CUST-1332,Consumer,South,Chennai,Office Supplies,Desk Organizer,1,599,0.1,539.1,142.39,UPI
+ORD-10120,2024-03-05,2024-03-07,CUST-1222,Consumer,South,Kochi,Clothing,Denim Jeans,3,1499,0.1,4047.3,1055.62,Card
+ORD-10121,2024-03-05,2024-03-07,CUST-1374,Consumer,North,Chandigarh,Furniture,Bean Bag,2,2499,0.1,4498.2,462.59,UPI
+ORD-10122,2024-03-05,2024-03-11,CUST-1264,Corporate,West,Mumbai,Clothing,Formal Shirt,1,999,0,999,355.03,UPI
+ORD-10123,2024-03-05,2024-03-09,CUST-1098,Corporate,West,Mumbai,Clothing,Hoodie,1,1299,0.05,1234.05,351.69,Card
+ORD-10124,2024-03-05,2024-03-11,CUST-1444,Corporate,South,Hyderabad,Clothing,Running Shoes,1,2999,0,2999,801.69,UPI
+ORD-10125,2024-03-08,2024-03-09,CUST-1197,Consumer,East,Guwahati,Office Supplies,Printer Paper A4,1,349,0,349,82.96,UPI
+ORD-10126,2024-03-09,2024-03-14,CUST-1332,Corporate,West,Mumbai,Electronics,Wireless Earbuds,3,1999,0.05,5697.15,973.95,Cash on Delivery
+ORD-10127,2024-03-09,2024-03-15,CUST-1016,Corporate,West,Mumbai,Office Supplies,Stapler,2,249,0.1,448.2,147.57,UPI
+ORD-10128,2024-03-09,2024-03-15,CUST-1276,Consumer,West,Pune,Clothing,Denim Jeans,4,1499,0.2,4796.8,848.45,Card
+ORD-10129,2024-03-10,2024-03-11,CUST-1361,Home Office,South,Chennai,Clothing,Hoodie,3,1299,0.2,3117.6,482.98,UPI
+ORD-10130,2024-03-11,2024-03-18,CUST-1101,Consumer,South,Chennai,Furniture,Bookshelf,3,4599,0,13797,1919.93,Card
+ORD-10131,2024-03-11,2024-03-16,CUST-1180,Consumer,North,Chandigarh,Furniture,Shoe Rack,4,1899,0,7596,1363.26,Card
+ORD-10132,2024-03-11,2024-03-12,CUST-1028,Corporate,North,Delhi,Office Supplies,Printer Paper A4,2,349,0.05,663.1,162.64,UPI
+ORD-10133,2024-03-12,2024-03-19,CUST-1307,Corporate,North,Delhi,Clothing,Denim Jeans,1,1499,0,1499,539.27,Net Banking
+ORD-10134,2024-03-12,2024-03-13,CUST-1150,Consumer,North,Lucknow,Electronics,Power Bank,3,1299,0,3897,960.6,Card
+ORD-10135,2024-03-12,2024-03-13,CUST-1180,Corporate,North,Jaipur,Electronics,Smartwatch,2,4499,0.2,7198.4,-26.85,UPI
+ORD-10136,2024-03-13,2024-03-17,CUST-1141,Consumer,South,Bengaluru,Electronics,Smartwatch,4,4499,0.15,15296.6,716.57,Cash on Delivery
+ORD-10137,2024-03-14,2024-03-16,CUST-1396,Consumer,East,Patna,Clothing,Cotton T-Shirt,5,599,0.15,2545.75,697.27,UPI
+ORD-10138,2024-03-14,2024-03-20,CUST-1205,Consumer,South,Hyderabad,Electronics,Laptop Backpack,1,1499,0,1499,436.13,Card
+ORD-10139,2024-03-15,2024-03-20,CUST-1386,Corporate,West,Mumbai,Electronics,Smartwatch,2,4499,0.1,8098.2,738.39,Cash on Delivery
+ORD-10140,2024-03-15,2024-03-22,CUST-1161,Corporate,West,Mumbai,Electronics,Smartwatch,3,4499,0.1,12147.3,1115.88,UPI
+ORD-10141,2024-03-15,2024-03-22,CUST-1182,Consumer,North,Delhi,Furniture,Bean Bag,1,2499,0,2499,461.42,Card
+ORD-10142,2024-03-15,2024-03-20,CUST-1054,Corporate,South,Chennai,Office Supplies,Notebook Pack,1,299,0,299,72.97,UPI
+ORD-10143,2024-03-16,2024-03-18,CUST-1364,Home Office,West,Surat,Electronics,Laptop Backpack,1,1499,0,1499,464.6,Cash on Delivery
+ORD-10144,2024-03-17,2024-03-20,CUST-1354,Consumer,North,Delhi,Furniture,Bookshelf,1,4599,0.05,4369.05,433.3,UPI
+ORD-10145,2024-03-17,2024-03-20,CUST-1123,Corporate,West,Pune,Clothing,Denim Jeans,5,1499,0.05,7120.25,2197.75,Card
+ORD-10146,2024-03-18,2024-03-21,CUST-1130,Consumer,South,Chennai,Furniture,Shoe Rack,1,1899,0.1,1709.1,138.0,Card
+ORD-10147,2024-03-18,2024-03-24,CUST-1383,Corporate,South,Chennai,Furniture,Office Chair,1,6999,0,6999,826.42,Card
+ORD-10148,2024-03-19,2024-03-26,CUST-1368,Corporate,West,Pune,Office Supplies,Desk Organizer,1,599,0.15,509.15,110.69,Net Banking
+ORD-10149,2024-03-20,2024-03-21,CUST-1096,Corporate,North,Chandigarh,Office Supplies,Whiteboard,5,1199,0.15,5095.75,609.67,UPI
+ORD-10150,2024-03-21,2024-03-28,CUST-1253,Home Office,East,Bhubaneswar,Electronics,Mechanical Keyboard,5,3299,0,16495,2830.76,UPI
+ORD-10151,2024-03-21,2024-03-28,CUST-1008,Consumer,South,Bengaluru,Office Supplies,Notebook Pack,2,299,0.15,508.3,128.31,UPI
+ORD-10152,2024-03-21,2024-03-23,CUST-1139,Consumer,North,Jaipur,Electronics,Smartwatch,1,4499,0.05,4274.05,579.08,Net Banking
+ORD-10153,2024-03-21,2024-03-28,CUST-1099,Corporate,South,Hyderabad,Clothing,Cotton T-Shirt,1,599,0.1,539.1,137.67,UPI
+ORD-10154,2024-03-22,2024-03-29,CUST-1429,Consumer,North,Lucknow,Electronics,Mechanical Keyboard,1,3299,0.15,2804.15,124.04,Net Banking
+ORD-10155,2024-03-22,2024-03-28,CUST-1313,Consumer,North,Jaipur,Clothing,Hoodie,2,1299,0.1,2338.2,596.21,Net Banking
+ORD-10156,2024-03-23,2024-03-26,CUST-1387,Consumer,North,Chandigarh,Electronics,Smartwatch,1,4499,0.05,4274.05,597.71,Cash on Delivery
+ORD-10157,2024-03-23,2024-03-30,CUST-1246,Consumer,East,Bhubaneswar,Furniture,Bean Bag,4,2499,0,9996,1994.49,UPI
+ORD-10158,2024-03-23,2024-03-25,CUST-1315,Consumer,East,Patna,Furniture,Study Table,1,8499,0.1,7649.1,63.34,UPI
+ORD-10159,2024-03-23,2024-03-25,CUST-1355,Consumer,West,Surat,Clothing,Formal Shirt,4,999,0.05,3796.2,1178.88,Cash on Delivery
+ORD-10160,2024-03-23,2024-03-24,CUST-1235,Home Office,East,Guwahati,Electronics,Mechanical Keyboard,4,3299,0.15,11216.6,371.79,Cash on Delivery
+ORD-10161,2024-03-23,2024-03-28,CUST-1204,Corporate,East,Patna,Clothing,Formal Shirt,1,999,0.05,949.05,270.12,Card
+ORD-10162,2024-03-24,2024-03-29,CUST-1151,Consumer,South,Bengaluru,Electronics,Bluetooth Speaker,2,2799,0,5598,1122.76,Card
+ORD-10163,2024-03-24,2024-03-31,CUST-1272,Consumer,South,Chennai,Clothing,Cotton T-Shirt,2,599,0.1,1078.2,346.17,Cash on Delivery
+ORD-10164,2024-03-24,2024-03-26,CUST-1121,Corporate,South,Chennai,Furniture,Bookshelf,1,4599,0.1,4139.1,198.92,Card
+ORD-10165,2024-03-24,2024-03-29,CUST-1331,Home Office,North,Jaipur,Office Supplies,Whiteboard,4,1199,0.15,4076.6,524.73,UPI
+ORD-10166,2024-03-25,2024-03-28,CUST-1287,Consumer,East,Kolkata,Electronics,Wireless Earbuds,2,1999,0,3998,881.45,Cash on Delivery
+ORD-10167,2024-03-26,2024-04-01,CUST-1100,Corporate,East,Patna,Electronics,Power Bank,1,1299,0,1299,342.57,UPI
+ORD-10168,2024-03-27,2024-03-30,CUST-1077,Consumer,East,Kolkata,Electronics,Mechanical Keyboard,1,3299,0,3299,575.84,UPI
+ORD-10169,2024-03-27,2024-04-02,CUST-1077,Corporate,East,Bhubaneswar,Furniture,Study Table,2,8499,0.05,16148.1,882.01,Card
+ORD-10170,2024-03-28,2024-04-01,CUST-1166,Corporate,North,Delhi,Electronics,Bluetooth Speaker,1,2799,0,2799,584.96,UPI
+ORD-10171,2024-03-28,2024-03-30,CUST-1177,Consumer,West,Mumbai,Electronics,Wireless Earbuds,2,1999,0.15,3398.3,311.41,UPI
+ORD-10172,2024-03-28,2024-03-31,CUST-1233,Consumer,South,Chennai,Clothing,Formal Shirt,4,999,0.05,3796.2,1160.53,UPI
+ORD-10173,2024-03-28,2024-04-01,CUST-1251,Home Office,South,Hyderabad,Electronics,Power Bank,2,1299,0.15,2208.3,263.78,Cash on Delivery
+ORD-10174,2024-03-28,2024-04-04,CUST-1366,Consumer,North,Chandigarh,Clothing,Running Shoes,1,2999,0,2999,797.14,Card
+ORD-10175,2024-03-30,2024-04-03,CUST-1351,Consumer,North,Delhi,Office Supplies,Printer Paper A4,3,349,0.15,889.95,148.61,Card
+ORD-10176,2024-03-30,2024-04-03,CUST-1168,Consumer,North,Jaipur,Furniture,Bookshelf,3,4599,0,13797,1963.48,Card
+ORD-10177,2024-03-30,2024-04-05,CUST-1210,Consumer,West,Mumbai,Electronics,Wireless Earbuds,2,1999,0.05,3798.1,675.65,Card
+ORD-10178,2024-03-31,2024-04-07,CUST-1315,Consumer,West,Mumbai,Clothing,Running Shoes,1,2999,0.15,2549.15,378.99,Net Banking
+ORD-10179,2024-04-02,2024-04-05,CUST-1036,Consumer,East,Patna,Electronics,Smartwatch,5,4499,0,22495,4051.05,Cash on Delivery
+ORD-10180,2024-04-02,2024-04-07,CUST-1174,Consumer,East,Patna,Office Supplies,Whiteboard,1,1199,0.05,1139.05,242.26,Card
+ORD-10181,2024-04-03,2024-04-06,CUST-1322,Home Office,South,Hyderabad,Electronics,Bluetooth Speaker,2,2799,0,5598,1105.35,UPI
+ORD-10182,2024-04-03,2024-04-04,CUST-1212,Corporate,North,Jaipur,Furniture,Study Table,3,8499,0.2,20397.6,-1621.15,Cash on Delivery
+ORD-10183,2024-04-03,2024-04-04,CUST-1083,Corporate,North,Lucknow,Office Supplies,Desk Organizer,2,599,0.15,1018.3,159.23,UPI
+ORD-10184,2024-04-07,2024-04-13,CUST-1166,Consumer,North,Jaipur,Electronics,Bluetooth Speaker,2,2799,0.1,5038.2,546.37,Card
+ORD-10185,2024-04-07,2024-04-10,CUST-1397,Consumer,North,Jaipur,Electronics,Bluetooth Speaker,4,2799,0.15,9516.6,585.91,Cash on Delivery
+ORD-10186,2024-04-08,2024-04-14,CUST-1313,Consumer,South,Kochi,Office Supplies,Stapler,1,249,0.1,224.1,40.69,UPI
+ORD-10187,2024-04-08,2024-04-10,CUST-1299,Consumer,North,Lucknow,Electronics,Power Bank,2,1299,0,2598,656.95,Card
+ORD-10188,2024-04-09,2024-04-13,CUST-1280,Consumer,West,Pune,Clothing,Cotton T-Shirt,1,599,0,599,278.7,Cash on Delivery
+ORD-10189,2024-04-10,2024-04-17,CUST-1346,Consumer,South,Bengaluru,Office Supplies,Desk Organizer,1,599,0,599,160.46,UPI
+ORD-10190,2024-04-10,2024-04-12,CUST-1441,Consumer,West,Ahmedabad,Furniture,Shoe Rack,1,1899,0.2,1519.2,-31.29,UPI
+ORD-10191,2024-04-10,2024-04-14,CUST-1342,Consumer,North,Chandigarh,Furniture,Shoe Rack,1,1899,0.1,1709.1,137.13,Card
+ORD-10192,2024-04-10,2024-04-16,CUST-1449,Consumer,West,Surat,Office Supplies,Gel Pen Set,3,199,0,597,217.79,UPI
+ORD-10193,2024-04-12,2024-04-19,CUST-1092,Consumer,South,Hyderabad,Office Supplies,Notebook Pack,1,299,0.1,269.1,42.57,UPI
+ORD-10194,2024-04-12,2024-04-14,CUST-1242,Consumer,East,Patna,Electronics,Smartwatch,2,4499,0.05,8548.1,1134.67,Card
+ORD-10195,2024-04-12,2024-04-19,CUST-1024,Corporate,West,Mumbai,Electronics,Smartwatch,1,4499,0,4499,823.13,UPI
+ORD-10196,2024-04-13,2024-04-20,CUST-1314,Consumer,North,Jaipur,Office Supplies,Desk Organizer,2,599,0,1198,382.17,Card
+ORD-10197,2024-04-14,2024-04-15,CUST-1062,Home Office,West,Mumbai,Furniture,Study Table,1,8499,0,8499,813.72,Cash on Delivery
+ORD-10198,2024-04-14,2024-04-19,CUST-1245,Corporate,West,Pune,Clothing,Hoodie,2,1299,0.15,2208.3,454.9,Cash on Delivery
+ORD-10199,2024-04-14,2024-04-19,CUST-1363,Consumer,West,Mumbai,Clothing,Hoodie,1,1299,0,1299,431.14,Card
+ORD-10200,2024-04-15,2024-04-20,CUST-1234,Consumer,North,Lucknow,Electronics,Power Bank,1,1299,0,1299,347.64,UPI
+ORD-10201,2024-04-16,2024-04-19,CUST-1036,Consumer,East,Kolkata,Furniture,Bean Bag,1,2499,0.05,2374.05,392.1,UPI
+ORD-10202,2024-04-16,2024-04-23,CUST-1172,Consumer,South,Hyderabad,Electronics,Bluetooth Speaker,5,2799,0,13995,2827.45,UPI
+ORD-10203,2024-04-17,2024-04-23,CUST-1387,Consumer,West,Ahmedabad,Clothing,Cotton T-Shirt,2,599,0.1,1078.2,300.24,Net Banking
+ORD-10204,2024-04-17,2024-04-19,CUST-1339,Consumer,West,Ahmedabad,Clothing,Running Shoes,1,2999,0.15,2549.15,364.08,Card
+ORD-10205,2024-04-17,2024-04-18,CUST-1320,Consumer,South,Chennai,Office Supplies,Printer Paper A4,1,349,0,349,79.01,Net Banking
+ORD-10206,2024-04-17,2024-04-19,CUST-1327,Consumer,West,Mumbai,Electronics,Smartwatch,3,4499,0,13497,2400.19,UPI
+ORD-10207,2024-04-17,2024-04-21,CUST-1104,Consumer,South,Hyderabad,Electronics,Smartwatch,2,4499,0.05,8548.1,1142.82,UPI
+ORD-10208,2024-04-17,2024-04-24,CUST-1013,Consumer,South,Hyderabad,Office Supplies,Printer Paper A4,3,349,0,1047,310.5,UPI
+ORD-10209,2024-04-18,2024-04-24,CUST-1325,Corporate,East,Bhubaneswar,Clothing,Running Shoes,4,2999,0.15,10196.6,1382.79,Cash on Delivery
+ORD-10210,2024-04-18,2024-04-24,CUST-1139,Home Office,South,Kochi,Office Supplies,Notebook Pack,1,299,0.2,239.2,64.45,UPI
+ORD-10211,2024-04-20,2024-04-26,CUST-1382,Consumer,South,Kochi,Electronics,Power Bank,2,1299,0.1,2338.2,409.58,Card
+ORD-10212,2024-04-20,2024-04-21,CUST-1356,Consumer,South,Kochi,Clothing,Hoodie,5,1299,0.05,6170.25,1721.72,UPI
+ORD-10213,2024-04-21,2024-04-28,CUST-1099,Consumer,South,Hyderabad,Electronics,Power Bank,1,1299,0,1299,349.05,Cash on Delivery
+ORD-10214,2024-04-21,2024-04-26,CUST-1142,Corporate,North,Jaipur,Office Supplies,Desk Organizer,1,599,0.05,569.05,171.35,UPI
+ORD-10215,2024-04-22,2024-04-29,CUST-1169,Home Office,West,Surat,Electronics,Smartwatch,4,4499,0,17996,3216.65,Cash on Delivery
+ORD-10216,2024-04-23,2024-04-30,CUST-1004,Consumer,North,Delhi,Electronics,Bluetooth Speaker,2,2799,0,5598,1086.18,Card
+ORD-10217,2024-04-24,2024-05-01,CUST-1351,Consumer,South,Chennai,Electronics,Bluetooth Speaker,2,2799,0.15,4758.3,316.08,Card
+ORD-10218,2024-04-24,2024-05-01,CUST-1152,Consumer,West,Pune,Office Supplies,Stapler,1,249,0.05,236.55,83.27,Card
+ORD-10219,2024-04-25,2024-04-30,CUST-1347,Home Office,South,Kochi,Electronics,Smartwatch,4,4499,0.1,16196.4,1423.77,Net Banking
+ORD-10220,2024-04-25,2024-04-27,CUST-1440,Home Office,West,Pune,Office Supplies,Gel Pen Set,1,199,0,199,58.99,Cash on Delivery
+ORD-10221,2024-04-26,2024-04-28,CUST-1063,Corporate,East,Bhubaneswar,Clothing,Formal Shirt,1,999,0,999,360.21,Card
+ORD-10222,2024-04-26,2024-04-29,CUST-1345,Consumer,West,Surat,Electronics,Wireless Earbuds,1,1999,0,1999,419.73,Card
+ORD-10223,2024-04-26,2024-04-28,CUST-1146,Consumer,South,Chennai,Office Supplies,Desk Organizer,1,599,0.1,539.1,117.57,Card
+ORD-10224,2024-04-26,2024-04-27,CUST-1070,Home Office,South,Chennai,Clothing,Running Shoes,1,2999,0,2999,839.47,UPI
+ORD-10225,2024-04-27,2024-04-29,CUST-1403,Home Office,North,Delhi,Electronics,Power Bank,1,1299,0.1,1169.1,213.09,Card
+ORD-10226,2024-04-27,2024-05-01,CUST-1048,Consumer,South,Chennai,Clothing,Cotton T-Shirt,2,599,0.15,1018.3,243.38,Card
+ORD-10227,2024-04-27,2024-05-01,CUST-1266,Corporate,North,Lucknow,Electronics,Laptop Backpack,1,1499,0,1499,412.59,UPI
+ORD-10228,2024-04-28,2024-05-01,CUST-1207,Consumer,West,Ahmedabad,Clothing,Formal Shirt,1,999,0.2,799.2,114.46,UPI
+ORD-10229,2024-04-28,2024-04-30,CUST-1029,Corporate,East,Bhubaneswar,Electronics,Laptop Backpack,1,1499,0,1499,448.69,UPI
+ORD-10230,2024-04-29,2024-05-02,CUST-1357,Corporate,East,Guwahati,Office Supplies,Printer Paper A4,1,349,0,349,92.31,Net Banking
+ORD-10231,2024-04-29,2024-05-02,CUST-1257,Home Office,North,Delhi,Electronics,Smartwatch,2,4499,0.15,7648.3,383.29,UPI
+ORD-10232,2024-04-30,2024-05-07,CUST-1362,Corporate,North,Delhi,Clothing,Cotton T-Shirt,1,599,0,599,233.18,UPI
+ORD-10233,2024-04-30,2024-05-03,CUST-1045,Corporate,South,Kochi,Electronics,Bluetooth Speaker,3,2799,0,8397,1660.51,UPI
+ORD-10234,2024-04-30,2024-05-01,CUST-1038,Consumer,South,Chennai,Clothing,Running Shoes,1,2999,0,2999,811.31,Cash on Delivery
+ORD-10235,2024-05-01,2024-05-02,CUST-1161,Corporate,West,Ahmedabad,Office Supplies,Gel Pen Set,1,199,0,199,57.62,Net Banking
+ORD-10236,2024-05-01,2024-05-06,CUST-1063,Consumer,North,Lucknow,Office Supplies,Whiteboard,1,1199,0.05,1139.05,271.85,UPI
+ORD-10237,2024-05-01,2024-05-05,CUST-1239,Home Office,West,Ahmedabad,Electronics,Laptop Backpack,1,1499,0.15,1274.15,181.91,Cash on Delivery
+ORD-10238,2024-05-01,2024-05-07,CUST-1006,Consumer,West,Ahmedabad,Clothing,Running Shoes,4,2999,0,11996,3264.94,UPI
+ORD-10239,2024-05-01,2024-05-02,CUST-1345,Consumer,South,Chennai,Furniture,Bookshelf,4,4599,0,18396,2575.54,Cash on Delivery
+ORD-10240,2024-05-02,2024-05-09,CUST-1358,Consumer,South,Kochi,Electronics,Smartwatch,1,4499,0,4499,812.28,Card
+ORD-10241,2024-05-02,2024-05-05,CUST-1192,Consumer,West,Mumbai,Electronics,Smartwatch,2,4499,0,8998,1591.4,Card
+ORD-10242,2024-05-02,2024-05-05,CUST-1182,Corporate,North,Delhi,Clothing,Hoodie,1,1299,0,1299,461.8,UPI
+ORD-10243,2024-05-03,2024-05-09,CUST-1430,Corporate,East,Guwahati,Electronics,Power Bank,2,1299,0,2598,640.06,Card
+ORD-10244,2024-05-05,2024-05-07,CUST-1245,Consumer,South,Bengaluru,Office Supplies,Printer Paper A4,1,349,0.05,331.55,106.48,Card
+ORD-10245,2024-05-05,2024-05-12,CUST-1218,Home Office,North,Lucknow,Clothing,Running Shoes,4,2999,0.05,11396.2,2600.7,Card
+ORD-10246,2024-05-05,2024-05-09,CUST-1231,Consumer,North,Lucknow,Clothing,Hoodie,1,1299,0.2,1039.2,125.35,UPI
+ORD-10247,2024-05-06,2024-05-11,CUST-1268,Corporate,West,Mumbai,Electronics,Wireless Earbuds,2,1999,0,3998,855.3,Net Banking
+ORD-10248,2024-05-06,2024-05-09,CUST-1078,Corporate,West,Surat,Office Supplies,Whiteboard,3,1199,0.05,3417.15,695.04,Card
+ORD-10249,2024-05-07,2024-05-08,CUST-1307,Consumer,South,Kochi,Electronics,Power Bank,1,1299,0.1,1169.1,177.66,Card
+ORD-10250,2024-05-07,2024-05-09,CUST-1061,Consumer,North,Delhi,Office Supplies,Whiteboard,1,1199,0.2,959.2,99.5,Card
+ORD-10251,2024-05-07,2024-05-09,CUST-1291,Home Office,North,Delhi,Office Supplies,Desk Organizer,3,599,0,1797,597.82,UPI
+ORD-10252,2024-05-08,2024-05-11,CUST-1240,Consumer,South,Chennai,Furniture,Bean Bag,1,2499,0.15,2124.15,157.0,Card
+ORD-10253,2024-05-08,2024-05-13,CUST-1153,Consumer,East,Guwahati,Electronics,Bluetooth Speaker,3,2799,0,8397,1687.96,UPI
+ORD-10254,2024-05-08,2024-05-10,CUST-1304,Consumer,East,Kolkata,Furniture,Shoe Rack,1,1899,0,1899,355.81,Cash on Delivery
+ORD-10255,2024-05-09,2024-05-16,CUST-1319,Home Office,West,Surat,Furniture,Office Chair,1,6999,0.1,6299.1,154.98,UPI
+ORD-10256,2024-05-09,2024-05-16,CUST-1081,Consumer,West,Mumbai,Clothing,Cotton T-Shirt,1,599,0.15,509.15,132.18,UPI
+ORD-10257,2024-05-09,2024-05-13,CUST-1241,Consumer,North,Jaipur,Electronics,Bluetooth Speaker,4,2799,0,11196,2203.41,Cash on Delivery
+ORD-10258,2024-05-09,2024-05-14,CUST-1331,Corporate,West,Ahmedabad,Office Supplies,Desk Organizer,2,599,0,1198,402.28,Card
+ORD-10259,2024-05-11,2024-05-13,CUST-1008,Consumer,East,Patna,Clothing,Hoodie,1,1299,0.2,1039.2,159.16,Card
+ORD-10260,2024-05-12,2024-05-18,CUST-1238,Consumer,East,Patna,Furniture,Bean Bag,2,2499,0.05,4748.1,728.03,Net Banking
+ORD-10261,2024-05-12,2024-05-16,CUST-1156,Consumer,West,Pune,Electronics,Bluetooth Speaker,3,2799,0.2,6717.6,98.88,Net Banking
+ORD-10262,2024-05-13,2024-05-16,CUST-1301,Consumer,East,Patna,Office Supplies,Gel Pen Set,1,199,0.05,189.05,49.89,Cash on Delivery
+ORD-10263,2024-05-13,2024-05-14,CUST-1307,Consumer,South,Chennai,Office Supplies,Notebook Pack,1,299,0.05,284.05,66.06,Card
+ORD-10264,2024-05-13,2024-05-15,CUST-1053,Home Office,West,Ahmedabad,Electronics,Laptop Backpack,2,1499,0.1,2698.2,555.93,Cash on Delivery
+ORD-10265,2024-05-14,2024-05-21,CUST-1150,Consumer,South,Kochi,Furniture,Bean Bag,3,2499,0.05,7122.15,1100.44,Card
+ORD-10266,2024-05-14,2024-05-20,CUST-1106,Consumer,East,Patna,Electronics,Mechanical Keyboard,1,3299,0,3299,549.69,UPI
+ORD-10267,2024-05-14,2024-05-17,CUST-1362,Consumer,North,Delhi,Office Supplies,Printer Paper A4,3,349,0,1047,330.91,UPI
+ORD-10268,2024-05-15,2024-05-21,CUST-1410,Home Office,West,Pune,Office Supplies,Whiteboard,3,1199,0.05,3417.15,757.19,UPI
+ORD-10269,2024-05-15,2024-05-16,CUST-1227,Consumer,North,Lucknow,Office Supplies,Desk Organizer,2,599,0,1198,422.39,UPI
+ORD-10270,2024-05-16,2024-05-19,CUST-1170,Consumer,West,Mumbai,Office Supplies,Whiteboard,1,1199,0.05,1139.05,208.95,UPI
+ORD-10271,2024-05-17,2024-05-18,CUST-1376,Consumer,South,Hyderabad,Electronics,Smartwatch,2,4499,0.05,8548.1,1167.68,Card
+ORD-10272,2024-05-17,2024-05-24,CUST-1274,Corporate,South,Kochi,Office Supplies,Gel Pen Set,2,199,0.05,378.1,129.43,UPI
+ORD-10273,2024-05-17,2024-05-23,CUST-1163,Corporate,South,Kochi,Office Supplies,Gel Pen Set,5,199,0,995,401.27,UPI
+ORD-10274,2024-05-18,2024-05-23,CUST-1293,Home Office,South,Chennai,Clothing,Hoodie,2,1299,0.05,2468.1,702.97,Card
+ORD-10275,2024-05-18,2024-05-20,CUST-1303,Consumer,West,Surat,Electronics,Smartwatch,2,4499,0,8998,1643.71,Card
+ORD-10276,2024-05-18,2024-05-20,CUST-1415,Home Office,North,Delhi,Clothing,Formal Shirt,1,999,0,999,375.32,Card
+ORD-10277,2024-05-18,2024-05-22,CUST-1202,Consumer,South,Bengaluru,Electronics,Smartwatch,1,4499,0,4499,789.83,UPI
+ORD-10278,2024-05-19,2024-05-26,CUST-1171,Corporate,South,Hyderabad,Furniture,Bookshelf,2,4599,0.1,8278.2,435.12,Card
+ORD-10279,2024-05-19,2024-05-20,CUST-1331,Corporate,East,Guwahati,Furniture,Study Table,1,8499,0.1,7649.1,40.42,UPI
+ORD-10280,2024-05-19,2024-05-25,CUST-1413,Consumer,East,Kolkata,Clothing,Denim Jeans,1,1499,0,1499,506.47,Card
+ORD-10281,2024-05-21,2024-05-27,CUST-1442,Corporate,South,Hyderabad,Clothing,Hoodie,1,1299,0,1299,439.68,Cash on Delivery
+ORD-10282,2024-05-21,2024-05-22,CUST-1450,Corporate,North,Chandigarh,Office Supplies,Stapler,2,249,0,498,184.29,Net Banking
+ORD-10283,2024-05-22,2024-05-27,CUST-1279,Consumer,East,Kolkata,Clothing,Denim Jeans,3,1499,0,4497,1551.85,Card
+ORD-10284,2024-05-22,2024-05-23,CUST-1061,Consumer,North,Lucknow,Electronics,Wireless Earbuds,1,1999,0.2,1599.2,91.49,Cash on Delivery
+ORD-10285,2024-05-23,2024-05-30,CUST-1075,Consumer,North,Jaipur,Furniture,Bean Bag,1,2499,0.2,1999.2,77.27,Card
+ORD-10286,2024-05-23,2024-05-30,CUST-1233,Consumer,South,Bengaluru,Electronics,Smartwatch,1,4499,0,4499,785.41,UPI
+ORD-10287,2024-05-23,2024-05-28,CUST-1138,Consumer,West,Pune,Clothing,Denim Jeans,1,1499,0,1499,501.61,UPI
+ORD-10288,2024-05-24,2024-05-30,CUST-1022,Corporate,South,Hyderabad,Clothing,Cotton T-Shirt,1,599,0.1,539.1,159.85,Card
+ORD-10289,2024-05-24,2024-05-28,CUST-1146,Consumer,South,Kochi,Electronics,Wireless Earbuds,3,1999,0,5997,1326.3,Net Banking
+ORD-10290,2024-05-24,2024-05-29,CUST-1248,Consumer,East,Patna,Electronics,Power Bank,2,1299,0,2598,656.38,Card
+ORD-10291,2024-05-25,2024-05-30,CUST-1067,Corporate,South,Bengaluru,Clothing,Formal Shirt,1,999,0,999,393.01,Cash on Delivery
+ORD-10292,2024-05-25,2024-05-26,CUST-1196,Home Office,North,Lucknow,Electronics,Laptop Backpack,1,1499,0,1499,438.36,Card
+ORD-10293,2024-05-26,2024-06-02,CUST-1050,Consumer,South,Hyderabad,Clothing,Cotton T-Shirt,3,599,0.05,1707.15,641.93,Card
+ORD-10294,2024-05-27,2024-06-03,CUST-1377,Consumer,South,Chennai,Office Supplies,Whiteboard,2,1199,0,2398,647.71,UPI
+ORD-10295,2024-05-27,2024-06-03,CUST-1222,Consumer,West,Surat,Clothing,Formal Shirt,1,999,0,999,341.08,Card
+ORD-10296,2024-05-28,2024-06-04,CUST-1057,Consumer,East,Guwahati,Electronics,Mechanical Keyboard,2,3299,0,6598,1149.12,UPI
+ORD-10297,2024-05-28,2024-06-02,CUST-1415,Consumer,South,Hyderabad,Electronics,Power Bank,1,1299,0,1299,286.39,UPI
+ORD-10298,2024-05-28,2024-06-01,CUST-1356,Consumer,West,Ahmedabad,Office Supplies,Whiteboard,4,1199,0.1,4316.4,718.54,Card
+ORD-10299,2024-05-29,2024-05-31,CUST-1428,Consumer,West,Mumbai,Office Supplies,Stapler,3,249,0.2,597.6,154.92,UPI
+ORD-10300,2024-05-29,2024-06-03,CUST-1010,Consumer,South,Kochi,Office Supplies,Whiteboard,1,1199,0.05,1139.05,269.26,Card
+ORD-10301,2024-05-30,2024-06-01,CUST-1277,Corporate,North,Delhi,Clothing,Running Shoes,2,2999,0.1,5398.2,955.36,Card
+ORD-10302,2024-05-30,2024-06-03,CUST-1433,Corporate,South,Bengaluru,Clothing,Denim Jeans,2,1499,0,2998,1056.16,Card
+ORD-10303,2024-05-30,2024-06-03,CUST-1294,Consumer,North,Chandigarh,Electronics,Bluetooth Speaker,2,2799,0.15,4758.3,305.04,UPI
+ORD-10304,2024-05-31,2024-06-07,CUST-1065,Consumer,South,Kochi,Clothing,Denim Jeans,2,1499,0,2998,1050.93,UPI
+ORD-10305,2024-05-31,2024-06-01,CUST-1116,Consumer,West,Pune,Office Supplies,Gel Pen Set,1,199,0,199,102.47,UPI
+ORD-10306,2024-06-01,2024-06-03,CUST-1018,Consumer,North,Jaipur,Office Supplies,Gel Pen Set,4,199,0,796,280.22,Card
+ORD-10307,2024-06-01,2024-06-05,CUST-1127,Consumer,West,Ahmedabad,Clothing,Running Shoes,2,2999,0.2,4798.4,407.77,UPI
+ORD-10308,2024-06-02,2024-06-09,CUST-1297,Consumer,North,Lucknow,Clothing,Cotton T-Shirt,4,599,0.05,2276.2,773.13,Card
+ORD-10309,2024-06-02,2024-06-08,CUST-1027,Corporate,East,Kolkata,Office Supplies,Whiteboard,1,1199,0.05,1139.05,212.66,UPI
+ORD-10310,2024-06-02,2024-06-06,CUST-1192,Consumer,West,Mumbai,Clothing,Hoodie,2,1299,0.2,2078.4,272.31,UPI
+ORD-10311,2024-06-03,2024-06-04,CUST-1353,Consumer,South,Hyderabad,Electronics,Smartwatch,1,4499,0.05,4274.05,570.93,UPI
+ORD-10312,2024-06-04,2024-06-08,CUST-1248,Consumer,South,Hyderabad,Electronics,Mechanical Keyboard,1,3299,0.2,2639.2,-59.17,Cash on Delivery
+ORD-10313,2024-06-06,2024-06-11,CUST-1244,Corporate,South,Hyderabad,Clothing,Running Shoes,4,2999,0.1,10796.4,1917.14,Cash on Delivery
+ORD-10314,2024-06-06,2024-06-08,CUST-1281,Corporate,East,Kolkata,Electronics,Laptop Backpack,1,1499,0,1499,410.26,UPI
+ORD-10315,2024-06-06,2024-06-10,CUST-1127,Consumer,South,Hyderabad,Clothing,Formal Shirt,1,999,0,999,347.19,Cash on Delivery
+ORD-10316,2024-06-07,2024-06-09,CUST-1014,Consumer,North,Lucknow,Clothing,Formal Shirt,4,999,0,3996,1425.26,Card
+ORD-10317,2024-06-08,2024-06-10,CUST-1022,Corporate,South,Kochi,Office Supplies,Notebook Pack,4,299,0,1196,398.43,Card
+ORD-10318,2024-06-08,2024-06-10,CUST-1126,Consumer,East,Patna,Furniture,Bean Bag,3,2499,0.15,6372.45,428.47,UPI
+ORD-10319,2024-06-09,2024-06-13,CUST-1157,Corporate,North,Lucknow,Furniture,Bookshelf,1,4599,0,4599,635.27,UPI
+ORD-10320,2024-06-09,2024-06-12,CUST-1108,Consumer,East,Guwahati,Clothing,Denim Jeans,1,1499,0.1,1349.1,377.68,UPI
+ORD-10321,2024-06-09,2024-06-11,CUST-1113,Consumer,South,Kochi,Furniture,Study Table,5,8499,0.1,38245.5,361.21,UPI
+ORD-10322,2024-06-10,2024-06-12,CUST-1165,Consumer,North,Chandigarh,Office Supplies,Printer Paper A4,5,349,0,1745,472.9,UPI
+ORD-10323,2024-06-10,2024-06-12,CUST-1102,Consumer,West,Mumbai,Office Supplies,Whiteboard,3,1199,0,3597,919.2,UPI
+ORD-10324,2024-06-12,2024-06-14,CUST-1408,Consumer,South,Hyderabad,Office Supplies,Printer Paper A4,3,349,0,1047,286.3,UPI
+ORD-10325,2024-06-12,2024-06-16,CUST-1096,Consumer,East,Guwahati,Clothing,Cotton T-Shirt,3,599,0.2,1437.6,289.45,UPI
+ORD-10326,2024-06-14,2024-06-17,CUST-1274,Corporate,South,Chennai,Clothing,Denim Jeans,1,1499,0.1,1349.1,373.35,Card
+ORD-10327,2024-06-16,2024-06-18,CUST-1041,Consumer,West,Ahmedabad,Clothing,Formal Shirt,4,999,0.05,3796.2,1163.78,Net Banking
+ORD-10328,2024-06-17,2024-06-24,CUST-1054,Consumer,South,Kochi,Clothing,Denim Jeans,1,1499,0.05,1424.05,447.66,Cash on Delivery
+ORD-10329,2024-06-19,2024-06-25,CUST-1084,Consumer,East,Kolkata,Electronics,Laptop Backpack,4,1499,0,5996,1788.03,UPI
+ORD-10330,2024-06-20,2024-06-24,CUST-1144,Home Office,North,Jaipur,Electronics,Bluetooth Speaker,2,2799,0.05,5318.1,857.6,Card
+ORD-10331,2024-06-21,2024-06-25,CUST-1019,Consumer,North,Jaipur,Clothing,Cotton T-Shirt,1,599,0,599,208.88,Card
+ORD-10332,2024-06-22,2024-06-28,CUST-1086,Consumer,West,Ahmedabad,Clothing,Formal Shirt,3,999,0.05,2847.15,934.41,UPI
+ORD-10333,2024-06-22,2024-06-23,CUST-1254,Corporate,West,Surat,Electronics,Power Bank,1,1299,0,1299,313.52,Cash on Delivery
+ORD-10334,2024-06-22,2024-06-27,CUST-1061,Consumer,West,Surat,Furniture,Bookshelf,1,4599,0.1,4139.1,212.29,Cash on Delivery
+ORD-10335,2024-06-24,2024-07-01,CUST-1079,Home Office,West,Mumbai,Electronics,Smartwatch,1,4499,0.1,4049.1,402.79,Cash on Delivery
+ORD-10336,2024-06-25,2024-06-26,CUST-1406,Home Office,North,Jaipur,Office Supplies,Notebook Pack,1,299,0.05,284.05,122.94,Card
+ORD-10337,2024-06-25,2024-07-01,CUST-1366,Corporate,West,Mumbai,Office Supplies,Gel Pen Set,2,199,0.15,338.3,63.27,Card
+ORD-10338,2024-06-27,2024-07-04,CUST-1442,Corporate,South,Hyderabad,Electronics,Power Bank,4,1299,0.1,4676.4,777.4,UPI
+ORD-10339,2024-06-28,2024-06-29,CUST-1332,Corporate,North,Jaipur,Electronics,Wireless Earbuds,3,1999,0.1,5397.3,715.73,UPI
+ORD-10340,2024-06-28,2024-07-02,CUST-1265,Corporate,North,Jaipur,Furniture,Shoe Rack,1,1899,0.15,1614.15,102.59,UPI
+ORD-10341,2024-06-28,2024-07-02,CUST-1041,Consumer,North,Lucknow,Electronics,Wireless Earbuds,2,1999,0.05,3798.1,638.17,UPI
+ORD-10342,2024-06-29,2024-06-30,CUST-1238,Corporate,South,Kochi,Office Supplies,Notebook Pack,2,299,0,598,202.78,UPI
+ORD-10343,2024-06-29,2024-07-04,CUST-1017,Consumer,East,Guwahati,Office Supplies,Whiteboard,5,1199,0.1,5395.5,922.58,UPI
+ORD-10344,2024-06-29,2024-07-05,CUST-1193,Consumer,West,Surat,Clothing,Running Shoes,2,2999,0.15,5098.3,683.81,UPI
+ORD-10345,2024-06-30,2024-07-01,CUST-1039,Consumer,North,Chandigarh,Clothing,Hoodie,1,1299,0,1299,388.79,UPI
+ORD-10346,2024-06-30,2024-07-03,CUST-1384,Consumer,East,Patna,Office Supplies,Gel Pen Set,1,199,0,199,43.54,UPI
+ORD-10347,2024-07-01,2024-07-06,CUST-1162,Consumer,West,Surat,Office Supplies,Stapler,4,249,0.05,946.2,290.44,Card
+ORD-10348,2024-07-01,2024-07-08,CUST-1252,Consumer,West,Ahmedabad,Clothing,Running Shoes,1,2999,0,2999,786.22,UPI
+ORD-10349,2024-07-02,2024-07-09,CUST-1337,Consumer,West,Mumbai,Office Supplies,Desk Organizer,1,599,0.05,569.05,127.69,Cash on Delivery
+ORD-10350,2024-07-02,2024-07-06,CUST-1420,Consumer,East,Guwahati,Electronics,Power Bank,2,1299,0,2598,674.49,Cash on Delivery
+ORD-10351,2024-07-04,2024-07-09,CUST-1039,Corporate,West,Surat,Electronics,Wireless Earbuds,1,1999,0.1,1799.1,243.44,Net Banking
+ORD-10352,2024-07-04,2024-07-10,CUST-1417,Consumer,North,Delhi,Office Supplies,Whiteboard,3,1199,0.1,3237.3,567.57,UPI
+ORD-10353,2024-07-04,2024-07-09,CUST-1385,Consumer,South,Hyderabad,Office Supplies,Gel Pen Set,1,199,0,199,82.37,Cash on Delivery
+ORD-10354,2024-07-09,2024-07-10,CUST-1309,Consumer,South,Kochi,Electronics,Laptop Backpack,3,1499,0.1,4047.3,869.2,Card
+ORD-10355,2024-07-09,2024-07-15,CUST-1218,Consumer,West,Ahmedabad,Office Supplies,Stapler,3,249,0,747,263.28,Card
+ORD-10356,2024-07-10,2024-07-17,CUST-1324,Consumer,North,Chandigarh,Electronics,Laptop Backpack,3,1499,0,4497,1312.68,Card
+ORD-10357,2024-07-11,2024-07-17,CUST-1235,Corporate,West,Mumbai,Office Supplies,Desk Organizer,1,599,0.05,569.05,196.08,Card
+ORD-10358,2024-07-12,2024-07-15,CUST-1374,Consumer,North,Lucknow,Office Supplies,Printer Paper A4,2,349,0.05,663.1,170.82,UPI
+ORD-10359,2024-07-12,2024-07-15,CUST-1203,Consumer,North,Jaipur,Furniture,Study Table,5,8499,0,42495,4240.19,UPI
+ORD-10360,2024-07-14,2024-07-21,CUST-1401,Consumer,West,Pune,Office Supplies,Whiteboard,1,1199,0.1,1079.1,165.58,UPI
+ORD-10361,2024-07-15,2024-07-19,CUST-1152,Consumer,West,Pune,Furniture,Bean Bag,5,2499,0,12495,2480.56,Cash on Delivery
+ORD-10362,2024-07-16,2024-07-18,CUST-1364,Consumer,South,Kochi,Clothing,Hoodie,1,1299,0,1299,393.53,Net Banking
+ORD-10363,2024-07-17,2024-07-24,CUST-1164,Home Office,East,Patna,Clothing,Formal Shirt,1,999,0,999,387.41,Net Banking
+ORD-10364,2024-07-17,2024-07-21,CUST-1117,Consumer,West,Ahmedabad,Office Supplies,Whiteboard,3,1199,0.15,3057.45,387.92,Card
+ORD-10365,2024-07-19,2024-07-21,CUST-1092,Corporate,West,Surat,Electronics,Smartwatch,1,4499,0,4499,826.04,UPI
+ORD-10366,2024-07-21,2024-07-23,CUST-1252,Corporate,East,Guwahati,Furniture,Study Table,3,8499,0,25497,2559.68,UPI
+ORD-10367,2024-07-23,2024-07-30,CUST-1192,Home Office,South,Chennai,Office Supplies,Printer Paper A4,4,349,0,1396,417.73,UPI
+ORD-10368,2024-07-24,2024-07-26,CUST-1396,Consumer,West,Surat,Electronics,Bluetooth Speaker,2,2799,0,5598,1152.13,Net Banking
+ORD-10369,2024-07-25,2024-07-28,CUST-1118,Corporate,North,Chandigarh,Furniture,Office Chair,2,6999,0.05,13298.1,1030.44,Card
+ORD-10370,2024-07-26,2024-08-02,CUST-1193,Corporate,South,Hyderabad,Electronics,Power Bank,1,1299,0,1299,285.74,UPI
+ORD-10371,2024-07-26,2024-07-27,CUST-1202,Consumer,West,Mumbai,Clothing,Hoodie,2,1299,0,2598,860.1,Card
+ORD-10372,2024-07-26,2024-08-01,CUST-1313,Consumer,West,Surat,Electronics,Mechanical Keyboard,1,3299,0.2,2639.2,-28.85,Card
+ORD-10373,2024-07-28,2024-08-03,CUST-1149,Corporate,East,Guwahati,Office Supplies,Desk Organizer,2,599,0,1198,393.17,Cash on Delivery
+ORD-10374,2024-07-29,2024-08-02,CUST-1361,Consumer,South,Chennai,Electronics,Smartwatch,3,4499,0.05,12822.15,1709.26,UPI
+ORD-10375,2024-08-01,2024-08-05,CUST-1364,Corporate,South,Chennai,Office Supplies,Desk Organizer,2,599,0.15,1018.3,181.5,UPI
+ORD-10376,2024-08-01,2024-08-05,CUST-1040,Corporate,West,Surat,Clothing,Hoodie,1,1299,0,1299,451.4,UPI
+ORD-10377,2024-08-01,2024-08-06,CUST-1241,Consumer,North,Chandigarh,Electronics,Power Bank,4,1299,0,5196,1325.29,UPI
+ORD-10378,2024-08-02,2024-08-03,CUST-1160,Consumer,West,Pune,Office Supplies,Notebook Pack,1,299,0.2,239.2,69.63,Cash on Delivery
+ORD-10379,2024-08-02,2024-08-03,CUST-1075,Home Office,North,Jaipur,Clothing,Formal Shirt,1,999,0,999,366.43,UPI
+ORD-10380,2024-08-03,2024-08-04,CUST-1019,Consumer,West,Pune,Furniture,Bookshelf,2,4599,0.2,7358.4,-317.74,UPI
+ORD-10381,2024-08-03,2024-08-08,CUST-1236,Home Office,South,Bengaluru,Clothing,Running Shoes,3,2999,0,8997,2405.3,Card
+ORD-10382,2024-08-03,2024-08-06,CUST-1334,Consumer,South,Bengaluru,Furniture,Study Table,1,8499,0,8499,860.44,UPI
+ORD-10383,2024-08-03,2024-08-10,CUST-1052,Consumer,East,Guwahati,Electronics,Wireless Earbuds,1,1999,0,1999,407.28,Card
+ORD-10384,2024-08-04,2024-08-11,CUST-1050,Corporate,South,Hyderabad,Electronics,Smartwatch,1,4499,0,4499,787.64,Cash on Delivery
+ORD-10385,2024-08-04,2024-08-11,CUST-1183,Consumer,West,Ahmedabad,Electronics,Mechanical Keyboard,5,3299,0.1,14845.5,1176.13,Card
+ORD-10386,2024-08-04,2024-08-10,CUST-1212,Consumer,South,Chennai,Office Supplies,Whiteboard,1,1199,0,1199,281.28,Card
+ORD-10387,2024-08-04,2024-08-08,CUST-1415,Home Office,South,Hyderabad,Electronics,Smartwatch,3,4499,0.15,11472.45,545.49,Card
+ORD-10388,2024-08-05,2024-08-09,CUST-1139,Consumer,East,Bhubaneswar,Electronics,Bluetooth Speaker,1,2799,0,2799,564.84,UPI
+ORD-10389,2024-08-05,2024-08-07,CUST-1368,Home Office,South,Kochi,Electronics,Power Bank,1,1299,0.1,1169.1,199.2,Cash on Delivery
+ORD-10390,2024-08-05,2024-08-08,CUST-1447,Consumer,South,Hyderabad,Clothing,Denim Jeans,1,1499,0,1499,520.83,UPI
+ORD-10391,2024-08-06,2024-08-10,CUST-1190,Consumer,North,Jaipur,Furniture,Study Table,2,8499,0.15,14448.3,-518.19,Net Banking
+ORD-10392,2024-08-07,2024-08-10,CUST-1360,Consumer,West,Surat,Clothing,Hoodie,1,1299,0,1299,424.83,UPI
+ORD-10393,2024-08-08,2024-08-09,CUST-1219,Consumer,East,Bhubaneswar,Office Supplies,Notebook Pack,1,299,0.2,239.2,38.91,UPI
+ORD-10394,2024-08-09,2024-08-10,CUST-1078,Home Office,South,Bengaluru,Office Supplies,Desk Organizer,1,599,0.05,569.05,123.99,UPI
+ORD-10395,2024-08-11,2024-08-12,CUST-1287,Consumer,South,Kochi,Office Supplies,Desk Organizer,1,599,0,599,166.09,UPI
+ORD-10396,2024-08-11,2024-08-14,CUST-1254,Corporate,North,Chandigarh,Office Supplies,Desk Organizer,4,599,0.1,2156.4,529.36,UPI
+ORD-10397,2024-08-11,2024-08-17,CUST-1171,Home Office,South,Chennai,Electronics,Wireless Earbuds,2,1999,0,3998,850.92,Cash on Delivery
+ORD-10398,2024-08-12,2024-08-19,CUST-1224,Corporate,West,Surat,Electronics,Laptop Backpack,1,1499,0,1499,413.02,Cash on Delivery
+ORD-10399,2024-08-13,2024-08-15,CUST-1091,Consumer,East,Bhubaneswar,Office Supplies,Notebook Pack,2,299,0,598,247.41,Card
+ORD-10400,2024-08-14,2024-08-15,CUST-1164,Consumer,East,Patna,Office Supplies,Printer Paper A4,1,349,0.2,279.2,-0.76,UPI
+ORD-10401,2024-08-14,2024-08-18,CUST-1305,Corporate,North,Chandigarh,Furniture,Bean Bag,1,2499,0,2499,539.5,UPI
+ORD-10402,2024-08-14,2024-08-19,CUST-1185,Consumer,West,Mumbai,Clothing,Cotton T-Shirt,3,599,0.1,1617.3,514.06,UPI
+ORD-10403,2024-08-14,2024-08-20,CUST-1381,Consumer,West,Mumbai,Clothing,Cotton T-Shirt,2,599,0.15,1018.3,288.43,UPI
+ORD-10404,2024-08-15,2024-08-21,CUST-1155,Corporate,North,Lucknow,Clothing,Running Shoes,2,2999,0.1,5398.2,963.72,Card
+ORD-10405,2024-08-15,2024-08-20,CUST-1421,Consumer,North,Chandigarh,Furniture,Bean Bag,2,2499,0,4998,1001.08,Card
+ORD-10406,2024-08-16,2024-08-21,CUST-1435,Corporate,South,Kochi,Electronics,Power Bank,1,1299,0,1299,305.95,UPI
+ORD-10407,2024-08-16,2024-08-23,CUST-1174,Consumer,South,Chennai,Clothing,Denim Jeans,4,1499,0.1,5396.4,1437.9,Card
+ORD-10408,2024-08-18,2024-08-23,CUST-1345,Home Office,North,Jaipur,Electronics,Power Bank,1,1299,0.05,1234.05,257.08,Net Banking
+ORD-10409,2024-08-19,2024-08-23,CUST-1401,Consumer,South,Kochi,Office Supplies,Desk Organizer,2,599,0,1198,351.61,Card
+ORD-10410,2024-08-19,2024-08-21,CUST-1444,Consumer,North,Chandigarh,Office Supplies,Notebook Pack,1,299,0,299,73.68,Cash on Delivery
+ORD-10411,2024-08-19,2024-08-20,CUST-1020,Consumer,North,Delhi,Furniture,Bookshelf,4,4599,0.15,15636.6,109.26,Cash on Delivery
+ORD-10412,2024-08-20,2024-08-23,CUST-1103,Consumer,West,Mumbai,Clothing,Running Shoes,3,2999,0.2,7197.6,622.16,UPI
+ORD-10413,2024-08-21,2024-08-26,CUST-1217,Corporate,North,Chandigarh,Clothing,Running Shoes,1,2999,0,2999,788.57,Net Banking
+ORD-10414,2024-08-23,2024-08-27,CUST-1329,Consumer,West,Pune,Office Supplies,Printer Paper A4,3,349,0.15,889.95,102.95,Card
+ORD-10415,2024-08-24,2024-08-27,CUST-1274,Consumer,East,Bhubaneswar,Furniture,Office Chair,2,6999,0,13998,1688.93,Cash on Delivery
+ORD-10416,2024-08-24,2024-08-27,CUST-1212,Home Office,South,Hyderabad,Electronics,Power Bank,4,1299,0.1,4676.4,756.87,UPI
+ORD-10417,2024-08-24,2024-08-26,CUST-1367,Consumer,West,Mumbai,Electronics,Smartwatch,3,4499,0,13497,2424.7,Net Banking
+ORD-10418,2024-08-24,2024-08-29,CUST-1037,Home Office,South,Chennai,Clothing,Cotton T-Shirt,4,599,0.1,2156.4,643.52,Card
+ORD-10419,2024-08-26,2024-08-30,CUST-1214,Corporate,North,Chandigarh,Furniture,Office Chair,5,6999,0.05,33245.25,2490.68,UPI
+ORD-10420,2024-08-27,2024-09-01,CUST-1218,Home Office,South,Kochi,Furniture,Shoe Rack,1,1899,0,1899,316.72,UPI
+ORD-10421,2024-08-27,2024-08-30,CUST-1363,Consumer,East,Bhubaneswar,Clothing,Formal Shirt,3,999,0.05,2847.15,916.52,Net Banking
+ORD-10422,2024-08-28,2024-09-04,CUST-1346,Corporate,North,Jaipur,Electronics,Mechanical Keyboard,1,3299,0.1,2969.1,252.43,UPI
+ORD-10423,2024-08-28,2024-09-04,CUST-1033,Corporate,East,Patna,Electronics,Laptop Backpack,1,1499,0.1,1349.1,308.19,Cash on Delivery
+ORD-10424,2024-08-29,2024-09-01,CUST-1205,Corporate,West,Ahmedabad,Office Supplies,Stapler,1,249,0.2,199.2,51.1,Cash on Delivery
+ORD-10425,2024-08-30,2024-08-31,CUST-1414,Consumer,East,Bhubaneswar,Clothing,Hoodie,1,1299,0.2,1039.2,139.91,Cash on Delivery
+ORD-10426,2024-08-30,2024-09-05,CUST-1223,Consumer,West,Ahmedabad,Electronics,Power Bank,3,1299,0,3897,945.39,Cash on Delivery
+ORD-10427,2024-08-30,2024-09-06,CUST-1209,Home Office,West,Surat,Electronics,Bluetooth Speaker,1,2799,0,2799,580.27,Net Banking
+ORD-10428,2024-08-30,2024-08-31,CUST-1365,Consumer,East,Patna,Clothing,Cotton T-Shirt,2,599,0.1,1078.2,348.08,Card
+ORD-10429,2024-08-31,2024-09-02,CUST-1324,Corporate,West,Mumbai,Clothing,Cotton T-Shirt,3,599,0.1,1617.3,495.77,Card
+ORD-10430,2024-08-31,2024-09-02,CUST-1266,Consumer,North,Jaipur,Electronics,Bluetooth Speaker,4,2799,0,11196,2234.3,UPI
+ORD-10431,2024-08-31,2024-09-03,CUST-1171,Corporate,South,Chennai,Clothing,Formal Shirt,5,999,0.05,4745.25,1514.9,UPI
+ORD-10432,2024-08-31,2024-09-05,CUST-1224,Corporate,South,Bengaluru,Clothing,Cotton T-Shirt,3,599,0.2,1437.6,322.3,Card
+ORD-10433,2024-09-03,2024-09-04,CUST-1184,Corporate,South,Chennai,Clothing,Running Shoes,1,2999,0.15,2549.15,344.73,Cash on Delivery
+ORD-10434,2024-09-03,2024-09-08,CUST-1361,Home Office,North,Delhi,Electronics,Wireless Earbuds,2,1999,0.05,3798.1,625.98,Cash on Delivery
+ORD-10435,2024-09-03,2024-09-10,CUST-1409,Consumer,East,Bhubaneswar,Electronics,Power Bank,1,1299,0.1,1169.1,217.0,Card
+ORD-10436,2024-09-03,2024-09-04,CUST-1137,Consumer,South,Chennai,Clothing,Hoodie,1,1299,0,1299,464.32,Card
+ORD-10437,2024-09-04,2024-09-05,CUST-1438,Corporate,West,Pune,Furniture,Bookshelf,3,4599,0.2,11037.6,-430.75,UPI
+ORD-10438,2024-09-04,2024-09-07,CUST-1218,Consumer,East,Kolkata,Office Supplies,Stapler,3,249,0.1,672.3,229.94,Net Banking
+ORD-10439,2024-09-05,2024-09-09,CUST-1298,Consumer,West,Mumbai,Furniture,Office Chair,4,6999,0,27996,3320.69,Card
+ORD-10440,2024-09-06,2024-09-10,CUST-1447,Consumer,West,Ahmedabad,Electronics,Bluetooth Speaker,1,2799,0,2799,540.81,UPI
+ORD-10441,2024-09-07,2024-09-09,CUST-1156,Corporate,South,Hyderabad,Office Supplies,Notebook Pack,2,299,0,598,210.63,Card
+ORD-10442,2024-09-07,2024-09-10,CUST-1421,Consumer,West,Ahmedabad,Clothing,Denim Jeans,1,1499,0.1,1349.1,356.17,Card
+ORD-10443,2024-09-07,2024-09-08,CUST-1175,Consumer,West,Pune,Office Supplies,Whiteboard,1,1199,0.15,1019.15,110.3,Card
+ORD-10444,2024-09-08,2024-09-13,CUST-1151,Consumer,South,Kochi,Electronics,Smartwatch,1,4499,0.1,4049.1,388.1,Cash on Delivery
+ORD-10445,2024-09-08,2024-09-13,CUST-1045,Corporate,East,Bhubaneswar,Furniture,Bookshelf,1,4599,0.15,3909.15,4.91,UPI
+ORD-10446,2024-09-08,2024-09-10,CUST-1052,Consumer,East,Bhubaneswar,Clothing,Cotton T-Shirt,2,599,0.05,1138.1,401.77,Card
+ORD-10447,2024-09-08,2024-09-12,CUST-1077,Consumer,North,Chandigarh,Office Supplies,Whiteboard,1,1199,0.1,1079.1,163.16,UPI
+ORD-10448,2024-09-09,2024-09-11,CUST-1124,Consumer,West,Pune,Clothing,Denim Jeans,1,1499,0.05,1424.05,462.18,UPI
+ORD-10449,2024-09-09,2024-09-12,CUST-1243,Consumer,West,Mumbai,Clothing,Cotton T-Shirt,1,599,0.05,569.05,216.21,UPI
+ORD-10450,2024-09-10,2024-09-15,CUST-1089,Corporate,West,Mumbai,Electronics,Power Bank,2,1299,0.2,2078.4,135.33,UPI
+ORD-10451,2024-09-10,2024-09-15,CUST-1386,Consumer,North,Lucknow,Office Supplies,Stapler,1,249,0,249,86.29,UPI
+ORD-10452,2024-09-11,2024-09-18,CUST-1349,Consumer,North,Delhi,Clothing,Denim Jeans,1,1499,0,1499,540.33,Card
+ORD-10453,2024-09-11,2024-09-14,CUST-1238,Home Office,North,Jaipur,Electronics,Power Bank,3,1299,0.15,3312.45,419.9,Net Banking
+ORD-10454,2024-09-11,2024-09-17,CUST-1200,Corporate,South,Chennai,Furniture,Bookshelf,1,4599,0,4599,657.9,UPI
+ORD-10455,2024-09-12,2024-09-19,CUST-1332,Consumer,East,Bhubaneswar,Electronics,Bluetooth Speaker,3,2799,0.05,7977.15,1232.23,Cash on Delivery
+ORD-10456,2024-09-12,2024-09-17,CUST-1332,Corporate,West,Pune,Office Supplies,Notebook Pack,2,299,0.05,568.1,152.82,UPI
+ORD-10457,2024-09-13,2024-09-20,CUST-1448,Corporate,West,Ahmedabad,Electronics,Bluetooth Speaker,5,2799,0.2,11196.0,189.8,Cash on Delivery
+ORD-10458,2024-09-13,2024-09-19,CUST-1121,Consumer,East,Patna,Clothing,Hoodie,1,1299,0,1299,415.91,Net Banking
+ORD-10459,2024-09-14,2024-09-17,CUST-1174,Corporate,East,Kolkata,Electronics,Laptop Backpack,1,1499,0.05,1424.05,388.73,Net Banking
+ORD-10460,2024-09-14,2024-09-17,CUST-1377,Home Office,North,Lucknow,Clothing,Hoodie,2,1299,0,2598,867.78,UPI
+ORD-10461,2024-09-15,2024-09-19,CUST-1112,Home Office,East,Bhubaneswar,Office Supplies,Printer Paper A4,1,349,0,349,70.88,Card
+ORD-10462,2024-09-15,2024-09-19,CUST-1028,Consumer,North,Delhi,Electronics,Bluetooth Speaker,2,2799,0,5598,1141.61,UPI
+ORD-10463,2024-09-15,2024-09-20,CUST-1053,Home Office,South,Chennai,Clothing,Hoodie,3,1299,0.15,3312.45,661.35,Card
+ORD-10464,2024-09-16,2024-09-22,CUST-1045,Consumer,West,Surat,Clothing,Running Shoes,2,2999,0.05,5698.1,1320.67,UPI
+ORD-10465,2024-09-17,2024-09-21,CUST-1101,Corporate,South,Hyderabad,Clothing,Formal Shirt,3,999,0.1,2697.3,738.34,UPI
+ORD-10466,2024-09-18,2024-09-22,CUST-1370,Corporate,East,Kolkata,Clothing,Hoodie,4,1299,0.2,4156.8,595.56,UPI
+ORD-10467,2024-09-19,2024-09-26,CUST-1261,Corporate,South,Chennai,Electronics,Mechanical Keyboard,4,3299,0,13196,2242.82,Cash on Delivery
+ORD-10468,2024-09-19,2024-09-22,CUST-1343,Corporate,West,Pune,Electronics,Bluetooth Speaker,1,2799,0,2799,580.77,UPI
+ORD-10469,2024-09-19,2024-09-22,CUST-1204,Corporate,West,Ahmedabad,Clothing,Hoodie,4,1299,0.2,4156.8,592.35,UPI
+ORD-10470,2024-09-20,2024-09-21,CUST-1001,Consumer,South,Chennai,Clothing,Running Shoes,2,2999,0,5998,1627.07,Card
+ORD-10471,2024-09-21,2024-09-26,CUST-1232,Consumer,West,Ahmedabad,Electronics,Power Bank,2,1299,0.1,2338.2,350.59,Card
+ORD-10472,2024-09-22,2024-09-28,CUST-1270,Corporate,East,Bhubaneswar,Office Supplies,Stapler,1,249,0.2,199.2,69.63,UPI
+ORD-10473,2024-09-22,2024-09-28,CUST-1263,Consumer,South,Bengaluru,Furniture,Office Chair,1,6999,0.15,5949.15,-59.98,UPI
+ORD-10474,2024-09-23,2024-09-24,CUST-1217,Consumer,North,Lucknow,Electronics,Power Bank,5,1299,0.2,5196.0,340.69,Card
+ORD-10475,2024-09-23,2024-09-25,CUST-1340,Consumer,North,Chandigarh,Clothing,Cotton T-Shirt,1,599,0,599,225.14,UPI
+ORD-10476,2024-09-23,2024-09-25,CUST-1118,Consumer,West,Ahmedabad,Electronics,Wireless Earbuds,1,1999,0.2,1599.2,42.94,Cash on Delivery
+ORD-10477,2024-09-24,2024-09-27,CUST-1073,Consumer,North,Jaipur,Electronics,Mechanical Keyboard,2,3299,0.1,5938.2,437.48,UPI
+ORD-10478,2024-09-24,2024-09-30,CUST-1176,Consumer,East,Patna,Electronics,Wireless Earbuds,2,1999,0.1,3598.2,481.89,Cash on Delivery
+ORD-10479,2024-09-25,2024-10-01,CUST-1037,Corporate,South,Kochi,Office Supplies,Printer Paper A4,1,349,0,349,70.86,UPI
+ORD-10480,2024-09-25,2024-09-26,CUST-1147,Consumer,North,Lucknow,Office Supplies,Printer Paper A4,2,349,0.05,663.1,193.12,Cash on Delivery
+ORD-10481,2024-09-27,2024-10-03,CUST-1378,Consumer,East,Bhubaneswar,Office Supplies,Printer Paper A4,1,349,0.05,331.55,74.77,Card
+ORD-10482,2024-09-27,2024-10-01,CUST-1359,Corporate,South,Hyderabad,Office Supplies,Stapler,2,249,0,498,175.09,Net Banking
+ORD-10483,2024-09-27,2024-10-04,CUST-1310,Corporate,South,Hyderabad,Clothing,Denim Jeans,3,1499,0,4497,1608.47,Card
+ORD-10484,2024-09-28,2024-10-04,CUST-1239,Consumer,South,Bengaluru,Furniture,Bookshelf,2,4599,0,9198,1270.51,UPI
+ORD-10485,2024-09-28,2024-09-30,CUST-1305,Consumer,North,Delhi,Office Supplies,Desk Organizer,1,599,0.2,479.2,48.32,Net Banking
+ORD-10486,2024-09-28,2024-10-05,CUST-1262,Consumer,South,Hyderabad,Office Supplies,Gel Pen Set,3,199,0.1,537.3,204.4,Net Banking
+ORD-10487,2024-10-01,2024-10-04,CUST-1279,Corporate,West,Pune,Office Supplies,Gel Pen Set,1,199,0.15,169.15,13.79,Card
+ORD-10488,2024-10-01,2024-10-06,CUST-1175,Corporate,South,Hyderabad,Clothing,Formal Shirt,1,999,0.05,949.05,324.51,UPI
+ORD-10489,2024-10-02,2024-10-08,CUST-1412,Corporate,South,Hyderabad,Clothing,Running Shoes,1,2999,0.15,2549.15,378.3,UPI
+ORD-10490,2024-10-03,2024-10-10,CUST-1428,Home Office,South,Chennai,Office Supplies,Stapler,2,249,0.05,473.1,190.55,UPI
+ORD-10491,2024-10-03,2024-10-04,CUST-1215,Consumer,South,Kochi,Electronics,Power Bank,1,1299,0,1299,288.02,UPI
+ORD-10492,2024-10-03,2024-10-04,CUST-1266,Consumer,South,Hyderabad,Electronics,Smartwatch,3,4499,0.05,12822.15,1695.57,UPI
+ORD-10493,2024-10-04,2024-10-08,CUST-1018,Consumer,South,Chennai,Office Supplies,Whiteboard,1,1199,0,1199,351.56,Cash on Delivery
+ORD-10494,2024-10-04,2024-10-10,CUST-1233,Consumer,North,Jaipur,Electronics,Bluetooth Speaker,1,2799,0,2799,552.43,UPI
+ORD-10495,2024-10-06,2024-10-11,CUST-1236,Consumer,North,Jaipur,Electronics,Bluetooth Speaker,1,2799,0.15,2379.15,141.97,Net Banking
+ORD-10496,2024-10-06,2024-10-13,CUST-1345,Corporate,North,Jaipur,Electronics,Power Bank,2,1299,0.15,2208.3,229.54,Cash on Delivery
+ORD-10497,2024-10-07,2024-10-10,CUST-1011,Consumer,North,Delhi,Clothing,Hoodie,2,1299,0,2598,860.83,Net Banking
+ORD-10498,2024-10-07,2024-10-11,CUST-1090,Consumer,South,Chennai,Clothing,Hoodie,2,1299,0.05,2468.1,670.88,Cash on Delivery
+ORD-10499,2024-10-07,2024-10-14,CUST-1098,Corporate,North,Lucknow,Electronics,Mechanical Keyboard,1,3299,0,3299,528.57,Card
+ORD-10500,2024-10-07,2024-10-09,CUST-1198,Consumer,North,Delhi,Office Supplies,Stapler,3,249,0.1,672.3,223.78,UPI
+ORD-10501,2024-10-08,2024-10-09,CUST-1086,Corporate,East,Patna,Furniture,Bookshelf,1,4599,0.2,3679.2,-184.77,UPI
+ORD-10502,2024-10-08,2024-10-14,CUST-1321,Home Office,South,Kochi,Office Supplies,Printer Paper A4,1,349,0.1,314.1,76.41,Card
+ORD-10503,2024-10-08,2024-10-11,CUST-1019,Consumer,South,Bengaluru,Office Supplies,Gel Pen Set,1,199,0.2,159.2,11.07,UPI
+ORD-10504,2024-10-08,2024-10-10,CUST-1206,Consumer,South,Kochi,Office Supplies,Whiteboard,1,1199,0.05,1139.05,253.17,Net Banking
+ORD-10505,2024-10-09,2024-10-12,CUST-1429,Consumer,South,Bengaluru,Electronics,Wireless Earbuds,3,1999,0.05,5697.15,975.54,Card
+ORD-10506,2024-10-09,2024-10-16,CUST-1010,Corporate,West,Mumbai,Clothing,Denim Jeans,3,1499,0.1,4047.3,1047.84,Cash on Delivery
+ORD-10507,2024-10-10,2024-10-15,CUST-1007,Home Office,South,Bengaluru,Electronics,Wireless Earbuds,1,1999,0,1999,414.79,Cash on Delivery
+ORD-10508,2024-10-11,2024-10-14,CUST-1106,Consumer,East,Patna,Office Supplies,Whiteboard,1,1199,0,1199,299.39,Card
+ORD-10509,2024-10-11,2024-10-16,CUST-1121,Corporate,North,Jaipur,Furniture,Bean Bag,1,2499,0,2499,502.75,Card
+ORD-10510,2024-10-11,2024-10-15,CUST-1134,Consumer,West,Mumbai,Electronics,Wireless Earbuds,3,1999,0.05,5697.15,1005.41,Cash on Delivery
+ORD-10511,2024-10-11,2024-10-13,CUST-1011,Consumer,North,Delhi,Electronics,Power Bank,3,1299,0.05,3702.15,758.44,UPI
+ORD-10512,2024-10-11,2024-10-17,CUST-1403,Consumer,North,Jaipur,Furniture,Shoe Rack,1,1899,0,1899,375.09,Card
+ORD-10513,2024-10-11,2024-10-13,CUST-1152,Consumer,South,Hyderabad,Office Supplies,Stapler,1,249,0.15,211.65,31.8,UPI
+ORD-10514,2024-10-12,2024-10-19,CUST-1023,Consumer,South,Bengaluru,Furniture,Office Chair,1,6999,0,6999,823.31,UPI
+ORD-10515,2024-10-12,2024-10-15,CUST-1142,Consumer,East,Patna,Office Supplies,Printer Paper A4,1,349,0,349,74.8,UPI
+ORD-10516,2024-10-13,2024-10-20,CUST-1201,Corporate,West,Mumbai,Office Supplies,Desk Organizer,1,599,0,599,217.35,Card
+ORD-10517,2024-10-13,2024-10-18,CUST-1217,Consumer,East,Kolkata,Clothing,Hoodie,3,1299,0.2,3117.6,440.94,UPI
+ORD-10518,2024-10-13,2024-10-17,CUST-1038,Consumer,South,Hyderabad,Electronics,Laptop Backpack,1,1499,0.1,1349.1,293.08,UPI
+ORD-10519,2024-10-16,2024-10-17,CUST-1299,Consumer,East,Bhubaneswar,Furniture,Office Chair,3,6999,0.1,18897.3,558.74,UPI
+ORD-10520,2024-10-16,2024-10-21,CUST-1193,Consumer,North,Delhi,Electronics,Bluetooth Speaker,2,2799,0,5598,1120.38,UPI
+ORD-10521,2024-10-16,2024-10-22,CUST-1175,Consumer,North,Delhi,Furniture,Study Table,3,8499,0,25497,2514.9,UPI
+ORD-10522,2024-10-17,2024-10-18,CUST-1094,Consumer,West,Surat,Office Supplies,Whiteboard,2,1199,0.1,2158.2,393.2,UPI
+ORD-10523,2024-10-17,2024-10-21,CUST-1036,Corporate,North,Delhi,Clothing,Denim Jeans,1,1499,0.1,1349.1,388.7,Card
+ORD-10524,2024-10-17,2024-10-22,CUST-1326,Corporate,East,Patna,Clothing,Running Shoes,2,2999,0.15,5098.3,652.25,Cash on Delivery
+ORD-10525,2024-10-17,2024-10-18,CUST-1336,Home Office,South,Hyderabad,Electronics,Bluetooth Speaker,1,2799,0.1,2519.1,241.23,Net Banking
+ORD-10526,2024-10-17,2024-10-20,CUST-1238,Corporate,South,Chennai,Electronics,Laptop Backpack,1,1499,0.05,1424.05,338.64,Cash on Delivery
+ORD-10527,2024-10-18,2024-10-21,CUST-1029,Consumer,West,Ahmedabad,Office Supplies,Stapler,3,249,0.15,634.95,195.07,Card
+ORD-10528,2024-10-18,2024-10-19,CUST-1328,Consumer,South,Kochi,Clothing,Hoodie,2,1299,0.1,2338.2,593.45,UPI
+ORD-10529,2024-10-18,2024-10-22,CUST-1232,Consumer,West,Surat,Clothing,Formal Shirt,3,999,0.2,2397.6,400.87,Cash on Delivery
+ORD-10530,2024-10-19,2024-10-20,CUST-1177,Consumer,South,Hyderabad,Electronics,Mechanical Keyboard,1,3299,0.1,2969.1,237.37,Card
+ORD-10531,2024-10-19,2024-10-20,CUST-1192,Corporate,East,Kolkata,Furniture,Shoe Rack,1,1899,0,1899,362.89,UPI
+ORD-10532,2024-10-20,2024-10-24,CUST-1271,Home Office,South,Kochi,Office Supplies,Stapler,2,249,0,498,211.6,Card
+ORD-10533,2024-10-21,2024-10-27,CUST-1215,Consumer,South,Hyderabad,Furniture,Office Chair,5,6999,0,34995,4176.58,Net Banking
+ORD-10534,2024-10-21,2024-10-24,CUST-1311,Consumer,West,Pune,Electronics,Power Bank,3,1299,0.05,3702.15,724.84,Net Banking
+ORD-10535,2024-10-21,2024-10-27,CUST-1383,Corporate,North,Lucknow,Office Supplies,Notebook Pack,2,299,0.05,568.1,193.97,Card
+ORD-10536,2024-10-21,2024-10-24,CUST-1332,Home Office,South,Chennai,Electronics,Smartwatch,1,4499,0.2,3599.2,14.6,UPI
+ORD-10537,2024-10-21,2024-10-27,CUST-1378,Consumer,South,Bengaluru,Office Supplies,Stapler,1,249,0.1,224.1,93.14,Cash on Delivery
+ORD-10538,2024-10-22,2024-10-26,CUST-1394,Consumer,South,Kochi,Office Supplies,Whiteboard,1,1199,0,1199,290.2,UPI
+ORD-10539,2024-10-23,2024-10-24,CUST-1329,Consumer,South,Hyderabad,Electronics,Bluetooth Speaker,2,2799,0.2,4478.4,120.61,UPI
+ORD-10540,2024-10-23,2024-10-29,CUST-1026,Home Office,East,Kolkata,Furniture,Bookshelf,3,4599,0.2,11037.6,-426.13,Cash on Delivery
+ORD-10541,2024-10-23,2024-10-26,CUST-1013,Corporate,West,Mumbai,Clothing,Hoodie,2,1299,0,2598,851.13,Card
+ORD-10542,2024-10-24,2024-10-30,CUST-1284,Consumer,North,Jaipur,Furniture,Shoe Rack,2,1899,0.05,3608.1,461.35,Net Banking
+ORD-10543,2024-10-25,2024-10-26,CUST-1097,Consumer,South,Bengaluru,Office Supplies,Desk Organizer,1,599,0.15,509.15,72.0,UPI
+ORD-10544,2024-10-25,2024-10-30,CUST-1398,Home Office,East,Kolkata,Office Supplies,Printer Paper A4,1,349,0.1,314.1,75.05,Card
+ORD-10545,2024-10-25,2024-10-27,CUST-1265,Consumer,West,Pune,Electronics,Bluetooth Speaker,3,2799,0.05,7977.15,1267.8,Card
+ORD-10546,2024-10-25,2024-10-26,CUST-1281,Corporate,North,Chandigarh,Electronics,Bluetooth Speaker,1,2799,0.1,2519.1,309.75,Card
+ORD-10547,2024-10-25,2024-11-01,CUST-1322,Corporate,West,Surat,Furniture,Office Chair,4,6999,0,27996,3377.23,Cash on Delivery
+ORD-10548,2024-10-26,2024-11-01,CUST-1365,Corporate,West,Pune,Electronics,Wireless Earbuds,3,1999,0,5997,1302.13,Net Banking
+ORD-10549,2024-10-26,2024-10-31,CUST-1038,Corporate,West,Surat,Clothing,Formal Shirt,5,999,0.1,4495.5,1232.14,Net Banking
+ORD-10550,2024-10-26,2024-10-30,CUST-1381,Consumer,West,Mumbai,Office Supplies,Notebook Pack,4,299,0.1,1076.4,276.83,Card
+ORD-10551,2024-10-26,2024-10-31,CUST-1254,Corporate,North,Jaipur,Furniture,Office Chair,1,6999,0.15,5949.15,-92.36,UPI
+ORD-10552,2024-10-27,2024-11-01,CUST-1082,Consumer,South,Kochi,Electronics,Smartwatch,1,4499,0.05,4274.05,546.66,UPI
+ORD-10553,2024-10-27,2024-10-29,CUST-1246,Consumer,South,Bengaluru,Electronics,Power Bank,3,1299,0.2,3117.6,202.46,Net Banking
+ORD-10554,2024-10-28,2024-11-02,CUST-1402,Consumer,West,Ahmedabad,Electronics,Wireless Earbuds,1,1999,0.05,1899.05,333.44,Cash on Delivery
+ORD-10555,2024-10-28,2024-11-04,CUST-1214,Consumer,West,Ahmedabad,Clothing,Running Shoes,1,2999,0,2999,835.02,UPI
+ORD-10556,2024-10-28,2024-10-29,CUST-1427,Corporate,South,Bengaluru,Electronics,Wireless Earbuds,1,1999,0.1,1799.1,194.42,Card
+ORD-10557,2024-10-29,2024-11-04,CUST-1150,Consumer,South,Chennai,Office Supplies,Desk Organizer,1,599,0,599,202.88,UPI
+ORD-10558,2024-10-29,2024-11-03,CUST-1103,Consumer,West,Mumbai,Office Supplies,Notebook Pack,2,299,0.15,508.3,130.41,UPI
+ORD-10559,2024-10-29,2024-11-01,CUST-1440,Consumer,West,Pune,Clothing,Running Shoes,1,2999,0.1,2699.1,480.77,Cash on Delivery
+ORD-10560,2024-10-30,2024-11-01,CUST-1137,Corporate,East,Guwahati,Electronics,Bluetooth Speaker,1,2799,0.15,2379.15,179.08,Card
+ORD-10561,2024-10-30,2024-11-01,CUST-1197,Corporate,West,Ahmedabad,Office Supplies,Whiteboard,1,1199,0.05,1139.05,270.81,Card
+ORD-10562,2024-10-30,2024-11-04,CUST-1199,Corporate,South,Chennai,Clothing,Cotton T-Shirt,1,599,0.05,569.05,227.54,UPI
+ORD-10563,2024-10-30,2024-11-01,CUST-1404,Consumer,West,Surat,Electronics,Laptop Backpack,2,1499,0,2998,862.0,UPI
+ORD-10564,2024-10-30,2024-11-02,CUST-1284,Consumer,West,Surat,Electronics,Wireless Earbuds,3,1999,0.1,5397.3,680.24,UPI
+ORD-10565,2024-10-31,2024-11-03,CUST-1392,Consumer,West,Mumbai,Office Supplies,Notebook Pack,1,299,0,299,89.94,Cash on Delivery
+ORD-10566,2024-10-31,2024-11-05,CUST-1118,Corporate,South,Chennai,Clothing,Cotton T-Shirt,5,599,0.1,2695.5,857.38,UPI
+ORD-10567,2024-11-01,2024-11-02,CUST-1051,Consumer,South,Bengaluru,Electronics,Laptop Backpack,2,1499,0.1,2698.2,571.37,UPI
+ORD-10568,2024-11-01,2024-11-05,CUST-1428,Corporate,East,Patna,Electronics,Bluetooth Speaker,2,2799,0.15,4758.3,340.09,UPI
+ORD-10569,2024-11-01,2024-11-05,CUST-1355,Consumer,West,Pune,Electronics,Wireless Earbuds,1,1999,0,1999,479.25,UPI
+ORD-10570,2024-11-01,2024-11-04,CUST-1161,Consumer,North,Delhi,Office Supplies,Stapler,1,249,0,249,61.32,UPI
+ORD-10571,2024-11-02,2024-11-09,CUST-1109,Consumer,West,Surat,Furniture,Bookshelf,2,4599,0.1,8278.2,375.93,UPI
+ORD-10572,2024-11-02,2024-11-08,CUST-1323,Consumer,South,Chennai,Clothing,Hoodie,3,1299,0.1,3507.3,852.61,UPI
+ORD-10573,2024-11-02,2024-11-04,CUST-1446,Corporate,East,Kolkata,Electronics,Laptop Backpack,1,1499,0.05,1424.05,335.0,Cash on Delivery
+ORD-10574,2024-11-02,2024-11-05,CUST-1446,Consumer,South,Chennai,Furniture,Shoe Rack,4,1899,0,7596,1338.62,UPI
+ORD-10575,2024-11-02,2024-11-04,CUST-1098,Corporate,South,Kochi,Clothing,Running Shoes,1,2999,0,2999,783.17,Cash on Delivery
+ORD-10576,2024-11-03,2024-11-04,CUST-1305,Consumer,West,Mumbai,Office Supplies,Printer Paper A4,4,349,0,1396,351.55,Cash on Delivery
+ORD-10577,2024-11-03,2024-11-05,CUST-1015,Consumer,East,Guwahati,Office Supplies,Whiteboard,3,1199,0.1,3237.3,525.24,UPI
+ORD-10578,2024-11-03,2024-11-09,CUST-1122,Corporate,North,Lucknow,Electronics,Smartwatch,2,4499,0.05,8548.1,1125.71,UPI
+ORD-10579,2024-11-04,2024-11-07,CUST-1231,Consumer,South,Hyderabad,Electronics,Power Bank,4,1299,0.1,4676.4,762.32,UPI
+ORD-10580,2024-11-04,2024-11-07,CUST-1300,Corporate,North,Lucknow,Office Supplies,Whiteboard,1,1199,0.05,1139.05,275.87,UPI
+ORD-10581,2024-11-04,2024-11-06,CUST-1024,Corporate,East,Guwahati,Clothing,Denim Jeans,2,1499,0,2998,1067.7,Card
+ORD-10582,2024-11-04,2024-11-05,CUST-1412,Consumer,North,Lucknow,Electronics,Laptop Backpack,3,1499,0.15,3822.45,666.15,UPI
+ORD-10583,2024-11-04,2024-11-11,CUST-1136,Corporate,South,Bengaluru,Office Supplies,Desk Organizer,2,599,0.05,1138.1,347.39,Net Banking
+ORD-10584,2024-11-05,2024-11-11,CUST-1224,Corporate,West,Surat,Office Supplies,Stapler,1,249,0,249,98.76,UPI
+ORD-10585,2024-11-05,2024-11-06,CUST-1341,Corporate,South,Hyderabad,Furniture,Bookshelf,1,4599,0.05,4369.05,388.88,Card
+ORD-10586,2024-11-06,2024-11-07,CUST-1204,Consumer,West,Ahmedabad,Office Supplies,Desk Organizer,4,599,0.05,2276.2,608.61,UPI
+ORD-10587,2024-11-06,2024-11-10,CUST-1430,Consumer,North,Lucknow,Office Supplies,Notebook Pack,1,299,0,299,70.36,Card
+ORD-10588,2024-11-06,2024-11-10,CUST-1435,Corporate,South,Bengaluru,Furniture,Study Table,1,8499,0.15,7224.15,-261.25,Card
+ORD-10589,2024-11-07,2024-11-14,CUST-1036,Consumer,South,Chennai,Office Supplies,Gel Pen Set,1,199,0,199,109.45,Card
+ORD-10590,2024-11-07,2024-11-13,CUST-1001,Consumer,East,Patna,Electronics,Mechanical Keyboard,1,3299,0.1,2969.1,242.55,UPI
+ORD-10591,2024-11-08,2024-11-12,CUST-1114,Corporate,West,Surat,Electronics,Laptop Backpack,3,1499,0.05,4272.15,1123.25,Card
+ORD-10592,2024-11-08,2024-11-12,CUST-1203,Consumer,South,Kochi,Office Supplies,Desk Organizer,1,599,0,599,200.49,UPI
+ORD-10593,2024-11-09,2024-11-14,CUST-1150,Consumer,South,Chennai,Electronics,Wireless Earbuds,1,1999,0,1999,421.99,UPI
+ORD-10594,2024-11-09,2024-11-14,CUST-1304,Corporate,North,Lucknow,Furniture,Study Table,5,8499,0,42495,4231.79,Card
+ORD-10595,2024-11-09,2024-11-12,CUST-1145,Corporate,West,Ahmedabad,Electronics,Power Bank,3,1299,0.05,3702.15,744.97,Net Banking
+ORD-10596,2024-11-10,2024-11-14,CUST-1106,Consumer,West,Mumbai,Office Supplies,Notebook Pack,1,299,0.05,284.05,90.2,UPI
+ORD-10597,2024-11-10,2024-11-15,CUST-1414,Home Office,South,Bengaluru,Clothing,Cotton T-Shirt,1,599,0,599,210.46,UPI
+ORD-10598,2024-11-10,2024-11-14,CUST-1164,Corporate,South,Bengaluru,Electronics,Laptop Backpack,1,1499,0.05,1424.05,339.75,UPI
+ORD-10599,2024-11-10,2024-11-13,CUST-1180,Consumer,South,Bengaluru,Furniture,Bookshelf,2,4599,0,9198,1322.1,Card
+ORD-10600,2024-11-10,2024-11-16,CUST-1417,Corporate,East,Bhubaneswar,Office Supplies,Desk Organizer,2,599,0.15,1018.3,191.45,Net Banking
+ORD-10601,2024-11-11,2024-11-18,CUST-1249,Corporate,North,Lucknow,Electronics,Wireless Earbuds,1,1999,0.05,1899.05,319.41,Cash on Delivery
+ORD-10602,2024-11-11,2024-11-16,CUST-1092,Home Office,South,Kochi,Office Supplies,Whiteboard,2,1199,0,2398,658.71,Card
+ORD-10603,2024-11-11,2024-11-15,CUST-1429,Consumer,North,Jaipur,Electronics,Laptop Backpack,2,1499,0.1,2698.2,597.88,Card
+ORD-10604,2024-11-12,2024-11-15,CUST-1448,Corporate,North,Delhi,Electronics,Power Bank,5,1299,0,6495,1588.59,UPI
+ORD-10605,2024-11-12,2024-11-17,CUST-1199,Corporate,East,Guwahati,Electronics,Bluetooth Speaker,1,2799,0.1,2519.1,262.99,Cash on Delivery
+ORD-10606,2024-11-13,2024-11-20,CUST-1025,Home Office,South,Bengaluru,Office Supplies,Notebook Pack,3,299,0,897,311.36,UPI
+ORD-10607,2024-11-13,2024-11-16,CUST-1119,Consumer,South,Hyderabad,Electronics,Mechanical Keyboard,1,3299,0.05,3134.05,367.05,Net Banking
+ORD-10608,2024-11-13,2024-11-14,CUST-1092,Corporate,West,Ahmedabad,Office Supplies,Whiteboard,4,1199,0.05,4556.2,1008.86,UPI
+ORD-10609,2024-11-14,2024-11-17,CUST-1226,Consumer,East,Kolkata,Clothing,Cotton T-Shirt,2,599,0.05,1138.1,394.97,Card
+ORD-10610,2024-11-14,2024-11-15,CUST-1020,Corporate,South,Kochi,Clothing,Formal Shirt,4,999,0.1,3596.4,942.16,Card
+ORD-10611,2024-11-14,2024-11-21,CUST-1288,Consumer,West,Pune,Office Supplies,Stapler,2,249,0.1,448.2,122.32,Card
+ORD-10612,2024-11-14,2024-11-15,CUST-1435,Corporate,South,Hyderabad,Furniture,Office Chair,3,6999,0,20997,2500.93,UPI
+ORD-10613,2024-11-14,2024-11-19,CUST-1363,Home Office,North,Jaipur,Clothing,Formal Shirt,2,999,0.2,1598.4,323.9,UPI
+ORD-10614,2024-11-15,2024-11-19,CUST-1157,Corporate,West,Ahmedabad,Office Supplies,Desk Organizer,1,599,0,599,219.89,UPI
+ORD-10615,2024-11-15,2024-11-17,CUST-1435,Corporate,South,Chennai,Office Supplies,Gel Pen Set,1,199,0,199,41.73,Cash on Delivery
+ORD-10616,2024-11-15,2024-11-20,CUST-1285,Consumer,West,Ahmedabad,Electronics,Bluetooth Speaker,3,2799,0,8397,1659.11,Card
+ORD-10617,2024-11-15,2024-11-19,CUST-1127,Consumer,West,Surat,Clothing,Formal Shirt,1,999,0.15,849.15,219.77,UPI
+ORD-10618,2024-11-15,2024-11-22,CUST-1167,Corporate,East,Patna,Furniture,Bean Bag,3,2499,0.05,7122.15,1124.87,Net Banking
+ORD-10619,2024-11-16,2024-11-22,CUST-1343,Consumer,South,Chennai,Electronics,Smartwatch,2,4499,0.1,8098.2,717.96,UPI
+ORD-10620,2024-11-16,2024-11-18,CUST-1185,Consumer,East,Guwahati,Clothing,Hoodie,2,1299,0.05,2468.1,730.13,UPI
+ORD-10621,2024-11-16,2024-11-18,CUST-1295,Corporate,North,Jaipur,Clothing,Running Shoes,2,2999,0.1,5398.2,952.22,UPI
+ORD-10622,2024-11-17,2024-11-21,CUST-1260,Home Office,West,Mumbai,Office Supplies,Printer Paper A4,3,349,0,1047,284.76,Card
+ORD-10623,2024-11-17,2024-11-19,CUST-1166,Consumer,West,Surat,Furniture,Shoe Rack,1,1899,0,1899,335.46,Card
+ORD-10624,2024-11-18,2024-11-25,CUST-1242,Consumer,East,Patna,Furniture,Office Chair,1,6999,0.05,6649.05,462.57,UPI
+ORD-10625,2024-11-18,2024-11-21,CUST-1263,Home Office,South,Chennai,Electronics,Mechanical Keyboard,1,3299,0.15,2804.15,136.94,UPI
+ORD-10626,2024-11-19,2024-11-24,CUST-1032,Consumer,South,Kochi,Office Supplies,Notebook Pack,3,299,0.15,762.45,193.32,UPI
+ORD-10627,2024-11-19,2024-11-24,CUST-1406,Corporate,North,Delhi,Furniture,Office Chair,1,6999,0.15,5949.15,-74.9,Card
+ORD-10628,2024-11-20,2024-11-23,CUST-1066,Consumer,North,Jaipur,Electronics,Mechanical Keyboard,3,3299,0.2,7917.6,-118.98,Cash on Delivery
+ORD-10629,2024-11-20,2024-11-22,CUST-1146,Consumer,West,Surat,Electronics,Mechanical Keyboard,4,3299,0,13196,2254.76,UPI
+ORD-10630,2024-11-20,2024-11-22,CUST-1010,Consumer,West,Ahmedabad,Office Supplies,Desk Organizer,1,599,0.1,539.1,163.22,UPI
+ORD-10631,2024-11-20,2024-11-27,CUST-1408,Consumer,South,Chennai,Electronics,Power Bank,5,1299,0,6495,1650.12,Card
+ORD-10632,2024-11-20,2024-11-22,CUST-1001,Consumer,West,Ahmedabad,Office Supplies,Printer Paper A4,1,349,0,349,96.3,UPI
+ORD-10633,2024-11-20,2024-11-24,CUST-1448,Corporate,West,Pune,Clothing,Denim Jeans,3,1499,0,4497,1557.12,Card
+ORD-10634,2024-11-21,2024-11-27,CUST-1176,Consumer,South,Kochi,Clothing,Formal Shirt,2,999,0.1,1798.2,497.3,UPI
+ORD-10635,2024-11-22,2024-11-25,CUST-1027,Consumer,South,Hyderabad,Furniture,Bean Bag,1,2499,0.1,2249.1,245.59,UPI
+ORD-10636,2024-11-22,2024-11-25,CUST-1172,Consumer,South,Hyderabad,Electronics,Wireless Earbuds,1,1999,0.15,1699.15,147.88,Card
+ORD-10637,2024-11-23,2024-11-28,CUST-1221,Corporate,South,Chennai,Office Supplies,Stapler,1,249,0.15,211.65,40.0,UPI
+ORD-10638,2024-11-23,2024-11-29,CUST-1145,Consumer,North,Delhi,Clothing,Denim Jeans,4,1499,0.15,5096.6,1101.43,Card
+ORD-10639,2024-11-23,2024-11-27,CUST-1040,Consumer,East,Patna,Office Supplies,Whiteboard,5,1199,0.1,5395.5,934.2,Card
+ORD-10640,2024-11-24,2024-11-29,CUST-1149,Consumer,West,Ahmedabad,Clothing,Formal Shirt,2,999,0,1998,683.98,UPI
+ORD-10641,2024-11-24,2024-11-25,CUST-1062,Consumer,West,Surat,Clothing,Hoodie,1,1299,0,1299,446.23,Net Banking
+ORD-10642,2024-11-24,2024-11-29,CUST-1325,Corporate,South,Hyderabad,Electronics,Mechanical Keyboard,1,3299,0.2,2639.2,6.89,UPI
+ORD-10643,2024-11-24,2024-11-27,CUST-1367,Home Office,West,Surat,Electronics,Smartwatch,1,4499,0,4499,839.92,Card
+ORD-10644,2024-11-24,2024-11-26,CUST-1070,Consumer,North,Lucknow,Clothing,Cotton T-Shirt,1,599,0,599,264.57,Net Banking
+ORD-10645,2024-11-25,2024-11-27,CUST-1097,Corporate,North,Jaipur,Furniture,Study Table,2,8499,0,16998,1710.24,UPI
+ORD-10646,2024-11-25,2024-12-02,CUST-1345,Consumer,East,Kolkata,Electronics,Wireless Earbuds,1,1999,0.05,1899.05,315.19,Card
+ORD-10647,2024-11-25,2024-11-28,CUST-1048,Consumer,South,Chennai,Electronics,Smartwatch,2,4499,0,8998,1639.43,Cash on Delivery
+ORD-10648,2024-11-26,2024-12-02,CUST-1355,Consumer,North,Jaipur,Clothing,Cotton T-Shirt,1,599,0.1,539.1,170.07,Net Banking
+ORD-10649,2024-11-26,2024-12-01,CUST-1215,Consumer,North,Chandigarh,Electronics,Power Bank,2,1299,0,2598,687.67,Card
+ORD-10650,2024-11-27,2024-11-28,CUST-1278,Corporate,North,Chandigarh,Office Supplies,Whiteboard,2,1199,0,2398,632.26,Cash on Delivery
+ORD-10651,2024-11-27,2024-12-02,CUST-1366,Consumer,West,Ahmedabad,Office Supplies,Stapler,1,249,0,249,88.05,UPI
+ORD-10652,2024-11-27,2024-11-28,CUST-1124,Home Office,West,Ahmedabad,Clothing,Hoodie,3,1299,0.05,3702.15,1064.73,Card
+ORD-10653,2024-11-27,2024-11-30,CUST-1379,Corporate,North,Delhi,Office Supplies,Gel Pen Set,4,199,0.05,756.2,275.88,Card
+ORD-10654,2024-11-28,2024-12-03,CUST-1048,Corporate,West,Ahmedabad,Furniture,Shoe Rack,1,1899,0.2,1519.2,-6.55,UPI
+ORD-10655,2024-11-28,2024-12-02,CUST-1274,Corporate,East,Guwahati,Furniture,Study Table,1,8499,0.05,8074.05,414.57,Net Banking
+ORD-10656,2024-11-29,2024-12-06,CUST-1133,Consumer,South,Hyderabad,Clothing,Hoodie,1,1299,0,1299,449.59,UPI
+ORD-10657,2024-11-29,2024-11-30,CUST-1358,Consumer,North,Delhi,Electronics,Smartwatch,3,4499,0.2,10797.6,-30.32,Card
+ORD-10658,2024-11-29,2024-12-02,CUST-1426,Corporate,South,Hyderabad,Clothing,Hoodie,2,1299,0.05,2468.1,708.03,Card
+ORD-10659,2024-11-29,2024-11-30,CUST-1261,Consumer,South,Bengaluru,Electronics,Bluetooth Speaker,2,2799,0.15,4758.3,296.01,UPI
+ORD-10660,2024-11-29,2024-11-30,CUST-1282,Consumer,East,Patna,Electronics,Bluetooth Speaker,1,2799,0.15,2379.15,131.21,Net Banking
+ORD-10661,2024-11-29,2024-12-02,CUST-1358,Corporate,West,Surat,Electronics,Wireless Earbuds,1,1999,0,1999,452.65,UPI
+ORD-10662,2024-11-29,2024-12-06,CUST-1312,Corporate,East,Patna,Clothing,Denim Jeans,2,1499,0.15,2548.3,526.41,UPI
+ORD-10663,2024-11-30,2024-12-07,CUST-1340,Corporate,South,Kochi,Clothing,Cotton T-Shirt,2,599,0,1198,505.29,UPI
+ORD-10664,2024-12-01,2024-12-08,CUST-1288,Home Office,South,Hyderabad,Furniture,Bean Bag,1,2499,0,2499,474.56,Card
+ORD-10665,2024-12-01,2024-12-03,CUST-1059,Consumer,South,Kochi,Clothing,Denim Jeans,2,1499,0.1,2698.2,671.97,Card
+ORD-10666,2024-12-01,2024-12-04,CUST-1257,Consumer,North,Delhi,Clothing,Running Shoes,1,2999,0,2999,776.86,UPI
+ORD-10667,2024-12-02,2024-12-04,CUST-1220,Consumer,West,Ahmedabad,Electronics,Mechanical Keyboard,1,3299,0.1,2969.1,201.95,UPI
+ORD-10668,2024-12-02,2024-12-05,CUST-1057,Corporate,West,Mumbai,Electronics,Laptop Backpack,2,1499,0,2998,924.66,Card
+ORD-10669,2024-12-03,2024-12-04,CUST-1080,Corporate,South,Kochi,Office Supplies,Stapler,2,249,0.2,398.4,62.33,Cash on Delivery
+ORD-10670,2024-12-04,2024-12-10,CUST-1153,Consumer,West,Mumbai,Clothing,Denim Jeans,1,1499,0.1,1349.1,352.07,UPI
+ORD-10671,2024-12-04,2024-12-09,CUST-1133,Corporate,North,Lucknow,Clothing,Hoodie,1,1299,0.1,1169.1,256.71,UPI
+ORD-10672,2024-12-05,2024-12-11,CUST-1376,Consumer,South,Hyderabad,Office Supplies,Notebook Pack,1,299,0,299,101.28,Cash on Delivery
+ORD-10673,2024-12-05,2024-12-10,CUST-1312,Consumer,West,Ahmedabad,Clothing,Cotton T-Shirt,1,599,0.2,479.2,133.62,UPI
+ORD-10674,2024-12-05,2024-12-12,CUST-1315,Consumer,South,Chennai,Office Supplies,Stapler,3,249,0,747,293.38,UPI
+ORD-10675,2024-12-05,2024-12-06,CUST-1022,Consumer,South,Hyderabad,Clothing,Formal Shirt,1,999,0,999,336.61,Net Banking
+ORD-10676,2024-12-05,2024-12-06,CUST-1077,Corporate,West,Pune,Electronics,Smartwatch,3,4499,0,13497,2468.86,UPI
+ORD-10677,2024-12-05,2024-12-11,CUST-1162,Consumer,South,Hyderabad,Electronics,Wireless Earbuds,1,1999,0,1999,470.29,Card
+ORD-10678,2024-12-06,2024-12-09,CUST-1150,Consumer,West,Pune,Clothing,Hoodie,5,1299,0,6495,2135.29,Card
+ORD-10679,2024-12-07,2024-12-12,CUST-1011,Corporate,South,Kochi,Office Supplies,Whiteboard,2,1199,0,2398,621.07,UPI
+ORD-10680,2024-12-08,2024-12-13,CUST-1162,Consumer,North,Delhi,Clothing,Formal Shirt,1,999,0,999,387.87,Net Banking
+ORD-10681,2024-12-08,2024-12-12,CUST-1069,Consumer,West,Mumbai,Electronics,Laptop Backpack,5,1499,0,7495,2222.03,UPI
+ORD-10682,2024-12-08,2024-12-09,CUST-1175,Consumer,West,Mumbai,Electronics,Smartwatch,3,4499,0,13497,2462.03,Cash on Delivery
+ORD-10683,2024-12-09,2024-12-16,CUST-1174,Corporate,West,Surat,Clothing,Running Shoes,1,2999,0,2999,842.04,UPI
+ORD-10684,2024-12-10,2024-12-15,CUST-1360,Consumer,South,Hyderabad,Clothing,Cotton T-Shirt,3,599,0.15,1527.45,381.99,UPI
+ORD-10685,2024-12-10,2024-12-15,CUST-1263,Consumer,West,Mumbai,Office Supplies,Desk Organizer,1,599,0,599,167.8,Card
+ORD-10686,2024-12-10,2024-12-16,CUST-1154,Corporate,West,Surat,Clothing,Formal Shirt,1,999,0.15,849.15,192.76,UPI
+ORD-10687,2024-12-10,2024-12-15,CUST-1449,Home Office,North,Delhi,Furniture,Shoe Rack,1,1899,0,1899,349.93,UPI
+ORD-10688,2024-12-10,2024-12-15,CUST-1138,Consumer,East,Guwahati,Clothing,Denim Jeans,2,1499,0.1,2698.2,729.01,UPI
+ORD-10689,2024-12-11,2024-12-17,CUST-1182,Corporate,South,Chennai,Clothing,Cotton T-Shirt,1,599,0.15,509.15,173.75,Card
+ORD-10690,2024-12-11,2024-12-18,CUST-1194,Home Office,West,Surat,Office Supplies,Whiteboard,1,1199,0.05,1139.05,262.5,UPI
+ORD-10691,2024-12-12,2024-12-13,CUST-1329,Consumer,North,Delhi,Clothing,Denim Jeans,3,1499,0.05,4272.15,1337.16,UPI
+ORD-10692,2024-12-12,2024-12-16,CUST-1416,Consumer,South,Chennai,Furniture,Study Table,1,8499,0,8499,841.16,UPI
+ORD-10693,2024-12-12,2024-12-19,CUST-1400,Consumer,North,Delhi,Clothing,Formal Shirt,1,999,0.15,849.15,197.43,UPI
+ORD-10694,2024-12-13,2024-12-18,CUST-1338,Corporate,East,Patna,Electronics,Smartwatch,2,4499,0.1,8098.2,751.6,Net Banking
+ORD-10695,2024-12-14,2024-12-16,CUST-1249,Corporate,East,Guwahati,Furniture,Study Table,1,8499,0.15,7224.15,-269.07,UPI
+ORD-10696,2024-12-14,2024-12-16,CUST-1291,Consumer,East,Patna,Electronics,Bluetooth Speaker,1,2799,0,2799,581.14,UPI
+ORD-10697,2024-12-15,2024-12-18,CUST-1121,Consumer,East,Guwahati,Clothing,Running Shoes,1,2999,0.05,2849.05,654.97,Card
+ORD-10698,2024-12-15,2024-12-21,CUST-1069,Corporate,North,Chandigarh,Clothing,Cotton T-Shirt,2,599,0,1198,448.08,UPI
+ORD-10699,2024-12-15,2024-12-19,CUST-1016,Corporate,East,Bhubaneswar,Furniture,Bean Bag,3,2499,0,7497,1497.36,UPI
+ORD-10700,2024-12-15,2024-12-19,CUST-1190,Consumer,South,Kochi,Furniture,Office Chair,2,6999,0,13998,1651.55,Card
+ORD-10701,2024-12-15,2024-12-18,CUST-1134,Consumer,East,Patna,Electronics,Bluetooth Speaker,1,2799,0.05,2659.05,425.32,UPI
+ORD-10702,2024-12-15,2024-12-18,CUST-1196,Consumer,South,Chennai,Furniture,Bean Bag,3,2499,0.1,6747.3,777.73,UPI
+ORD-10703,2024-12-16,2024-12-23,CUST-1211,Corporate,East,Guwahati,Office Supplies,Whiteboard,1,1199,0,1199,316.71,Cash on Delivery
+ORD-10704,2024-12-17,2024-12-23,CUST-1364,Consumer,West,Ahmedabad,Electronics,Smartwatch,2,4499,0,8998,1633.83,UPI
+ORD-10705,2024-12-17,2024-12-23,CUST-1011,Consumer,East,Bhubaneswar,Electronics,Smartwatch,2,4499,0,8998,1636.47,UPI
+ORD-10706,2024-12-18,2024-12-21,CUST-1282,Consumer,South,Bengaluru,Furniture,Study Table,1,8499,0,8499,888.94,UPI
+ORD-10707,2024-12-18,2024-12-25,CUST-1336,Consumer,North,Chandigarh,Electronics,Wireless Earbuds,1,1999,0.1,1799.1,233.04,UPI
+ORD-10708,2024-12-19,2024-12-20,CUST-1437,Home Office,South,Hyderabad,Office Supplies,Stapler,3,249,0.1,672.3,180.53,Card
+ORD-10709,2024-12-19,2024-12-23,CUST-1010,Home Office,South,Bengaluru,Clothing,Cotton T-Shirt,1,599,0.05,569.05,208.12,Card
+ORD-10710,2024-12-19,2024-12-20,CUST-1209,Consumer,West,Surat,Electronics,Wireless Earbuds,2,1999,0,3998,910.08,UPI
+ORD-10711,2024-12-20,2024-12-27,CUST-1281,Consumer,North,Lucknow,Furniture,Shoe Rack,1,1899,0,1899,301.87,UPI
+ORD-10712,2024-12-21,2024-12-25,CUST-1415,Consumer,North,Lucknow,Furniture,Office Chair,1,6999,0,6999,834.06,Card
+ORD-10713,2024-12-22,2024-12-24,CUST-1084,Home Office,North,Chandigarh,Clothing,Hoodie,5,1299,0,6495,2104.13,Card
+ORD-10714,2024-12-22,2024-12-25,CUST-1018,Corporate,East,Guwahati,Electronics,Smartwatch,1,4499,0.15,3824.15,180.32,Net Banking
+ORD-10715,2024-12-22,2024-12-23,CUST-1087,Consumer,North,Jaipur,Electronics,Bluetooth Speaker,1,2799,0.1,2519.1,302.04,UPI
+ORD-10716,2024-12-23,2024-12-24,CUST-1422,Corporate,West,Surat,Office Supplies,Whiteboard,4,1199,0.1,4316.4,750.42,Cash on Delivery
+ORD-10717,2024-12-23,2024-12-28,CUST-1294,Corporate,South,Chennai,Clothing,Running Shoes,3,2999,0,8997,2438.06,Net Banking
+ORD-10718,2024-12-24,2024-12-31,CUST-1045,Corporate,South,Bengaluru,Clothing,Hoodie,2,1299,0.1,2338.2,599.16,UPI
+ORD-10719,2024-12-24,2024-12-25,CUST-1355,Consumer,South,Bengaluru,Furniture,Shoe Rack,3,1899,0.1,5127.3,492.64,UPI
+ORD-10720,2024-12-25,2024-12-26,CUST-1173,Corporate,West,Mumbai,Clothing,Formal Shirt,1,999,0.05,949.05,278.72,UPI
+ORD-10721,2024-12-25,2024-12-31,CUST-1165,Corporate,North,Chandigarh,Office Supplies,Gel Pen Set,3,199,0.1,537.3,136.65,Card
+ORD-10722,2024-12-25,2024-12-27,CUST-1351,Corporate,West,Mumbai,Electronics,Mechanical Keyboard,2,3299,0,6598,1156.57,Card
+ORD-10723,2024-12-26,2025-01-02,CUST-1036,Home Office,East,Patna,Office Supplies,Notebook Pack,2,299,0.2,478.4,70.23,UPI
+ORD-10724,2024-12-26,2024-12-29,CUST-1348,Consumer,South,Chennai,Electronics,Mechanical Keyboard,2,3299,0.15,5608.3,196.4,UPI
+ORD-10725,2024-12-27,2024-12-29,CUST-1255,Corporate,West,Pune,Office Supplies,Gel Pen Set,1,199,0,199,71.65,Cash on Delivery
+ORD-10726,2024-12-27,2025-01-02,CUST-1355,Consumer,South,Bengaluru,Office Supplies,Notebook Pack,1,299,0,299,86.05,UPI
+ORD-10727,2024-12-28,2024-12-29,CUST-1040,Corporate,West,Surat,Electronics,Laptop Backpack,1,1499,0,1499,430.8,UPI
+ORD-10728,2024-12-29,2025-01-04,CUST-1409,Consumer,North,Chandigarh,Office Supplies,Desk Organizer,1,599,0.15,509.15,83.73,Card
+ORD-10729,2024-12-29,2024-12-30,CUST-1038,Consumer,South,Kochi,Clothing,Hoodie,1,1299,0.15,1104.15,191.22,Net Banking
+ORD-10730,2024-12-29,2025-01-01,CUST-1210,Home Office,North,Jaipur,Electronics,Smartwatch,2,4499,0.05,8548.1,1130.12,UPI
+ORD-10731,2024-12-29,2025-01-02,CUST-1202,Consumer,North,Lucknow,Office Supplies,Stapler,1,249,0,249,71.56,Card
+ORD-10732,2024-12-30,2025-01-06,CUST-1091,Consumer,North,Jaipur,Office Supplies,Desk Organizer,2,599,0.1,1078.2,272.67,UPI
+ORD-10733,2024-12-30,2025-01-05,CUST-1140,Corporate,South,Bengaluru,Office Supplies,Gel Pen Set,1,199,0,199,60.5,UPI
+ORD-10734,2024-12-30,2025-01-02,CUST-1178,Consumer,East,Guwahati,Electronics,Laptop Backpack,5,1499,0.15,6370.75,1039.63,Card
+ORD-10735,2024-12-31,2025-01-02,CUST-1123,Consumer,South,Chennai,Furniture,Shoe Rack,4,1899,0.2,6076.8,6.67,UPI
+ORD-10736,2024-12-31,2025-01-04,CUST-1095,Consumer,West,Pune,Electronics,Smartwatch,2,4499,0,8998,1638.18,Cash on Delivery
+ORD-10737,2024-12-31,2025-01-03,CUST-1299,Consumer,South,Bengaluru,Furniture,Bookshelf,1,4599,0.1,4139.1,217.73,UPI
+ORD-10738,2024-12-31,2025-01-05,CUST-1169,Corporate,South,Kochi,Clothing,Cotton T-Shirt,1,599,0.05,569.05,181.49,UPI
+ORD-10739,2024-12-31,2025-01-06,CUST-1125,Consumer,South,Kochi,Electronics,Power Bank,4,1299,0.05,4936.2,1040.94,UPI
+ORD-10740,2024-12-31,2025-01-07,CUST-1247,Consumer,West,Pune,Electronics,Wireless Earbuds,1,1999,0,1999,465.89,UPI
+ORD-10741,2025-01-01,2025-01-07,CUST-1016,Consumer,South,Chennai,Office Supplies,Gel Pen Set,2,199,0.15,338.3,101.56,UPI
+ORD-10742,2025-01-02,2025-01-03,CUST-1172,Corporate,South,Kochi,Furniture,Bookshelf,1,4599,0,4599,627.29,UPI
+ORD-10743,2025-01-02,2025-01-05,CUST-1175,Home Office,North,Lucknow,Electronics,Laptop Backpack,1,1499,0.05,1424.05,371.13,Card
+ORD-10744,2025-01-02,2025-01-04,CUST-1410,Corporate,West,Surat,Electronics,Bluetooth Speaker,1,2799,0.05,2659.05,438.19,UPI
+ORD-10745,2025-01-02,2025-01-07,CUST-1131,Corporate,South,Chennai,Clothing,Hoodie,1,1299,0,1299,433.59,UPI
+ORD-10746,2025-01-02,2025-01-05,CUST-1267,Consumer,North,Lucknow,Office Supplies,Gel Pen Set,1,199,0,199,67.85,UPI
+ORD-10747,2025-01-03,2025-01-06,CUST-1269,Corporate,West,Surat,Office Supplies,Gel Pen Set,1,199,0.05,189.05,60.89,Card
+ORD-10748,2025-01-03,2025-01-08,CUST-1104,Corporate,North,Chandigarh,Office Supplies,Printer Paper A4,1,349,0.05,331.55,60.98,Card
+ORD-10749,2025-01-04,2025-01-10,CUST-1089,Consumer,South,Chennai,Office Supplies,Gel Pen Set,1,199,0.05,189.05,84.12,Card
+ORD-10750,2025-01-04,2025-01-06,CUST-1051,Home Office,South,Kochi,Electronics,Laptop Backpack,1,1499,0.1,1349.1,322.38,Card
+ORD-10751,2025-01-05,2025-01-07,CUST-1363,Consumer,South,Hyderabad,Clothing,Hoodie,4,1299,0.2,4156.8,632.89,Net Banking
+ORD-10752,2025-01-05,2025-01-07,CUST-1133,Consumer,South,Bengaluru,Electronics,Smartwatch,1,4499,0,4499,820.2,Net Banking
+ORD-10753,2025-01-05,2025-01-11,CUST-1176,Consumer,North,Delhi,Office Supplies,Desk Organizer,1,599,0.15,509.15,95.0,Net Banking
+ORD-10754,2025-01-06,2025-01-10,CUST-1182,Home Office,South,Kochi,Furniture,Office Chair,1,6999,0.05,6649.05,484.97,UPI
+ORD-10755,2025-01-06,2025-01-08,CUST-1377,Consumer,South,Chennai,Clothing,Hoodie,4,1299,0,5196,1677.27,UPI
+ORD-10756,2025-01-06,2025-01-10,CUST-1421,Corporate,West,Mumbai,Clothing,Formal Shirt,1,999,0.15,849.15,195.98,UPI
+ORD-10757,2025-01-08,2025-01-09,CUST-1119,Consumer,North,Chandigarh,Furniture,Office Chair,1,6999,0.05,6649.05,493.59,Card
+ORD-10758,2025-01-08,2025-01-10,CUST-1157,Corporate,North,Chandigarh,Electronics,Mechanical Keyboard,2,3299,0.05,6268.1,800.83,Cash on Delivery
+ORD-10759,2025-01-09,2025-01-12,CUST-1177,Home Office,South,Chennai,Office Supplies,Printer Paper A4,1,349,0,349,84.26,Card
+ORD-10760,2025-01-09,2025-01-13,CUST-1306,Consumer,North,Jaipur,Furniture,Bookshelf,2,4599,0,9198,1269.53,UPI
+ORD-10761,2025-01-09,2025-01-15,CUST-1330,Home Office,West,Mumbai,Furniture,Shoe Rack,1,1899,0,1899,357.89,UPI
+ORD-10762,2025-01-09,2025-01-12,CUST-1333,Consumer,South,Kochi,Electronics,Laptop Backpack,5,1499,0,7495,2268.16,Cash on Delivery
+ORD-10763,2025-01-10,2025-01-11,CUST-1025,Consumer,North,Jaipur,Electronics,Wireless Earbuds,5,1999,0.1,8995.5,1137.29,UPI
+ORD-10764,2025-01-11,2025-01-12,CUST-1242,Consumer,South,Kochi,Electronics,Laptop Backpack,2,1499,0,2998,910.74,Card
+ORD-10765,2025-01-11,2025-01-12,CUST-1233,Corporate,South,Hyderabad,Clothing,Formal Shirt,4,999,0,3996,1427.6,UPI
+ORD-10766,2025-01-12,2025-01-16,CUST-1175,Consumer,North,Chandigarh,Office Supplies,Gel Pen Set,1,199,0.05,189.05,58.79,Card
+ORD-10767,2025-01-12,2025-01-19,CUST-1292,Corporate,East,Guwahati,Furniture,Shoe Rack,2,1899,0.05,3608.1,526.82,UPI
+ORD-10768,2025-01-13,2025-01-20,CUST-1169,Consumer,South,Kochi,Electronics,Wireless Earbuds,1,1999,0.1,1799.1,257.32,Net Banking
+ORD-10769,2025-01-13,2025-01-18,CUST-1420,Consumer,West,Pune,Clothing,Formal Shirt,1,999,0.15,849.15,206.74,UPI
+ORD-10770,2025-01-14,2025-01-19,CUST-1089,Home Office,North,Delhi,Electronics,Power Bank,2,1299,0.05,2468.1,539.69,UPI
+ORD-10771,2025-01-14,2025-01-15,CUST-1099,Home Office,West,Surat,Office Supplies,Printer Paper A4,2,349,0.05,663.1,132.78,Card
+ORD-10772,2025-01-14,2025-01-17,CUST-1257,Consumer,South,Chennai,Clothing,Formal Shirt,2,999,0.2,1598.4,309.56,UPI
+ORD-10773,2025-01-14,2025-01-16,CUST-1086,Consumer,West,Pune,Office Supplies,Gel Pen Set,1,199,0.15,169.15,84.14,UPI
+ORD-10774,2025-01-14,2025-01-17,CUST-1079,Corporate,North,Lucknow,Clothing,Cotton T-Shirt,1,599,0.05,569.05,162.87,Card
+ORD-10775,2025-01-16,2025-01-22,CUST-1114,Corporate,East,Patna,Electronics,Mechanical Keyboard,1,3299,0.1,2969.1,205.73,Net Banking
+ORD-10776,2025-01-16,2025-01-17,CUST-1315,Corporate,South,Kochi,Electronics,Wireless Earbuds,2,1999,0.05,3798.1,675.34,Card
+ORD-10777,2025-01-17,2025-01-21,CUST-1260,Home Office,North,Jaipur,Furniture,Shoe Rack,2,1899,0,3798,699.58,UPI
+ORD-10778,2025-01-17,2025-01-21,CUST-1143,Home Office,West,Surat,Office Supplies,Notebook Pack,4,299,0,1196,430.34,UPI
+ORD-10779,2025-01-17,2025-01-19,CUST-1163,Consumer,North,Chandigarh,Electronics,Bluetooth Speaker,3,2799,0.1,7557.3,862.52,UPI
+ORD-10780,2025-01-18,2025-01-22,CUST-1049,Corporate,West,Surat,Office Supplies,Stapler,2,249,0,498,158.67,Card
+ORD-10781,2025-01-18,2025-01-22,CUST-1060,Consumer,South,Bengaluru,Clothing,Cotton T-Shirt,5,599,0.15,2545.75,650.31,Cash on Delivery
+ORD-10782,2025-01-18,2025-01-25,CUST-1008,Consumer,North,Delhi,Clothing,Cotton T-Shirt,1,599,0,599,246.7,Cash on Delivery
+ORD-10783,2025-01-18,2025-01-25,CUST-1183,Corporate,South,Bengaluru,Office Supplies,Printer Paper A4,1,349,0,349,95.72,UPI
+ORD-10784,2025-01-19,2025-01-24,CUST-1200,Consumer,South,Kochi,Electronics,Smartwatch,2,4499,0.1,8098.2,733.07,Card
+ORD-10785,2025-01-20,2025-01-26,CUST-1412,Consumer,East,Patna,Clothing,Running Shoes,4,2999,0,11996,3237.29,Card
+ORD-10786,2025-01-20,2025-01-22,CUST-1435,Home Office,North,Chandigarh,Clothing,Formal Shirt,1,999,0,999,376.48,UPI
+ORD-10787,2025-01-21,2025-01-25,CUST-1233,Consumer,West,Ahmedabad,Clothing,Formal Shirt,3,999,0,2997,1073.92,UPI
+ORD-10788,2025-01-21,2025-01-23,CUST-1035,Consumer,East,Guwahati,Furniture,Bookshelf,1,4599,0.1,4139.1,184.46,Card
+ORD-10789,2025-01-21,2025-01-26,CUST-1321,Consumer,West,Pune,Office Supplies,Printer Paper A4,1,349,0.1,314.1,52.95,Card
+ORD-10790,2025-01-22,2025-01-29,CUST-1144,Consumer,South,Bengaluru,Clothing,Running Shoes,1,2999,0,2999,832.14,Card
+ORD-10791,2025-01-22,2025-01-23,CUST-1024,Consumer,West,Mumbai,Furniture,Bookshelf,3,4599,0,13797,1912.92,UPI
+ORD-10792,2025-01-23,2025-01-25,CUST-1028,Home Office,North,Jaipur,Electronics,Power Bank,1,1299,0,1299,317.71,Card
+ORD-10793,2025-01-23,2025-01-25,CUST-1156,Corporate,North,Chandigarh,Clothing,Denim Jeans,2,1499,0,2998,1010.3,UPI
+ORD-10794,2025-01-23,2025-01-26,CUST-1346,Consumer,South,Bengaluru,Clothing,Denim Jeans,2,1499,0.15,2548.3,583.72,Card
+ORD-10795,2025-01-23,2025-01-25,CUST-1309,Consumer,West,Ahmedabad,Electronics,Power Bank,2,1299,0,2598,651.09,UPI
+ORD-10796,2025-01-24,2025-01-28,CUST-1346,Consumer,East,Kolkata,Furniture,Office Chair,1,6999,0,6999,846.3,Card
+ORD-10797,2025-01-24,2025-01-31,CUST-1354,Consumer,West,Mumbai,Clothing,Formal Shirt,3,999,0.2,2397.6,425.25,UPI
+ORD-10798,2025-01-25,2025-01-28,CUST-1331,Home Office,North,Delhi,Office Supplies,Printer Paper A4,2,349,0,698,207.65,Cash on Delivery
+ORD-10799,2025-01-26,2025-02-02,CUST-1005,Consumer,West,Pune,Electronics,Mechanical Keyboard,1,3299,0,3299,573.58,UPI
+ORD-10800,2025-01-27,2025-01-29,CUST-1293,Consumer,West,Mumbai,Clothing,Cotton T-Shirt,2,599,0,1198,473.11,UPI
+ORD-10801,2025-01-28,2025-02-02,CUST-1381,Consumer,South,Chennai,Electronics,Mechanical Keyboard,2,3299,0.2,5278.4,-81.5,UPI
+ORD-10802,2025-01-28,2025-02-03,CUST-1062,Corporate,West,Mumbai,Clothing,Cotton T-Shirt,2,599,0.1,1078.2,318.86,Card
+ORD-10803,2025-01-28,2025-02-01,CUST-1356,Consumer,East,Patna,Office Supplies,Notebook Pack,5,299,0,1495,512.1,Card
+ORD-10804,2025-01-28,2025-02-01,CUST-1261,Consumer,South,Bengaluru,Furniture,Shoe Rack,2,1899,0.05,3608.1,513.93,Card
+ORD-10805,2025-01-28,2025-01-30,CUST-1380,Corporate,North,Jaipur,Electronics,Mechanical Keyboard,2,3299,0,6598,1132.63,UPI
+ORD-10806,2025-01-29,2025-02-05,CUST-1375,Home Office,South,Hyderabad,Office Supplies,Desk Organizer,1,599,0,599,207.26,UPI
+ORD-10807,2025-01-29,2025-02-03,CUST-1141,Consumer,West,Mumbai,Electronics,Mechanical Keyboard,2,3299,0.05,6268.1,812.68,Cash on Delivery
+ORD-10808,2025-01-29,2025-02-05,CUST-1322,Corporate,West,Surat,Furniture,Office Chair,1,6999,0.1,6299.1,220.31,UPI
+ORD-10809,2025-01-29,2025-01-30,CUST-1265,Corporate,North,Jaipur,Electronics,Power Bank,1,1299,0,1299,349.02,Cash on Delivery
+ORD-10810,2025-01-30,2025-02-03,CUST-1317,Corporate,South,Kochi,Office Supplies,Printer Paper A4,3,349,0.05,994.65,221.25,UPI
+ORD-10811,2025-01-30,2025-02-04,CUST-1370,Consumer,West,Pune,Electronics,Bluetooth Speaker,1,2799,0.15,2379.15,144.92,Cash on Delivery
+ORD-10812,2025-01-31,2025-02-02,CUST-1022,Corporate,West,Ahmedabad,Electronics,Laptop Backpack,1,1499,0.05,1424.05,343.69,UPI
+ORD-10813,2025-02-01,2025-02-02,CUST-1002,Corporate,East,Patna,Office Supplies,Whiteboard,2,1199,0,2398,584.23,Net Banking
+ORD-10814,2025-02-02,2025-02-04,CUST-1227,Home Office,North,Lucknow,Electronics,Bluetooth Speaker,3,2799,0.05,7977.15,1211.63,Card
+ORD-10815,2025-02-03,2025-02-07,CUST-1058,Consumer,South,Chennai,Electronics,Smartwatch,3,4499,0.15,11472.45,549.94,Cash on Delivery
+ORD-10816,2025-02-03,2025-02-04,CUST-1192,Consumer,East,Kolkata,Furniture,Office Chair,4,6999,0.1,25196.4,759.52,UPI
+ORD-10817,2025-02-04,2025-02-05,CUST-1314,Consumer,West,Pune,Furniture,Bookshelf,2,4599,0.05,8738.1,836.21,Card
+ORD-10818,2025-02-04,2025-02-09,CUST-1031,Corporate,North,Jaipur,Office Supplies,Printer Paper A4,1,349,0,349,119.52,UPI
+ORD-10819,2025-02-05,2025-02-06,CUST-1062,Consumer,North,Delhi,Office Supplies,Printer Paper A4,1,349,0.2,279.2,64.91,UPI
+ORD-10820,2025-02-06,2025-02-12,CUST-1156,Corporate,South,Hyderabad,Electronics,Laptop Backpack,1,1499,0.15,1274.15,211.82,Card
+ORD-10821,2025-02-06,2025-02-10,CUST-1450,Consumer,North,Lucknow,Electronics,Power Bank,3,1299,0,3897,997.73,UPI
+ORD-10822,2025-02-06,2025-02-12,CUST-1375,Consumer,West,Pune,Electronics,Mechanical Keyboard,1,3299,0.15,2804.15,63.9,UPI
+ORD-10823,2025-02-07,2025-02-14,CUST-1257,Consumer,South,Kochi,Furniture,Shoe Rack,1,1899,0,1899,340.6,UPI
+ORD-10824,2025-02-07,2025-02-09,CUST-1434,Consumer,South,Chennai,Clothing,Cotton T-Shirt,3,599,0,1797,732.3,Card
+ORD-10825,2025-02-07,2025-02-12,CUST-1057,Home Office,North,Delhi,Electronics,Power Bank,1,1299,0.05,1234.05,250.48,UPI
+ORD-10826,2025-02-08,2025-02-09,CUST-1404,Consumer,West,Mumbai,Office Supplies,Desk Organizer,1,599,0,599,172.46,UPI
+ORD-10827,2025-02-10,2025-02-17,CUST-1169,Consumer,East,Bhubaneswar,Office Supplies,Printer Paper A4,2,349,0.1,628.2,134.4,Card
+ORD-10828,2025-02-10,2025-02-12,CUST-1352,Corporate,West,Surat,Office Supplies,Printer Paper A4,1,349,0.1,314.1,26.82,UPI
+ORD-10829,2025-02-10,2025-02-12,CUST-1396,Corporate,South,Kochi,Clothing,Hoodie,1,1299,0.1,1169.1,312.58,UPI
+ORD-10830,2025-02-11,2025-02-16,CUST-1166,Consumer,East,Kolkata,Office Supplies,Printer Paper A4,1,349,0.1,314.1,98.11,UPI
+ORD-10831,2025-02-11,2025-02-13,CUST-1097,Consumer,West,Surat,Office Supplies,Notebook Pack,2,299,0,598,182.96,Card
+ORD-10832,2025-02-11,2025-02-15,CUST-1130,Corporate,West,Ahmedabad,Office Supplies,Whiteboard,1,1199,0.1,1079.1,217.0,Card
+ORD-10833,2025-02-12,2025-02-14,CUST-1181,Consumer,South,Bengaluru,Office Supplies,Gel Pen Set,3,199,0.05,567.15,186.3,Card
+ORD-10834,2025-02-12,2025-02-13,CUST-1071,Home Office,West,Mumbai,Electronics,Bluetooth Speaker,2,2799,0.1,5038.2,567.44,UPI
+ORD-10835,2025-02-12,2025-02-14,CUST-1245,Consumer,East,Patna,Office Supplies,Printer Paper A4,1,349,0.05,331.55,117.28,Card
+ORD-10836,2025-02-13,2025-02-18,CUST-1212,Consumer,West,Pune,Office Supplies,Desk Organizer,1,599,0,599,182.05,Cash on Delivery
+ORD-10837,2025-02-14,2025-02-21,CUST-1101,Corporate,West,Mumbai,Electronics,Power Bank,5,1299,0.15,5520.75,633.74,Card
+ORD-10838,2025-02-14,2025-02-19,CUST-1215,Home Office,West,Mumbai,Clothing,Denim Jeans,2,1499,0.05,2848.1,846.65,Card
+ORD-10839,2025-02-15,2025-02-22,CUST-1105,Corporate,North,Chandigarh,Electronics,Bluetooth Speaker,1,2799,0.05,2659.05,416.55,Net Banking
+ORD-10840,2025-02-15,2025-02-18,CUST-1318,Consumer,East,Guwahati,Furniture,Bean Bag,2,2499,0.2,3998.4,110.52,Card
+ORD-10841,2025-02-15,2025-02-19,CUST-1074,Consumer,West,Surat,Clothing,Hoodie,1,1299,0.1,1169.1,309.69,Card
+ORD-10842,2025-02-15,2025-02-19,CUST-1269,Corporate,South,Bengaluru,Office Supplies,Whiteboard,1,1199,0.05,1139.05,211.67,Net Banking
+ORD-10843,2025-02-16,2025-02-23,CUST-1234,Consumer,East,Bhubaneswar,Electronics,Power Bank,1,1299,0.15,1104.15,117.87,Card
+ORD-10844,2025-02-17,2025-02-24,CUST-1046,Consumer,West,Ahmedabad,Electronics,Laptop Backpack,2,1499,0.05,2848.1,730.51,Net Banking
+ORD-10845,2025-02-18,2025-02-22,CUST-1362,Consumer,South,Hyderabad,Electronics,Power Bank,3,1299,0.15,3312.45,395.7,Card
+ORD-10846,2025-02-18,2025-02-24,CUST-1431,Consumer,North,Delhi,Electronics,Smartwatch,1,4499,0.05,4274.05,562.75,UPI
+ORD-10847,2025-02-18,2025-02-20,CUST-1193,Consumer,West,Surat,Electronics,Bluetooth Speaker,3,2799,0,8397,1717.09,Card
+ORD-10848,2025-02-18,2025-02-24,CUST-1299,Consumer,East,Guwahati,Furniture,Shoe Rack,1,1899,0,1899,355.68,Card
+ORD-10849,2025-02-18,2025-02-20,CUST-1395,Consumer,West,Pune,Electronics,Bluetooth Speaker,3,2799,0,8397,1693.26,Card
+ORD-10850,2025-02-19,2025-02-23,CUST-1264,Consumer,West,Surat,Electronics,Bluetooth Speaker,2,2799,0.05,5318.1,820.03,Cash on Delivery
+ORD-10851,2025-02-19,2025-02-24,CUST-1252,Home Office,West,Ahmedabad,Office Supplies,Stapler,5,249,0.2,996.0,228.72,UPI
+ORD-10852,2025-02-19,2025-02-25,CUST-1375,Consumer,East,Bhubaneswar,Electronics,Laptop Backpack,2,1499,0.1,2698.2,599.81,UPI
+ORD-10853,2025-02-19,2025-02-25,CUST-1116,Consumer,South,Kochi,Office Supplies,Desk Organizer,1,599,0,599,211.93,UPI
+ORD-10854,2025-02-20,2025-02-23,CUST-1276,Corporate,South,Bengaluru,Clothing,Hoodie,1,1299,0.1,1169.1,247.53,Card
+ORD-10855,2025-02-20,2025-02-26,CUST-1140,Corporate,East,Patna,Electronics,Bluetooth Speaker,1,2799,0,2799,534.08,Cash on Delivery
+ORD-10856,2025-02-20,2025-02-25,CUST-1371,Consumer,West,Mumbai,Electronics,Laptop Backpack,2,1499,0,2998,928.75,Net Banking
+ORD-10857,2025-02-20,2025-02-26,CUST-1317,Home Office,West,Ahmedabad,Clothing,Hoodie,5,1299,0,6495,2171.14,UPI
+ORD-10858,2025-02-21,2025-02-27,CUST-1137,Consumer,West,Surat,Office Supplies,Notebook Pack,2,299,0.05,568.1,173.68,UPI
+ORD-10859,2025-02-21,2025-02-27,CUST-1355,Corporate,East,Guwahati,Office Supplies,Printer Paper A4,2,349,0.1,628.2,118.59,UPI
+ORD-10860,2025-02-22,2025-02-23,CUST-1349,Consumer,West,Pune,Furniture,Bean Bag,2,2499,0.05,4748.1,745.59,Cash on Delivery
+ORD-10861,2025-02-22,2025-02-28,CUST-1316,Consumer,South,Hyderabad,Office Supplies,Notebook Pack,1,299,0.1,269.1,82.62,UPI
+ORD-10862,2025-02-22,2025-02-24,CUST-1445,Consumer,North,Chandigarh,Office Supplies,Printer Paper A4,1,349,0.1,314.1,37.74,Cash on Delivery
+ORD-10863,2025-02-22,2025-02-26,CUST-1339,Home Office,West,Ahmedabad,Clothing,Running Shoes,3,2999,0.15,7647.45,1071.02,Card
+ORD-10864,2025-02-23,2025-02-26,CUST-1302,Consumer,West,Surat,Office Supplies,Gel Pen Set,1,199,0,199,42.25,Cash on Delivery
+ORD-10865,2025-02-23,2025-02-26,CUST-1141,Consumer,South,Kochi,Clothing,Running Shoes,2,2999,0.05,5698.1,1297.86,Card
+ORD-10866,2025-02-24,2025-02-27,CUST-1195,Consumer,West,Ahmedabad,Clothing,Running Shoes,2,2999,0,5998,1653.52,UPI
+ORD-10867,2025-02-24,2025-03-02,CUST-1006,Home Office,West,Mumbai,Electronics,Laptop Backpack,3,1499,0.15,3822.45,619.2,UPI
+ORD-10868,2025-02-25,2025-02-26,CUST-1349,Consumer,South,Chennai,Office Supplies,Desk Organizer,2,599,0.1,1078.2,229.94,Net Banking
+ORD-10869,2025-02-26,2025-03-04,CUST-1175,Corporate,North,Jaipur,Clothing,Formal Shirt,5,999,0.15,4245.75,986.83,Cash on Delivery
+ORD-10870,2025-02-26,2025-03-01,CUST-1044,Consumer,South,Kochi,Electronics,Bluetooth Speaker,1,2799,0.1,2519.1,315.15,Cash on Delivery
+ORD-10871,2025-02-27,2025-03-04,CUST-1057,Corporate,South,Hyderabad,Furniture,Bean Bag,1,2499,0.15,2124.15,131.8,UPI
+ORD-10872,2025-02-28,2025-03-03,CUST-1260,Consumer,East,Kolkata,Office Supplies,Whiteboard,1,1199,0.1,1079.1,144.1,Cash on Delivery
+ORD-10873,2025-02-28,2025-03-07,CUST-1380,Corporate,South,Bengaluru,Clothing,Hoodie,5,1299,0.2,5196.0,743.42,Card
+ORD-10874,2025-03-01,2025-03-05,CUST-1400,Corporate,West,Mumbai,Office Supplies,Desk Organizer,2,599,0.05,1138.1,308.99,Cash on Delivery
+ORD-10875,2025-03-01,2025-03-08,CUST-1032,Consumer,East,Bhubaneswar,Office Supplies,Gel Pen Set,1,199,0.15,169.15,50.56,Cash on Delivery
+ORD-10876,2025-03-01,2025-03-06,CUST-1424,Consumer,West,Surat,Clothing,Denim Jeans,1,1499,0.15,1274.15,237.84,Card
+ORD-10877,2025-03-02,2025-03-04,CUST-1201,Consumer,South,Hyderabad,Electronics,Bluetooth Speaker,2,2799,0,5598,1140.62,UPI
+ORD-10878,2025-03-03,2025-03-09,CUST-1072,Consumer,West,Mumbai,Clothing,Formal Shirt,1,999,0.05,949.05,300.22,Net Banking
+ORD-10879,2025-03-04,2025-03-09,CUST-1027,Consumer,South,Hyderabad,Clothing,Formal Shirt,4,999,0,3996,1464.45,UPI
+ORD-10880,2025-03-04,2025-03-06,CUST-1064,Corporate,North,Lucknow,Office Supplies,Stapler,3,249,0,747,265.45,UPI
+ORD-10881,2025-03-04,2025-03-07,CUST-1250,Corporate,South,Kochi,Office Supplies,Notebook Pack,1,299,0.2,239.2,48.58,Cash on Delivery
+ORD-10882,2025-03-04,2025-03-08,CUST-1419,Corporate,West,Mumbai,Electronics,Mechanical Keyboard,1,3299,0.05,3134.05,382.66,UPI
+ORD-10883,2025-03-05,2025-03-09,CUST-1170,Consumer,East,Kolkata,Clothing,Formal Shirt,4,999,0.15,3396.6,743.17,UPI
+ORD-10884,2025-03-06,2025-03-13,CUST-1367,Consumer,North,Jaipur,Clothing,Denim Jeans,4,1499,0.15,5096.6,1113.63,UPI
+ORD-10885,2025-03-06,2025-03-11,CUST-1091,Home Office,East,Guwahati,Clothing,Cotton T-Shirt,2,599,0.1,1078.2,341.95,UPI
+ORD-10886,2025-03-07,2025-03-11,CUST-1233,Corporate,West,Ahmedabad,Clothing,Cotton T-Shirt,1,599,0.05,569.05,184.87,UPI
+ORD-10887,2025-03-07,2025-03-11,CUST-1387,Consumer,South,Hyderabad,Office Supplies,Notebook Pack,5,299,0.05,1420.25,463.68,UPI
+ORD-10888,2025-03-08,2025-03-14,CUST-1419,Home Office,West,Mumbai,Clothing,Hoodie,1,1299,0.05,1234.05,346.15,UPI
+ORD-10889,2025-03-09,2025-03-16,CUST-1242,Consumer,West,Ahmedabad,Electronics,Mechanical Keyboard,1,3299,0,3299,526.66,UPI
+ORD-10890,2025-03-10,2025-03-12,CUST-1144,Corporate,North,Jaipur,Electronics,Mechanical Keyboard,1,3299,0.05,3134.05,400.21,UPI
+ORD-10891,2025-03-10,2025-03-12,CUST-1324,Consumer,South,Chennai,Office Supplies,Desk Organizer,2,599,0.05,1138.1,296.07,UPI
+ORD-10892,2025-03-10,2025-03-16,CUST-1430,Home Office,North,Delhi,Clothing,Denim Jeans,1,1499,0.15,1274.15,235.41,Net Banking
+ORD-10893,2025-03-10,2025-03-13,CUST-1378,Consumer,East,Bhubaneswar,Office Supplies,Printer Paper A4,1,349,0.05,331.55,91.63,Card
+ORD-10894,2025-03-11,2025-03-13,CUST-1050,Consumer,West,Surat,Electronics,Laptop Backpack,4,1499,0.15,5096.6,854.79,UPI
+ORD-10895,2025-03-11,2025-03-17,CUST-1218,Consumer,North,Lucknow,Office Supplies,Desk Organizer,2,599,0.05,1138.1,320.02,Card
+ORD-10896,2025-03-11,2025-03-13,CUST-1403,Consumer,North,Lucknow,Electronics,Bluetooth Speaker,1,2799,0.05,2659.05,424.67,Card
+ORD-10897,2025-03-11,2025-03-15,CUST-1100,Consumer,South,Hyderabad,Electronics,Laptop Backpack,1,1499,0,1499,483.3,Card
+ORD-10898,2025-03-12,2025-03-18,CUST-1086,Consumer,West,Mumbai,Office Supplies,Printer Paper A4,3,349,0.1,942.3,152.98,UPI
+ORD-10899,2025-03-12,2025-03-13,CUST-1085,Consumer,South,Bengaluru,Electronics,Laptop Backpack,2,1499,0.15,2548.3,446.16,Card
+ORD-10900,2025-03-12,2025-03-17,CUST-1106,Consumer,South,Chennai,Clothing,Formal Shirt,1,999,0.15,849.15,159.15,UPI
+ORD-10901,2025-03-13,2025-03-18,CUST-1037,Corporate,East,Kolkata,Office Supplies,Desk Organizer,1,599,0,599,227.1,Card
+ORD-10902,2025-03-14,2025-03-20,CUST-1115,Consumer,South,Kochi,Electronics,Laptop Backpack,1,1499,0.1,1349.1,264.25,Net Banking
+ORD-10903,2025-03-14,2025-03-15,CUST-1175,Consumer,East,Kolkata,Clothing,Formal Shirt,4,999,0.1,3596.4,1008.46,Net Banking
+ORD-10904,2025-03-15,2025-03-17,CUST-1078,Consumer,South,Bengaluru,Clothing,Cotton T-Shirt,2,599,0,1198,469.33,Card
+ORD-10905,2025-03-15,2025-03-22,CUST-1409,Corporate,East,Guwahati,Clothing,Running Shoes,3,2999,0.1,8097.3,1487.46,Cash on Delivery
+ORD-10906,2025-03-16,2025-03-19,CUST-1270,Corporate,South,Hyderabad,Furniture,Study Table,2,8499,0,16998,1681.9,Card
+ORD-10907,2025-03-17,2025-03-23,CUST-1447,Corporate,South,Chennai,Furniture,Shoe Rack,1,1899,0,1899,320.93,Card
+ORD-10908,2025-03-17,2025-03-23,CUST-1112,Home Office,North,Lucknow,Office Supplies,Notebook Pack,1,299,0,299,102.82,UPI
+ORD-10909,2025-03-18,2025-03-20,CUST-1364,Corporate,West,Surat,Furniture,Bookshelf,1,4599,0,4599,622.36,UPI
+ORD-10910,2025-03-18,2025-03-25,CUST-1150,Corporate,South,Bengaluru,Electronics,Bluetooth Speaker,1,2799,0.1,2519.1,255.18,Card
+ORD-10911,2025-03-18,2025-03-24,CUST-1092,Consumer,North,Lucknow,Clothing,Formal Shirt,1,999,0,999,379.54,UPI
+ORD-10912,2025-03-18,2025-03-23,CUST-1008,Home Office,West,Pune,Office Supplies,Desk Organizer,3,599,0.05,1707.15,463.71,Card
+ORD-10913,2025-03-20,2025-03-25,CUST-1033,Consumer,West,Ahmedabad,Office Supplies,Printer Paper A4,1,349,0.15,296.65,6.22,UPI
+ORD-10914,2025-03-20,2025-03-22,CUST-1169,Consumer,East,Kolkata,Furniture,Bookshelf,4,4599,0.05,17476.2,1695.24,UPI
+ORD-10915,2025-03-21,2025-03-27,CUST-1320,Corporate,West,Mumbai,Furniture,Office Chair,1,6999,0.05,6649.05,512.47,Card
+ORD-10916,2025-03-21,2025-03-24,CUST-1349,Consumer,North,Jaipur,Clothing,Denim Jeans,1,1499,0.05,1424.05,406.97,UPI
+ORD-10917,2025-03-22,2025-03-24,CUST-1099,Consumer,South,Hyderabad,Clothing,Hoodie,5,1299,0.05,6170.25,1797.43,Cash on Delivery
+ORD-10918,2025-03-22,2025-03-26,CUST-1128,Consumer,North,Lucknow,Electronics,Power Bank,1,1299,0,1299,297.94,Cash on Delivery
+ORD-10919,2025-03-22,2025-03-28,CUST-1375,Consumer,North,Chandigarh,Office Supplies,Printer Paper A4,1,349,0.05,331.55,105.49,UPI
+ORD-10920,2025-03-22,2025-03-27,CUST-1447,Consumer,South,Chennai,Office Supplies,Desk Organizer,2,599,0.2,958.4,106.42,UPI
+ORD-10921,2025-03-23,2025-03-25,CUST-1409,Consumer,East,Kolkata,Furniture,Shoe Rack,2,1899,0.1,3418.2,346.34,Cash on Delivery
+ORD-10922,2025-03-23,2025-03-30,CUST-1310,Consumer,West,Mumbai,Clothing,Denim Jeans,2,1499,0,2998,1079.58,UPI
+ORD-10923,2025-03-23,2025-03-27,CUST-1379,Home Office,South,Kochi,Clothing,Denim Jeans,1,1499,0.1,1349.1,347.65,Card
+ORD-10924,2025-03-24,2025-03-25,CUST-1046,Consumer,South,Hyderabad,Electronics,Mechanical Keyboard,2,3299,0.15,5608.3,217.14,UPI
+ORD-10925,2025-03-24,2025-03-30,CUST-1134,Home Office,South,Bengaluru,Electronics,Power Bank,2,1299,0,2598,652.74,Cash on Delivery
+ORD-10926,2025-03-24,2025-03-30,CUST-1272,Consumer,North,Jaipur,Office Supplies,Gel Pen Set,4,199,0,796,315.9,UPI
+ORD-10927,2025-03-25,2025-03-28,CUST-1315,Consumer,West,Ahmedabad,Electronics,Smartwatch,1,4499,0,4499,776.28,Net Banking
+ORD-10928,2025-03-25,2025-03-27,CUST-1076,Corporate,West,Surat,Office Supplies,Whiteboard,1,1199,0.1,1079.1,192.7,UPI
+ORD-10929,2025-03-26,2025-04-01,CUST-1353,Consumer,South,Chennai,Electronics,Mechanical Keyboard,4,3299,0,13196,2213.42,UPI
+ORD-10930,2025-03-27,2025-03-28,CUST-1170,Consumer,South,Chennai,Clothing,Cotton T-Shirt,1,599,0,599,200.69,UPI
+ORD-10931,2025-03-28,2025-04-04,CUST-1346,Consumer,South,Hyderabad,Electronics,Power Bank,2,1299,0.05,2468.1,483.36,Card
+ORD-10932,2025-03-28,2025-04-04,CUST-1444,Consumer,South,Hyderabad,Electronics,Laptop Backpack,1,1499,0.15,1274.15,177.96,Card
+ORD-10933,2025-03-29,2025-04-02,CUST-1243,Consumer,South,Bengaluru,Electronics,Mechanical Keyboard,1,3299,0.15,2804.15,116.84,Net Banking
+ORD-10934,2025-03-29,2025-03-31,CUST-1433,Consumer,North,Delhi,Clothing,Running Shoes,2,2999,0.1,5398.2,992.72,Card
+ORD-10935,2025-03-30,2025-04-03,CUST-1029,Home Office,South,Bengaluru,Office Supplies,Gel Pen Set,1,199,0.1,179.1,34.09,UPI
+ORD-10936,2025-03-30,2025-03-31,CUST-1279,Consumer,East,Kolkata,Electronics,Power Bank,1,1299,0,1299,363.63,Net Banking
+ORD-10937,2025-03-31,2025-04-03,CUST-1416,Corporate,East,Kolkata,Furniture,Bean Bag,2,2499,0,4998,997.01,UPI
+ORD-10938,2025-03-31,2025-04-05,CUST-1019,Corporate,West,Ahmedabad,Office Supplies,Notebook Pack,3,299,0.05,852.15,223.1,UPI
+ORD-10939,2025-03-31,2025-04-06,CUST-1068,Consumer,West,Mumbai,Office Supplies,Gel Pen Set,2,199,0,398,179.26,Cash on Delivery
+ORD-10940,2025-03-31,2025-04-03,CUST-1099,Consumer,West,Mumbai,Office Supplies,Gel Pen Set,2,199,0,398,143.38,UPI
+ORD-10941,2025-04-01,2025-04-05,CUST-1203,Consumer,West,Pune,Electronics,Mechanical Keyboard,1,3299,0,3299,535.69,Net Banking
+ORD-10942,2025-04-01,2025-04-02,CUST-1277,Consumer,East,Bhubaneswar,Clothing,Formal Shirt,2,999,0.05,1898.1,583.64,Card
+ORD-10943,2025-04-01,2025-04-02,CUST-1386,Consumer,West,Mumbai,Office Supplies,Stapler,1,249,0.15,211.65,37.2,Cash on Delivery
+ORD-10944,2025-04-02,2025-04-05,CUST-1275,Consumer,West,Surat,Office Supplies,Gel Pen Set,2,199,0.05,378.1,140.06,Cash on Delivery
+ORD-10945,2025-04-03,2025-04-07,CUST-1117,Consumer,East,Kolkata,Electronics,Power Bank,2,1299,0,2598,687.59,UPI
+ORD-10946,2025-04-03,2025-04-06,CUST-1418,Corporate,East,Patna,Clothing,Running Shoes,1,2999,0.2,2399.2,248.71,UPI
+ORD-10947,2025-04-04,2025-04-08,CUST-1429,Corporate,North,Chandigarh,Clothing,Cotton T-Shirt,1,599,0.05,569.05,177.86,Net Banking
+ORD-10948,2025-04-04,2025-04-09,CUST-1064,Consumer,East,Patna,Clothing,Denim Jeans,1,1499,0.05,1424.05,411.05,Card
+ORD-10949,2025-04-04,2025-04-11,CUST-1120,Consumer,East,Bhubaneswar,Clothing,Formal Shirt,3,999,0.1,2697.3,743.51,UPI
+ORD-10950,2025-04-05,2025-04-07,CUST-1085,Consumer,South,Chennai,Office Supplies,Desk Organizer,1,599,0.15,509.15,105.94,Cash on Delivery
+ORD-10951,2025-04-06,2025-04-10,CUST-1229,Home Office,West,Pune,Office Supplies,Gel Pen Set,4,199,0,796,345.26,UPI
+ORD-10952,2025-04-06,2025-04-11,CUST-1357,Consumer,South,Bengaluru,Clothing,Running Shoes,1,2999,0,2999,795.48,Card
+ORD-10953,2025-04-07,2025-04-11,CUST-1420,Home Office,South,Hyderabad,Furniture,Study Table,2,8499,0,16998,1668.24,Card
+ORD-10954,2025-04-07,2025-04-10,CUST-1161,Consumer,West,Ahmedabad,Office Supplies,Desk Organizer,1,599,0,599,210.02,UPI
+ORD-10955,2025-04-07,2025-04-10,CUST-1300,Consumer,West,Pune,Electronics,Wireless Earbuds,2,1999,0.1,3598.2,452.72,Net Banking
+ORD-10956,2025-04-08,2025-04-15,CUST-1256,Consumer,South,Chennai,Office Supplies,Stapler,2,249,0.1,448.2,121.33,UPI
+ORD-10957,2025-04-08,2025-04-11,CUST-1426,Corporate,East,Kolkata,Furniture,Office Chair,2,6999,0,13998,1694.57,UPI
+ORD-10958,2025-04-09,2025-04-14,CUST-1123,Consumer,North,Jaipur,Clothing,Cotton T-Shirt,2,599,0.2,958.4,209.04,Net Banking
+ORD-10959,2025-04-09,2025-04-11,CUST-1317,Consumer,East,Guwahati,Office Supplies,Printer Paper A4,5,349,0,1745,514.3,UPI
+ORD-10960,2025-04-10,2025-04-14,CUST-1188,Consumer,East,Kolkata,Clothing,Running Shoes,1,2999,0.05,2849.05,668.84,Cash on Delivery
+ORD-10961,2025-04-10,2025-04-11,CUST-1287,Corporate,South,Bengaluru,Furniture,Shoe Rack,2,1899,0.1,3418.2,272.55,Cash on Delivery
+ORD-10962,2025-04-10,2025-04-12,CUST-1356,Corporate,South,Hyderabad,Clothing,Cotton T-Shirt,3,599,0,1797,758.74,UPI
+ORD-10963,2025-04-10,2025-04-13,CUST-1136,Consumer,South,Bengaluru,Office Supplies,Desk Organizer,1,599,0,599,172.15,UPI
+ORD-10964,2025-04-10,2025-04-16,CUST-1066,Corporate,West,Pune,Clothing,Denim Jeans,1,1499,0.15,1274.15,298.93,Card
+ORD-10965,2025-04-10,2025-04-14,CUST-1206,Consumer,North,Lucknow,Clothing,Running Shoes,2,2999,0,5998,1605.08,UPI
+ORD-10966,2025-04-11,2025-04-16,CUST-1242,Consumer,East,Bhubaneswar,Furniture,Bookshelf,2,4599,0.15,7818.3,65.42,Card
+ORD-10967,2025-04-11,2025-04-13,CUST-1036,Consumer,West,Pune,Office Supplies,Notebook Pack,3,299,0.1,807.3,243.09,Card
+ORD-10968,2025-04-11,2025-04-13,CUST-1431,Corporate,South,Hyderabad,Office Supplies,Gel Pen Set,1,199,0.05,189.05,65.08,Card
+ORD-10969,2025-04-11,2025-04-16,CUST-1309,Home Office,East,Patna,Furniture,Office Chair,1,6999,0.05,6649.05,528.08,Card
+ORD-10970,2025-04-11,2025-04-12,CUST-1059,Consumer,South,Kochi,Office Supplies,Desk Organizer,4,599,0.1,2156.4,480.6,Card
+ORD-10971,2025-04-12,2025-04-15,CUST-1180,Home Office,North,Lucknow,Office Supplies,Notebook Pack,1,299,0,299,87.36,Card
+ORD-10972,2025-04-12,2025-04-19,CUST-1009,Consumer,North,Jaipur,Office Supplies,Notebook Pack,1,299,0,299,96.45,UPI
+ORD-10973,2025-04-13,2025-04-17,CUST-1106,Corporate,South,Kochi,Furniture,Bean Bag,1,2499,0.1,2249.1,233.75,UPI
+ORD-10974,2025-04-13,2025-04-20,CUST-1415,Consumer,South,Chennai,Clothing,Cotton T-Shirt,1,599,0.15,509.15,156.06,Card
+ORD-10975,2025-04-13,2025-04-19,CUST-1139,Consumer,East,Kolkata,Furniture,Office Chair,2,6999,0.15,11898.3,-150.38,Cash on Delivery
+ORD-10976,2025-04-15,2025-04-21,CUST-1256,Corporate,West,Mumbai,Office Supplies,Stapler,2,249,0.1,448.2,137.01,Card
+ORD-10977,2025-04-15,2025-04-20,CUST-1408,Consumer,North,Chandigarh,Office Supplies,Printer Paper A4,2,349,0.05,663.1,172.81,Card
+ORD-10978,2025-04-15,2025-04-21,CUST-1184,Corporate,North,Chandigarh,Office Supplies,Gel Pen Set,2,199,0.05,378.1,152.97,Cash on Delivery
+ORD-10979,2025-04-16,2025-04-18,CUST-1057,Consumer,South,Bengaluru,Electronics,Mechanical Keyboard,4,3299,0.1,11876.4,966.04,UPI
+ORD-10980,2025-04-16,2025-04-22,CUST-1424,Consumer,South,Chennai,Clothing,Hoodie,2,1299,0,2598,858.75,UPI
+ORD-10981,2025-04-17,2025-04-21,CUST-1324,Consumer,North,Delhi,Electronics,Power Bank,1,1299,0.1,1169.1,202.55,UPI
+ORD-10982,2025-04-18,2025-04-24,CUST-1100,Consumer,North,Jaipur,Office Supplies,Notebook Pack,1,299,0.2,239.2,59.47,Card
+ORD-10983,2025-04-19,2025-04-23,CUST-1380,Corporate,South,Bengaluru,Electronics,Laptop Backpack,1,1499,0.05,1424.05,355.4,Net Banking
+ORD-10984,2025-04-19,2025-04-25,CUST-1427,Consumer,South,Bengaluru,Electronics,Laptop Backpack,1,1499,0.1,1349.1,247.52,UPI
+ORD-10985,2025-04-20,2025-04-27,CUST-1006,Corporate,South,Hyderabad,Office Supplies,Desk Organizer,5,599,0.15,2545.75,499.57,UPI
+ORD-10986,2025-04-20,2025-04-25,CUST-1158,Consumer,West,Surat,Office Supplies,Desk Organizer,1,599,0.1,539.1,107.46,UPI
+ORD-10987,2025-04-21,2025-04-22,CUST-1439,Consumer,North,Jaipur,Clothing,Cotton T-Shirt,1,599,0.2,479.2,75.36,Card
+ORD-10988,2025-04-21,2025-04-25,CUST-1043,Corporate,South,Chennai,Furniture,Office Chair,2,6999,0.15,11898.3,-190.33,Card
+ORD-10989,2025-04-22,2025-04-27,CUST-1435,Corporate,East,Bhubaneswar,Office Supplies,Notebook Pack,3,299,0.05,852.15,266.52,Cash on Delivery
+ORD-10990,2025-04-25,2025-04-28,CUST-1221,Corporate,South,Bengaluru,Office Supplies,Notebook Pack,1,299,0,299,93.45,Card
+ORD-10991,2025-04-26,2025-05-03,CUST-1064,Corporate,West,Mumbai,Electronics,Laptop Backpack,1,1499,0,1499,478.75,Card
+ORD-10992,2025-04-27,2025-05-03,CUST-1296,Corporate,North,Lucknow,Furniture,Shoe Rack,1,1899,0.1,1709.1,115.76,UPI
+ORD-10993,2025-04-27,2025-04-28,CUST-1408,Home Office,South,Bengaluru,Clothing,Running Shoes,3,2999,0.15,7647.45,998.7,UPI
+ORD-10994,2025-04-28,2025-05-01,CUST-1177,Corporate,South,Hyderabad,Electronics,Laptop Backpack,5,1499,0.1,6745.5,1376.83,UPI
+ORD-10995,2025-04-28,2025-04-29,CUST-1325,Consumer,East,Bhubaneswar,Electronics,Wireless Earbuds,4,1999,0,7996,1741.2,Cash on Delivery
+ORD-10996,2025-04-28,2025-04-29,CUST-1055,Corporate,South,Hyderabad,Office Supplies,Whiteboard,1,1199,0.1,1079.1,198.17,UPI
+ORD-10997,2025-04-29,2025-04-30,CUST-1352,Home Office,West,Mumbai,Furniture,Office Chair,1,6999,0.1,6299.1,170.08,Card
+ORD-10998,2025-04-29,2025-05-06,CUST-1410,Consumer,East,Kolkata,Office Supplies,Stapler,2,249,0,498,161.54,Card
+ORD-10999,2025-04-29,2025-05-01,CUST-1304,Consumer,North,Chandigarh,Electronics,Smartwatch,4,4499,0.1,16196.4,1480.8,UPI
+ORD-11000,2025-05-01,2025-05-04,CUST-1434,Home Office,North,Delhi,Electronics,Smartwatch,2,4499,0.1,8098.2,766.8,Card
+ORD-11001,2025-05-02,2025-05-07,CUST-1041,Consumer,West,Surat,Office Supplies,Printer Paper A4,3,349,0,1047,267.56,Cash on Delivery
+ORD-11002,2025-05-02,2025-05-08,CUST-1092,Consumer,South,Bengaluru,Furniture,Office Chair,2,6999,0,13998,1646.76,UPI
+ORD-11003,2025-05-03,2025-05-04,CUST-1359,Corporate,South,Hyderabad,Office Supplies,Printer Paper A4,2,349,0,698,192.26,UPI
+ORD-11004,2025-05-03,2025-05-04,CUST-1357,Consumer,North,Chandigarh,Electronics,Laptop Backpack,5,1499,0.1,6745.5,1395.61,Card
+ORD-11005,2025-05-04,2025-05-10,CUST-1319,Corporate,East,Bhubaneswar,Clothing,Denim Jeans,1,1499,0,1499,563.48,Net Banking
+ORD-11006,2025-05-04,2025-05-09,CUST-1002,Consumer,South,Hyderabad,Furniture,Bean Bag,3,2499,0.1,6747.3,733.32,UPI
+ORD-11007,2025-05-05,2025-05-07,CUST-1096,Consumer,South,Kochi,Electronics,Laptop Backpack,1,1499,0.1,1349.1,279.67,UPI
+ORD-11008,2025-05-05,2025-05-09,CUST-1395,Corporate,West,Surat,Electronics,Wireless Earbuds,1,1999,0,1999,436.59,UPI
+ORD-11009,2025-05-05,2025-05-09,CUST-1073,Corporate,North,Jaipur,Office Supplies,Stapler,2,249,0,498,174.05,Net Banking
+ORD-11010,2025-05-05,2025-05-08,CUST-1389,Consumer,North,Lucknow,Clothing,Hoodie,1,1299,0,1299,406.48,Cash on Delivery
+ORD-11011,2025-05-06,2025-05-13,CUST-1411,Consumer,West,Pune,Clothing,Hoodie,2,1299,0.15,2208.3,458.69,UPI
+ORD-11012,2025-05-06,2025-05-13,CUST-1266,Consumer,North,Chandigarh,Office Supplies,Stapler,1,249,0.1,224.1,71.16,UPI
+ORD-11013,2025-05-07,2025-05-13,CUST-1387,Corporate,West,Surat,Office Supplies,Whiteboard,1,1199,0.1,1079.1,191.15,Cash on Delivery
+ORD-11014,2025-05-07,2025-05-09,CUST-1154,Consumer,East,Bhubaneswar,Electronics,Bluetooth Speaker,1,2799,0.1,2519.1,284.93,Net Banking
+ORD-11015,2025-05-09,2025-05-16,CUST-1401,Home Office,South,Kochi,Electronics,Mechanical Keyboard,3,3299,0.15,8412.45,285.2,Card
+ORD-11016,2025-05-10,2025-05-14,CUST-1015,Consumer,East,Bhubaneswar,Electronics,Power Bank,1,1299,0,1299,336.77,Cash on Delivery
+ORD-11017,2025-05-10,2025-05-15,CUST-1250,Home Office,South,Chennai,Office Supplies,Gel Pen Set,2,199,0.15,338.3,88.12,UPI
+ORD-11018,2025-05-10,2025-05-13,CUST-1178,Corporate,South,Bengaluru,Clothing,Hoodie,1,1299,0.1,1169.1,262.92,UPI
+ORD-11019,2025-05-11,2025-05-17,CUST-1168,Corporate,West,Pune,Office Supplies,Gel Pen Set,1,199,0,199,61.96,Card
+ORD-11020,2025-05-11,2025-05-14,CUST-1236,Corporate,North,Jaipur,Office Supplies,Notebook Pack,3,299,0.1,807.3,208.31,UPI
+ORD-11021,2025-05-11,2025-05-17,CUST-1188,Corporate,South,Kochi,Electronics,Mechanical Keyboard,1,3299,0,3299,545.77,Card
+ORD-11022,2025-05-12,2025-05-13,CUST-1347,Consumer,South,Chennai,Office Supplies,Desk Organizer,1,599,0,599,191.35,UPI
+ORD-11023,2025-05-12,2025-05-14,CUST-1065,Corporate,West,Mumbai,Electronics,Wireless Earbuds,3,1999,0.1,5397.3,682.02,UPI
+ORD-11024,2025-05-12,2025-05-19,CUST-1303,Consumer,North,Delhi,Office Supplies,Printer Paper A4,1,349,0,349,96.65,Cash on Delivery
+ORD-11025,2025-05-12,2025-05-18,CUST-1163,Consumer,South,Hyderabad,Clothing,Formal Shirt,2,999,0.05,1898.1,596.08,UPI
+ORD-11026,2025-05-13,2025-05-16,CUST-1392,Consumer,East,Kolkata,Office Supplies,Printer Paper A4,3,349,0.1,942.3,167.77,UPI
+ORD-11027,2025-05-13,2025-05-15,CUST-1320,Consumer,South,Kochi,Office Supplies,Whiteboard,5,1199,0.1,5395.5,925.21,Card
+ORD-11028,2025-05-13,2025-05-20,CUST-1026,Consumer,South,Bengaluru,Clothing,Cotton T-Shirt,3,599,0.05,1707.15,568.71,UPI
+ORD-11029,2025-05-14,2025-05-21,CUST-1215,Corporate,East,Patna,Electronics,Wireless Earbuds,1,1999,0.2,1599.2,102.41,Card
+ORD-11030,2025-05-15,2025-05-22,CUST-1432,Consumer,North,Delhi,Furniture,Bean Bag,2,2499,0,4998,993.11,Card
+ORD-11031,2025-05-15,2025-05-22,CUST-1087,Consumer,West,Mumbai,Furniture,Bookshelf,1,4599,0.15,3909.15,50.84,UPI
+ORD-11032,2025-05-15,2025-05-17,CUST-1372,Consumer,East,Bhubaneswar,Clothing,Cotton T-Shirt,1,599,0.2,479.2,78.59,Cash on Delivery
+ORD-11033,2025-05-16,2025-05-22,CUST-1211,Consumer,West,Pune,Clothing,Formal Shirt,3,999,0.1,2697.3,765.3,Card
+ORD-11034,2025-05-17,2025-05-24,CUST-1260,Consumer,North,Jaipur,Clothing,Formal Shirt,1,999,0,999,356.1,Cash on Delivery
+ORD-11035,2025-05-17,2025-05-19,CUST-1004,Home Office,West,Surat,Office Supplies,Whiteboard,2,1199,0.15,2038.3,274.62,UPI
+ORD-11036,2025-05-18,2025-05-20,CUST-1194,Home Office,West,Mumbai,Furniture,Bookshelf,3,4599,0.1,12417.3,640.4,UPI
+ORD-11037,2025-05-18,2025-05-19,CUST-1201,Consumer,North,Chandigarh,Office Supplies,Printer Paper A4,1,349,0.1,314.1,43.17,UPI
+ORD-11038,2025-05-18,2025-05-21,CUST-1147,Consumer,East,Guwahati,Clothing,Running Shoes,1,2999,0,2999,800.87,Card
+ORD-11039,2025-05-19,2025-05-25,CUST-1388,Consumer,West,Pune,Office Supplies,Notebook Pack,2,299,0.1,538.2,156.26,Card
+ORD-11040,2025-05-19,2025-05-23,CUST-1090,Consumer,West,Ahmedabad,Clothing,Denim Jeans,1,1499,0,1499,522.72,Card
+ORD-11041,2025-05-19,2025-05-23,CUST-1314,Corporate,West,Pune,Office Supplies,Whiteboard,1,1199,0.05,1139.05,282.77,Card
+ORD-11042,2025-05-20,2025-05-23,CUST-1205,Corporate,West,Pune,Office Supplies,Stapler,1,249,0,249,109.27,Card
+ORD-11043,2025-05-20,2025-05-24,CUST-1416,Home Office,East,Kolkata,Office Supplies,Printer Paper A4,1,349,0.15,296.65,33.77,Card
+ORD-11044,2025-05-20,2025-05-23,CUST-1218,Home Office,West,Pune,Electronics,Laptop Backpack,2,1499,0.1,2698.2,587.32,Net Banking
+ORD-11045,2025-05-20,2025-05-22,CUST-1365,Consumer,East,Guwahati,Clothing,Formal Shirt,3,999,0.2,2397.6,462.98,Net Banking
+ORD-11046,2025-05-20,2025-05-24,CUST-1253,Corporate,West,Ahmedabad,Furniture,Study Table,1,8499,0.2,6799.2,-561.94,UPI
+ORD-11047,2025-05-21,2025-05-23,CUST-1193,Corporate,South,Kochi,Furniture,Bookshelf,2,4599,0,9198,1262.76,Net Banking
+ORD-11048,2025-05-21,2025-05-24,CUST-1385,Corporate,West,Mumbai,Clothing,Hoodie,3,1299,0,3897,1268.64,UPI
+ORD-11049,2025-05-21,2025-05-26,CUST-1045,Consumer,South,Kochi,Electronics,Wireless Earbuds,1,1999,0.15,1699.15,137.71,Card
+ORD-11050,2025-05-21,2025-05-23,CUST-1031,Corporate,West,Pune,Office Supplies,Desk Organizer,1,599,0,599,168.1,Cash on Delivery
+ORD-11051,2025-05-21,2025-05-22,CUST-1383,Consumer,North,Jaipur,Office Supplies,Printer Paper A4,2,349,0.15,593.3,59.27,Cash on Delivery
+ORD-11052,2025-05-22,2025-05-23,CUST-1424,Corporate,North,Delhi,Electronics,Power Bank,1,1299,0.1,1169.1,193.61,Card
+ORD-11053,2025-05-22,2025-05-28,CUST-1147,Corporate,South,Hyderabad,Electronics,Power Bank,1,1299,0,1299,304.18,UPI
+ORD-11054,2025-05-22,2025-05-28,CUST-1155,Home Office,North,Delhi,Office Supplies,Stapler,2,249,0.15,423.3,107.1,Net Banking
+ORD-11055,2025-05-22,2025-05-29,CUST-1388,Corporate,West,Surat,Clothing,Running Shoes,1,2999,0.05,2849.05,662.49,Card
+ORD-11056,2025-05-23,2025-05-29,CUST-1142,Consumer,South,Bengaluru,Office Supplies,Stapler,1,249,0.05,236.55,53.03,UPI
+ORD-11057,2025-05-24,2025-05-28,CUST-1256,Consumer,West,Pune,Clothing,Denim Jeans,1,1499,0.05,1424.05,468.06,UPI
+ORD-11058,2025-05-24,2025-05-29,CUST-1041,Consumer,South,Chennai,Electronics,Smartwatch,2,4499,0,8998,1650.67,UPI
+ORD-11059,2025-05-24,2025-05-26,CUST-1020,Consumer,North,Delhi,Office Supplies,Desk Organizer,2,599,0.05,1138.1,347.11,Net Banking
+ORD-11060,2025-05-25,2025-05-30,CUST-1342,Consumer,South,Chennai,Furniture,Bookshelf,1,4599,0.2,3679.2,-117.58,UPI
+ORD-11061,2025-05-25,2025-05-29,CUST-1429,Consumer,West,Mumbai,Office Supplies,Gel Pen Set,2,199,0.05,378.1,162.7,UPI
+ORD-11062,2025-05-25,2025-05-27,CUST-1301,Corporate,East,Kolkata,Furniture,Office Chair,5,6999,0.1,31495.5,983.01,UPI
+ORD-11063,2025-05-26,2025-06-01,CUST-1183,Corporate,West,Surat,Clothing,Denim Jeans,1,1499,0.1,1349.1,360.08,Net Banking
+ORD-11064,2025-05-27,2025-05-31,CUST-1034,Consumer,South,Hyderabad,Electronics,Laptop Backpack,1,1499,0,1499,470.83,Card
+ORD-11065,2025-05-27,2025-05-31,CUST-1248,Consumer,East,Kolkata,Clothing,Cotton T-Shirt,1,599,0.1,539.1,152.93,Cash on Delivery
+ORD-11066,2025-05-28,2025-05-29,CUST-1244,Corporate,South,Bengaluru,Electronics,Wireless Earbuds,1,1999,0.2,1599.2,89.58,UPI
+ORD-11067,2025-05-29,2025-06-01,CUST-1219,Corporate,South,Bengaluru,Clothing,Hoodie,1,1299,0,1299,424.52,UPI
+ORD-11068,2025-05-29,2025-06-04,CUST-1028,Consumer,South,Kochi,Clothing,Denim Jeans,2,1499,0.05,2848.1,903.52,Card
+ORD-11069,2025-05-30,2025-06-02,CUST-1438,Consumer,South,Bengaluru,Electronics,Smartwatch,4,4499,0.05,17096.2,2340.64,UPI
+ORD-11070,2025-05-30,2025-06-04,CUST-1199,Consumer,North,Chandigarh,Office Supplies,Notebook Pack,1,299,0,299,111.69,Cash on Delivery
+ORD-11071,2025-06-01,2025-06-03,CUST-1409,Corporate,West,Surat,Office Supplies,Gel Pen Set,3,199,0.15,507.45,165.22,Cash on Delivery
+ORD-11072,2025-06-01,2025-06-03,CUST-1157,Corporate,East,Bhubaneswar,Electronics,Smartwatch,1,4499,0.2,3599.2,-3.66,UPI
+ORD-11073,2025-06-02,2025-06-06,CUST-1410,Consumer,West,Mumbai,Clothing,Denim Jeans,2,1499,0.15,2548.3,576.49,Card
+ORD-11074,2025-06-02,2025-06-06,CUST-1066,Home Office,South,Hyderabad,Office Supplies,Desk Organizer,1,599,0.05,569.05,167.05,Card
+ORD-11075,2025-06-03,2025-06-09,CUST-1292,Consumer,West,Mumbai,Furniture,Bean Bag,3,2499,0,7497,1462.54,Card
+ORD-11076,2025-06-04,2025-06-09,CUST-1153,Consumer,West,Mumbai,Furniture,Bookshelf,1,4599,0.15,3909.15,-2.31,UPI
+ORD-11077,2025-06-06,2025-06-11,CUST-1153,Home Office,South,Chennai,Clothing,Formal Shirt,4,999,0.1,3596.4,980.84,Cash on Delivery
+ORD-11078,2025-06-08,2025-06-11,CUST-1073,Consumer,West,Ahmedabad,Clothing,Running Shoes,1,2999,0.2,2399.2,182.45,Card
+ORD-11079,2025-06-08,2025-06-12,CUST-1140,Consumer,South,Chennai,Clothing,Formal Shirt,4,999,0.15,3396.6,736.69,UPI
+ORD-11080,2025-06-08,2025-06-11,CUST-1296,Consumer,North,Delhi,Furniture,Study Table,1,8499,0,8499,844.83,UPI
+ORD-11081,2025-06-09,2025-06-12,CUST-1021,Consumer,South,Chennai,Electronics,Power Bank,4,1299,0.15,4416.6,505.7,UPI
+ORD-11082,2025-06-10,2025-06-17,CUST-1258,Consumer,West,Surat,Office Supplies,Printer Paper A4,1,349,0.1,314.1,83.8,Net Banking
+ORD-11083,2025-06-11,2025-06-18,CUST-1164,Consumer,South,Bengaluru,Electronics,Wireless Earbuds,1,1999,0.1,1799.1,231.63,UPI
+ORD-11084,2025-06-12,2025-06-15,CUST-1298,Corporate,South,Chennai,Electronics,Laptop Backpack,2,1499,0.15,2548.3,445.55,Net Banking
+ORD-11085,2025-06-12,2025-06-19,CUST-1334,Consumer,South,Chennai,Clothing,Formal Shirt,2,999,0.05,1898.1,621.36,Card
+ORD-11086,2025-06-12,2025-06-13,CUST-1288,Consumer,North,Delhi,Furniture,Bookshelf,1,4599,0.2,3679.2,-157.82,UPI
+ORD-11087,2025-06-13,2025-06-18,CUST-1055,Corporate,East,Bhubaneswar,Clothing,Denim Jeans,1,1499,0.05,1424.05,468.85,Cash on Delivery
+ORD-11088,2025-06-13,2025-06-16,CUST-1311,Corporate,West,Ahmedabad,Office Supplies,Printer Paper A4,1,349,0,349,127.28,UPI
+ORD-11089,2025-06-15,2025-06-17,CUST-1407,Consumer,West,Pune,Electronics,Laptop Backpack,1,1499,0.05,1424.05,399.16,UPI
+ORD-11090,2025-06-16,2025-06-23,CUST-1199,Consumer,West,Pune,Electronics,Smartwatch,1,4499,0.1,4049.1,371.16,Cash on Delivery
+ORD-11091,2025-06-17,2025-06-24,CUST-1431,Corporate,West,Surat,Clothing,Denim Jeans,3,1499,0,4497,1566.48,Cash on Delivery
+ORD-11092,2025-06-18,2025-06-23,CUST-1422,Consumer,East,Bhubaneswar,Furniture,Bean Bag,2,2499,0.15,4248.3,255.95,UPI
+ORD-11093,2025-06-18,2025-06-22,CUST-1012,Consumer,West,Mumbai,Clothing,Hoodie,4,1299,0,5196,1743.39,Cash on Delivery
+ORD-11094,2025-06-19,2025-06-26,CUST-1243,Consumer,South,Chennai,Clothing,Cotton T-Shirt,1,599,0.05,569.05,172.6,Net Banking
+ORD-11095,2025-06-20,2025-06-23,CUST-1098,Consumer,West,Surat,Furniture,Office Chair,1,6999,0.1,6299.1,225.15,Card
+ORD-11096,2025-06-21,2025-06-23,CUST-1237,Corporate,South,Chennai,Clothing,Cotton T-Shirt,2,599,0,1198,499.77,UPI
+ORD-11097,2025-06-22,2025-06-28,CUST-1300,Consumer,West,Mumbai,Electronics,Smartwatch,2,4499,0.2,7198.4,-5.83,UPI
+ORD-11098,2025-06-23,2025-06-24,CUST-1087,Home Office,West,Mumbai,Furniture,Study Table,1,8499,0.1,7649.1,75.53,UPI
+ORD-11099,2025-06-23,2025-06-28,CUST-1416,Corporate,West,Mumbai,Electronics,Smartwatch,2,4499,0,8998,1634.08,Card
+ORD-11100,2025-06-24,2025-06-26,CUST-1316,Consumer,South,Hyderabad,Electronics,Smartwatch,4,4499,0.15,15296.6,658.66,Net Banking
+ORD-11101,2025-06-24,2025-06-28,CUST-1377,Home Office,West,Pune,Office Supplies,Notebook Pack,2,299,0.05,568.1,157.64,UPI
+ORD-11102,2025-06-25,2025-06-29,CUST-1415,Consumer,South,Bengaluru,Electronics,Power Bank,1,1299,0.15,1104.15,150.25,Card
+ORD-11103,2025-06-26,2025-06-28,CUST-1427,Consumer,East,Kolkata,Clothing,Formal Shirt,1,999,0,999,373.82,UPI
+ORD-11104,2025-06-26,2025-07-03,CUST-1164,Corporate,South,Chennai,Electronics,Bluetooth Speaker,3,2799,0.05,7977.15,1254.29,Card
+ORD-11105,2025-06-27,2025-07-01,CUST-1023,Corporate,South,Hyderabad,Office Supplies,Desk Organizer,1,599,0.15,509.15,87.97,UPI
+ORD-11106,2025-06-27,2025-06-30,CUST-1274,Consumer,South,Chennai,Office Supplies,Gel Pen Set,2,199,0.05,378.1,166.31,UPI
+ORD-11107,2025-06-28,2025-07-04,CUST-1015,Consumer,West,Ahmedabad,Electronics,Power Bank,1,1299,0,1299,310.59,UPI
+ORD-11108,2025-06-28,2025-06-29,CUST-1407,Consumer,North,Delhi,Furniture,Bean Bag,2,2499,0,4998,1021.7,Cash on Delivery
+ORD-11109,2025-06-28,2025-07-02,CUST-1283,Corporate,North,Jaipur,Electronics,Laptop Backpack,2,1499,0.2,2398.4,285.52,UPI
+ORD-11110,2025-06-28,2025-07-03,CUST-1186,Corporate,South,Bengaluru,Furniture,Bookshelf,1,4599,0.05,4369.05,418.55,UPI
+ORD-11111,2025-06-29,2025-07-05,CUST-1411,Consumer,West,Ahmedabad,Office Supplies,Notebook Pack,3,299,0.05,852.15,294.41,UPI
+ORD-11112,2025-06-29,2025-07-02,CUST-1125,Home Office,West,Mumbai,Office Supplies,Desk Organizer,2,599,0.2,958.4,149.32,UPI
+ORD-11113,2025-06-29,2025-07-06,CUST-1113,Consumer,South,Chennai,Electronics,Power Bank,2,1299,0,2598,621.36,Cash on Delivery
+ORD-11114,2025-06-30,2025-07-02,CUST-1117,Corporate,East,Patna,Electronics,Mechanical Keyboard,1,3299,0,3299,582.02,UPI
+ORD-11115,2025-07-02,2025-07-06,CUST-1153,Consumer,South,Bengaluru,Furniture,Bean Bag,3,2499,0.2,5997.6,128.89,Cash on Delivery
+ORD-11116,2025-07-02,2025-07-07,CUST-1002,Consumer,East,Kolkata,Clothing,Cotton T-Shirt,2,599,0,1198,489.9,UPI
+ORD-11117,2025-07-02,2025-07-06,CUST-1359,Consumer,North,Lucknow,Office Supplies,Whiteboard,1,1199,0.1,1079.1,212.96,Card
+ORD-11118,2025-07-03,2025-07-10,CUST-1259,Consumer,West,Pune,Office Supplies,Stapler,1,249,0.1,224.1,67.82,Card
+ORD-11119,2025-07-04,2025-07-07,CUST-1071,Corporate,East,Guwahati,Electronics,Power Bank,1,1299,0.1,1169.1,166.1,Card
+ORD-11120,2025-07-04,2025-07-06,CUST-1315,Consumer,West,Surat,Furniture,Bookshelf,2,4599,0.1,8278.2,388.61,Card
+ORD-11121,2025-07-04,2025-07-07,CUST-1397,Consumer,South,Bengaluru,Clothing,Running Shoes,2,2999,0,5998,1654.83,Cash on Delivery
+ORD-11122,2025-07-04,2025-07-06,CUST-1032,Consumer,South,Chennai,Electronics,Power Bank,1,1299,0,1299,319.6,Card
+ORD-11123,2025-07-05,2025-07-07,CUST-1422,Corporate,East,Guwahati,Office Supplies,Notebook Pack,3,299,0,897,294.02,Card
+ORD-11124,2025-07-06,2025-07-11,CUST-1344,Consumer,East,Patna,Clothing,Running Shoes,5,2999,0.05,14245.25,3235.55,Card
+ORD-11125,2025-07-07,2025-07-12,CUST-1401,Corporate,West,Mumbai,Office Supplies,Stapler,1,249,0,249,63.21,UPI
+ORD-11126,2025-07-07,2025-07-08,CUST-1020,Consumer,West,Mumbai,Office Supplies,Printer Paper A4,2,349,0,698,183.48,Card
+ORD-11127,2025-07-07,2025-07-12,CUST-1189,Consumer,West,Pune,Clothing,Formal Shirt,2,999,0,1998,758.38,UPI
+ORD-11128,2025-07-09,2025-07-14,CUST-1125,Consumer,South,Bengaluru,Furniture,Bean Bag,1,2499,0,2499,485.51,Net Banking
+ORD-11129,2025-07-09,2025-07-10,CUST-1250,Consumer,East,Kolkata,Office Supplies,Gel Pen Set,1,199,0,199,107.61,Card
+ORD-11130,2025-07-09,2025-07-14,CUST-1267,Consumer,North,Jaipur,Clothing,Cotton T-Shirt,1,599,0.1,539.1,129.46,Card
+ORD-11131,2025-07-10,2025-07-12,CUST-1193,Consumer,West,Mumbai,Office Supplies,Stapler,2,249,0.05,473.1,158.89,UPI
+ORD-11132,2025-07-10,2025-07-11,CUST-1122,Consumer,West,Mumbai,Electronics,Mechanical Keyboard,1,3299,0,3299,547.32,Cash on Delivery
+ORD-11133,2025-07-11,2025-07-12,CUST-1026,Consumer,South,Kochi,Electronics,Wireless Earbuds,1,1999,0,1999,435.24,Card
+ORD-11134,2025-07-11,2025-07-15,CUST-1006,Corporate,West,Surat,Clothing,Denim Jeans,4,1499,0.05,5696.2,1721.43,Card
+ORD-11135,2025-07-12,2025-07-19,CUST-1164,Consumer,South,Kochi,Clothing,Denim Jeans,2,1499,0.1,2698.2,671.29,UPI
+ORD-11136,2025-07-12,2025-07-13,CUST-1177,Corporate,North,Delhi,Clothing,Running Shoes,2,2999,0.05,5698.1,1246.67,UPI
+ORD-11137,2025-07-12,2025-07-19,CUST-1191,Corporate,South,Hyderabad,Clothing,Formal Shirt,1,999,0,999,399.23,Cash on Delivery
+ORD-11138,2025-07-12,2025-07-15,CUST-1019,Consumer,South,Hyderabad,Electronics,Wireless Earbuds,1,1999,0,1999,436.59,Card
+ORD-11139,2025-07-13,2025-07-16,CUST-1285,Corporate,South,Kochi,Clothing,Formal Shirt,4,999,0,3996,1478.55,Card
+ORD-11140,2025-07-15,2025-07-21,CUST-1074,Consumer,West,Mumbai,Office Supplies,Gel Pen Set,1,199,0.1,179.1,28.5,UPI
+ORD-11141,2025-07-15,2025-07-17,CUST-1185,Consumer,North,Delhi,Office Supplies,Printer Paper A4,2,349,0,698,226.4,Cash on Delivery
+ORD-11142,2025-07-15,2025-07-17,CUST-1331,Consumer,North,Lucknow,Furniture,Bookshelf,1,4599,0,4599,642.33,Net Banking
+ORD-11143,2025-07-15,2025-07-21,CUST-1139,Consumer,East,Guwahati,Electronics,Smartwatch,3,4499,0.05,12822.15,1761.36,Card
+ORD-11144,2025-07-16,2025-07-23,CUST-1217,Corporate,South,Hyderabad,Electronics,Mechanical Keyboard,1,3299,0.1,2969.1,248.58,UPI
+ORD-11145,2025-07-16,2025-07-18,CUST-1170,Consumer,West,Surat,Office Supplies,Notebook Pack,2,299,0,598,226.23,Card
+ORD-11146,2025-07-16,2025-07-20,CUST-1337,Consumer,South,Hyderabad,Electronics,Laptop Backpack,2,1499,0.1,2698.2,550.84,Net Banking
+ORD-11147,2025-07-16,2025-07-20,CUST-1126,Consumer,West,Mumbai,Clothing,Formal Shirt,1,999,0,999,366.38,UPI
+ORD-11148,2025-07-17,2025-07-19,CUST-1405,Consumer,West,Mumbai,Office Supplies,Stapler,1,249,0.05,236.55,117.62,Card
+ORD-11149,2025-07-17,2025-07-22,CUST-1228,Corporate,South,Bengaluru,Clothing,Running Shoes,1,2999,0,2999,790.94,Net Banking
+ORD-11150,2025-07-17,2025-07-18,CUST-1182,Consumer,North,Jaipur,Clothing,Cotton T-Shirt,1,599,0.1,539.1,134.69,UPI
+ORD-11151,2025-07-17,2025-07-21,CUST-1004,Corporate,East,Patna,Clothing,Denim Jeans,1,1499,0.1,1349.1,328.9,Cash on Delivery
+ORD-11152,2025-07-18,2025-07-22,CUST-1037,Consumer,East,Kolkata,Office Supplies,Whiteboard,2,1199,0.05,2278.1,484.23,UPI
+ORD-11153,2025-07-18,2025-07-22,CUST-1435,Corporate,South,Hyderabad,Office Supplies,Gel Pen Set,2,199,0.1,358.2,134.84,Card
+ORD-11154,2025-07-19,2025-07-24,CUST-1167,Consumer,West,Surat,Electronics,Wireless Earbuds,1,1999,0.1,1799.1,251.62,UPI
+ORD-11155,2025-07-20,2025-07-26,CUST-1054,Home Office,West,Ahmedabad,Clothing,Formal Shirt,2,999,0.05,1898.1,560.97,UPI
+ORD-11156,2025-07-21,2025-07-24,CUST-1264,Consumer,South,Bengaluru,Clothing,Cotton T-Shirt,1,599,0.1,539.1,176.63,Cash on Delivery
+ORD-11157,2025-07-22,2025-07-26,CUST-1115,Corporate,South,Hyderabad,Clothing,Running Shoes,3,2999,0.05,8547.15,1883.78,UPI
+ORD-11158,2025-07-22,2025-07-23,CUST-1333,Consumer,North,Jaipur,Office Supplies,Printer Paper A4,3,349,0.15,889.95,135.69,UPI
+ORD-11159,2025-07-24,2025-07-30,CUST-1426,Home Office,West,Ahmedabad,Electronics,Bluetooth Speaker,2,2799,0.05,5318.1,796.83,UPI
+ORD-11160,2025-07-24,2025-07-25,CUST-1375,Consumer,East,Bhubaneswar,Office Supplies,Gel Pen Set,5,199,0,995,423.38,Card
+ORD-11161,2025-07-25,2025-07-28,CUST-1046,Consumer,East,Patna,Furniture,Bookshelf,2,4599,0,9198,1322.74,UPI
+ORD-11162,2025-07-26,2025-07-27,CUST-1087,Consumer,North,Chandigarh,Electronics,Mechanical Keyboard,2,3299,0,6598,1103.61,Cash on Delivery
+ORD-11163,2025-07-27,2025-07-29,CUST-1243,Consumer,West,Pune,Electronics,Wireless Earbuds,2,1999,0,3998,854.66,UPI
+ORD-11164,2025-07-27,2025-08-03,CUST-1314,Home Office,North,Chandigarh,Clothing,Hoodie,2,1299,0.2,2078.4,319.2,Cash on Delivery
+ORD-11165,2025-07-27,2025-07-28,CUST-1247,Home Office,South,Chennai,Office Supplies,Whiteboard,1,1199,0.2,959.2,116.24,UPI
+ORD-11166,2025-07-29,2025-08-04,CUST-1231,Consumer,West,Ahmedabad,Office Supplies,Printer Paper A4,1,349,0.1,314.1,25.7,Cash on Delivery
+ORD-11167,2025-07-29,2025-07-30,CUST-1427,Corporate,West,Mumbai,Electronics,Mechanical Keyboard,3,3299,0,9897,1654.18,Cash on Delivery
+ORD-11168,2025-07-30,2025-08-04,CUST-1273,Consumer,East,Kolkata,Office Supplies,Gel Pen Set,1,199,0,199,61.6,Card
+ORD-11169,2025-07-30,2025-08-04,CUST-1231,Consumer,South,Bengaluru,Clothing,Hoodie,1,1299,0,1299,442.12,Card
+ORD-11170,2025-07-31,2025-08-06,CUST-1390,Consumer,North,Lucknow,Clothing,Formal Shirt,2,999,0,1998,696.33,Card
+ORD-11171,2025-07-31,2025-08-07,CUST-1394,Consumer,West,Pune,Furniture,Study Table,1,8499,0.1,7649.1,51.67,Card
+ORD-11172,2025-08-02,2025-08-03,CUST-1273,Home Office,South,Bengaluru,Office Supplies,Whiteboard,1,1199,0,1199,295.5,Card
+ORD-11173,2025-08-02,2025-08-05,CUST-1321,Home Office,East,Patna,Office Supplies,Stapler,1,249,0.05,236.55,52.99,UPI
+ORD-11174,2025-08-03,2025-08-10,CUST-1264,Consumer,South,Chennai,Office Supplies,Printer Paper A4,5,349,0.05,1657.75,406.24,Cash on Delivery
+ORD-11175,2025-08-04,2025-08-05,CUST-1284,Corporate,North,Delhi,Clothing,Running Shoes,1,2999,0.05,2849.05,626.63,Card
+ORD-11176,2025-08-04,2025-08-07,CUST-1175,Consumer,North,Lucknow,Electronics,Power Bank,1,1299,0.1,1169.1,162.36,Card
+ORD-11177,2025-08-04,2025-08-11,CUST-1208,Consumer,North,Chandigarh,Electronics,Smartwatch,2,4499,0.1,8098.2,707.29,Cash on Delivery
+ORD-11178,2025-08-04,2025-08-08,CUST-1181,Corporate,South,Bengaluru,Office Supplies,Desk Organizer,2,599,0,1198,418.44,Cash on Delivery
+ORD-11179,2025-08-05,2025-08-10,CUST-1407,Consumer,West,Mumbai,Furniture,Office Chair,1,6999,0.15,5949.15,-100.68,Net Banking
+ORD-11180,2025-08-05,2025-08-12,CUST-1035,Consumer,South,Chennai,Office Supplies,Whiteboard,1,1199,0.2,959.2,59.26,UPI
+ORD-11181,2025-08-06,2025-08-09,CUST-1217,Home Office,West,Surat,Clothing,Cotton T-Shirt,2,599,0.15,1018.3,269.05,UPI
+ORD-11182,2025-08-06,2025-08-13,CUST-1424,Consumer,South,Kochi,Furniture,Office Chair,5,6999,0.1,31495.5,917.22,Cash on Delivery
+ORD-11183,2025-08-06,2025-08-09,CUST-1350,Consumer,South,Hyderabad,Electronics,Power Bank,2,1299,0.05,2468.1,512.82,UPI
+ORD-11184,2025-08-07,2025-08-14,CUST-1147,Consumer,North,Delhi,Furniture,Office Chair,1,6999,0,6999,840.13,Cash on Delivery
+ORD-11185,2025-08-08,2025-08-15,CUST-1255,Home Office,South,Chennai,Clothing,Formal Shirt,4,999,0.1,3596.4,948.59,UPI
+ORD-11186,2025-08-08,2025-08-12,CUST-1358,Consumer,North,Chandigarh,Office Supplies,Notebook Pack,1,299,0,299,125.1,UPI
+ORD-11187,2025-08-09,2025-08-15,CUST-1115,Corporate,West,Pune,Office Supplies,Notebook Pack,1,299,0.1,269.1,56.32,Card
+ORD-11188,2025-08-09,2025-08-11,CUST-1432,Home Office,South,Bengaluru,Office Supplies,Gel Pen Set,2,199,0.2,318.4,109.17,Cash on Delivery
+ORD-11189,2025-08-10,2025-08-17,CUST-1430,Home Office,West,Pune,Office Supplies,Gel Pen Set,1,199,0.2,159.2,65.42,UPI
+ORD-11190,2025-08-11,2025-08-16,CUST-1145,Consumer,West,Pune,Electronics,Laptop Backpack,2,1499,0.1,2698.2,542.81,Cash on Delivery
+ORD-11191,2025-08-11,2025-08-14,CUST-1111,Consumer,East,Bhubaneswar,Electronics,Wireless Earbuds,3,1999,0,5997,1327.14,Cash on Delivery
+ORD-11192,2025-08-12,2025-08-16,CUST-1375,Corporate,South,Kochi,Clothing,Formal Shirt,1,999,0,999,366.8,Net Banking
+ORD-11193,2025-08-14,2025-08-17,CUST-1412,Corporate,North,Lucknow,Electronics,Bluetooth Speaker,3,2799,0,8397,1640.73,Net Banking
+ORD-11194,2025-08-14,2025-08-18,CUST-1443,Consumer,North,Lucknow,Office Supplies,Desk Organizer,1,599,0.05,569.05,173.85,UPI
+ORD-11195,2025-08-14,2025-08-19,CUST-1364,Corporate,West,Pune,Office Supplies,Gel Pen Set,1,199,0.1,179.1,16.96,Card
+ORD-11196,2025-08-15,2025-08-22,CUST-1427,Corporate,East,Kolkata,Furniture,Study Table,2,8499,0.05,16148.1,926.99,Net Banking
+ORD-11197,2025-08-16,2025-08-22,CUST-1152,Corporate,North,Delhi,Electronics,Smartwatch,2,4499,0.15,7648.3,333.24,Card
+ORD-11198,2025-08-17,2025-08-21,CUST-1154,Consumer,North,Chandigarh,Office Supplies,Notebook Pack,4,299,0,1196,407.17,Net Banking
+ORD-11199,2025-08-17,2025-08-21,CUST-1399,Corporate,North,Chandigarh,Office Supplies,Gel Pen Set,3,199,0.1,537.3,154.78,Net Banking
+ORD-11200,2025-08-17,2025-08-19,CUST-1063,Consumer,West,Ahmedabad,Clothing,Running Shoes,1,2999,0.1,2699.1,449.07,Cash on Delivery
+ORD-11201,2025-08-18,2025-08-22,CUST-1207,Corporate,West,Pune,Furniture,Study Table,1,8499,0,8499,878.94,Card
+ORD-11202,2025-08-18,2025-08-24,CUST-1063,Home Office,North,Jaipur,Clothing,Hoodie,5,1299,0.2,5196.0,751.47,UPI
+ORD-11203,2025-08-18,2025-08-19,CUST-1300,Corporate,East,Patna,Office Supplies,Desk Organizer,3,599,0,1797,612.15,UPI
+ORD-11204,2025-08-19,2025-08-20,CUST-1233,Corporate,West,Surat,Electronics,Bluetooth Speaker,1,2799,0,2799,540.62,UPI
+ORD-11205,2025-08-20,2025-08-25,CUST-1235,Consumer,West,Surat,Furniture,Shoe Rack,1,1899,0,1899,348.28,Card
+ORD-11206,2025-08-20,2025-08-21,CUST-1324,Home Office,East,Bhubaneswar,Office Supplies,Whiteboard,1,1199,0,1199,337.04,Cash on Delivery
+ORD-11207,2025-08-20,2025-08-23,CUST-1416,Home Office,West,Mumbai,Office Supplies,Printer Paper A4,1,349,0,349,81.09,Card
+ORD-11208,2025-08-21,2025-08-23,CUST-1385,Corporate,North,Chandigarh,Electronics,Laptop Backpack,1,1499,0,1499,466.56,Card
+ORD-11209,2025-08-21,2025-08-27,CUST-1204,Consumer,South,Bengaluru,Electronics,Mechanical Keyboard,3,3299,0.15,8412.45,314.11,UPI
+ORD-11210,2025-08-22,2025-08-27,CUST-1099,Consumer,North,Chandigarh,Electronics,Power Bank,2,1299,0,2598,659.23,UPI
+ORD-11211,2025-08-23,2025-08-28,CUST-1299,Consumer,West,Pune,Office Supplies,Printer Paper A4,2,349,0.15,593.3,99.33,Card
+ORD-11212,2025-08-24,2025-08-29,CUST-1171,Home Office,North,Lucknow,Furniture,Study Table,1,8499,0,8499,823.45,Card
+ORD-11213,2025-08-24,2025-08-31,CUST-1403,Corporate,North,Delhi,Clothing,Denim Jeans,1,1499,0.05,1424.05,448.08,Card
+ORD-11214,2025-08-24,2025-08-25,CUST-1190,Corporate,East,Guwahati,Office Supplies,Desk Organizer,4,599,0,2396,741.99,UPI
+ORD-11215,2025-08-25,2025-08-30,CUST-1404,Corporate,South,Chennai,Clothing,Formal Shirt,4,999,0.05,3796.2,1208.13,UPI
+ORD-11216,2025-08-25,2025-08-27,CUST-1084,Consumer,West,Ahmedabad,Clothing,Running Shoes,1,2999,0.15,2549.15,311.78,UPI
+ORD-11217,2025-08-25,2025-08-27,CUST-1118,Corporate,East,Bhubaneswar,Clothing,Running Shoes,2,2999,0,5998,1619.22,Net Banking
+ORD-11218,2025-08-25,2025-08-28,CUST-1121,Corporate,South,Chennai,Electronics,Smartwatch,4,4499,0,17996,3229.82,Card
+ORD-11219,2025-08-25,2025-08-28,CUST-1070,Corporate,West,Pune,Electronics,Laptop Backpack,2,1499,0.05,2848.1,704.51,Card
+ORD-11220,2025-08-26,2025-09-01,CUST-1310,Home Office,South,Bengaluru,Office Supplies,Desk Organizer,5,599,0.1,2695.5,588.1,UPI
+ORD-11221,2025-08-27,2025-09-02,CUST-1066,Consumer,South,Chennai,Furniture,Bean Bag,1,2499,0.15,2124.15,114.87,Card
+ORD-11222,2025-08-27,2025-08-30,CUST-1316,Consumer,South,Kochi,Furniture,Office Chair,1,6999,0.15,5949.15,-65.83,UPI
+ORD-11223,2025-08-27,2025-08-29,CUST-1057,Home Office,East,Kolkata,Office Supplies,Desk Organizer,3,599,0.1,1617.3,404.33,Card
+ORD-11224,2025-08-27,2025-08-29,CUST-1042,Corporate,South,Chennai,Electronics,Smartwatch,1,4499,0.05,4274.05,557.95,Net Banking
+ORD-11225,2025-08-27,2025-09-03,CUST-1313,Consumer,West,Pune,Office Supplies,Gel Pen Set,1,199,0.2,159.2,27.03,Card
+ORD-11226,2025-08-28,2025-09-03,CUST-1134,Corporate,East,Bhubaneswar,Office Supplies,Whiteboard,4,1199,0,4796,1278.04,Card
+ORD-11227,2025-08-29,2025-09-01,CUST-1061,Consumer,South,Bengaluru,Office Supplies,Gel Pen Set,5,199,0.15,845.75,248.87,Cash on Delivery
+ORD-11228,2025-08-29,2025-09-05,CUST-1190,Corporate,East,Guwahati,Electronics,Bluetooth Speaker,3,2799,0.15,7137.45,467.67,Card
+ORD-11229,2025-08-30,2025-08-31,CUST-1134,Consumer,South,Chennai,Clothing,Running Shoes,1,2999,0.1,2699.1,462.43,Card
+ORD-11230,2025-08-30,2025-09-02,CUST-1416,Consumer,West,Surat,Electronics,Power Bank,3,1299,0.05,3702.15,771.24,UPI
+ORD-11231,2025-08-30,2025-09-04,CUST-1034,Consumer,East,Guwahati,Electronics,Laptop Backpack,2,1499,0.05,2848.1,738.14,UPI
+ORD-11232,2025-08-30,2025-09-04,CUST-1220,Corporate,North,Delhi,Clothing,Running Shoes,1,2999,0.15,2549.15,348.9,Card
+ORD-11233,2025-08-31,2025-09-07,CUST-1140,Corporate,East,Bhubaneswar,Office Supplies,Stapler,1,249,0.15,211.65,49.89,Card
+ORD-11234,2025-09-01,2025-09-03,CUST-1217,Consumer,South,Bengaluru,Clothing,Formal Shirt,1,999,0.05,949.05,324.28,UPI
+ORD-11235,2025-09-01,2025-09-02,CUST-1368,Consumer,West,Mumbai,Electronics,Smartwatch,3,4499,0.2,10797.6,-11.54,Card
+ORD-11236,2025-09-02,2025-09-05,CUST-1320,Consumer,West,Pune,Clothing,Hoodie,2,1299,0,2598,864.82,UPI
+ORD-11237,2025-09-03,2025-09-08,CUST-1411,Corporate,East,Kolkata,Electronics,Bluetooth Speaker,1,2799,0,2799,580.25,Card
+ORD-11238,2025-09-03,2025-09-05,CUST-1289,Corporate,West,Mumbai,Office Supplies,Gel Pen Set,1,199,0,199,64.5,UPI
+ORD-11239,2025-09-03,2025-09-06,CUST-1054,Corporate,West,Mumbai,Electronics,Laptop Backpack,1,1499,0,1499,468.35,Card
+ORD-11240,2025-09-03,2025-09-09,CUST-1277,Corporate,South,Chennai,Office Supplies,Notebook Pack,2,299,0.1,538.2,120.76,Card
+ORD-11241,2025-09-04,2025-09-10,CUST-1020,Consumer,North,Jaipur,Electronics,Power Bank,4,1299,0.1,4676.4,713.66,Card
+ORD-11242,2025-09-04,2025-09-06,CUST-1370,Consumer,South,Hyderabad,Clothing,Cotton T-Shirt,1,599,0.15,509.15,118.62,UPI
+ORD-11243,2025-09-04,2025-09-05,CUST-1345,Corporate,South,Kochi,Office Supplies,Desk Organizer,2,599,0,1198,373.44,Card
+ORD-11244,2025-09-04,2025-09-11,CUST-1352,Home Office,South,Kochi,Electronics,Mechanical Keyboard,1,3299,0.15,2804.15,109.66,Net Banking
+ORD-11245,2025-09-05,2025-09-09,CUST-1345,Consumer,South,Hyderabad,Furniture,Study Table,2,8499,0,16998,1677.36,Card
+ORD-11246,2025-09-08,2025-09-09,CUST-1009,Home Office,North,Delhi,Electronics,Smartwatch,5,4499,0.15,19120.75,830.6,UPI
+ORD-11247,2025-09-09,2025-09-15,CUST-1008,Consumer,West,Surat,Furniture,Shoe Rack,1,1899,0,1899,348.4,Net Banking
+ORD-11248,2025-09-09,2025-09-11,CUST-1076,Consumer,South,Bengaluru,Furniture,Bean Bag,2,2499,0.1,4498.2,473.97,Card
+ORD-11249,2025-09-10,2025-09-13,CUST-1382,Consumer,North,Chandigarh,Office Supplies,Printer Paper A4,1,349,0.15,296.65,3.87,Card
+ORD-11250,2025-09-11,2025-09-13,CUST-1123,Consumer,South,Kochi,Furniture,Bean Bag,1,2499,0,2499,517.3,Cash on Delivery
+ORD-11251,2025-09-12,2025-09-14,CUST-1141,Home Office,North,Lucknow,Office Supplies,Gel Pen Set,3,199,0,597,201.06,Cash on Delivery
+ORD-11252,2025-09-12,2025-09-14,CUST-1174,Consumer,East,Bhubaneswar,Office Supplies,Whiteboard,1,1199,0,1199,306.85,UPI
+ORD-11253,2025-09-13,2025-09-17,CUST-1419,Home Office,East,Kolkata,Furniture,Study Table,1,8499,0,8499,841.09,UPI
+ORD-11254,2025-09-13,2025-09-15,CUST-1148,Corporate,West,Pune,Clothing,Cotton T-Shirt,4,599,0.1,2156.4,672.24,Card
+ORD-11255,2025-09-14,2025-09-21,CUST-1153,Consumer,South,Chennai,Furniture,Bean Bag,1,2499,0,2499,521.37,UPI
+ORD-11256,2025-09-14,2025-09-16,CUST-1131,Corporate,East,Patna,Office Supplies,Gel Pen Set,2,199,0,398,155.89,Cash on Delivery
+ORD-11257,2025-09-14,2025-09-19,CUST-1077,Consumer,North,Jaipur,Electronics,Wireless Earbuds,1,1999,0.05,1899.05,327.74,UPI
+ORD-11258,2025-09-15,2025-09-18,CUST-1223,Home Office,East,Kolkata,Clothing,Running Shoes,3,2999,0.05,8547.15,1924.05,UPI
+ORD-11259,2025-09-15,2025-09-20,CUST-1358,Consumer,West,Ahmedabad,Clothing,Formal Shirt,3,999,0,2997,1102.36,UPI
+ORD-11260,2025-09-15,2025-09-16,CUST-1192,Home Office,South,Chennai,Office Supplies,Printer Paper A4,1,349,0.05,331.55,68.91,Card
+ORD-11261,2025-09-15,2025-09-22,CUST-1326,Consumer,South,Kochi,Furniture,Bean Bag,1,2499,0.1,2249.1,241.54,Cash on Delivery
+ORD-11262,2025-09-16,2025-09-19,CUST-1394,Consumer,West,Mumbai,Clothing,Denim Jeans,1,1499,0.05,1424.05,428.03,Card
+ORD-11263,2025-09-17,2025-09-23,CUST-1412,Home Office,West,Ahmedabad,Clothing,Hoodie,3,1299,0.1,3507.3,820.7,UPI
+ORD-11264,2025-09-18,2025-09-21,CUST-1087,Consumer,West,Mumbai,Electronics,Mechanical Keyboard,1,3299,0.15,2804.15,69.96,Card
+ORD-11265,2025-09-18,2025-09-20,CUST-1030,Consumer,West,Mumbai,Clothing,Hoodie,1,1299,0,1299,399.22,UPI
+ORD-11266,2025-09-19,2025-09-21,CUST-1372,Consumer,East,Bhubaneswar,Office Supplies,Stapler,1,249,0,249,85.25,UPI
+ORD-11267,2025-09-19,2025-09-21,CUST-1238,Consumer,South,Hyderabad,Furniture,Bookshelf,1,4599,0,4599,626.28,UPI
+ORD-11268,2025-09-20,2025-09-21,CUST-1401,Consumer,West,Surat,Electronics,Smartwatch,5,4499,0.05,21370.25,2868.68,Cash on Delivery
+ORD-11269,2025-09-21,2025-09-22,CUST-1166,Consumer,West,Surat,Clothing,Formal Shirt,1,999,0,999,331.55,Net Banking
+ORD-11270,2025-09-21,2025-09-27,CUST-1378,Corporate,West,Surat,Furniture,Shoe Rack,1,1899,0.05,1804.05,210.88,Card
+ORD-11271,2025-09-21,2025-09-26,CUST-1188,Consumer,West,Surat,Electronics,Laptop Backpack,3,1499,0,4497,1329.68,UPI
+ORD-11272,2025-09-21,2025-09-26,CUST-1450,Corporate,North,Delhi,Electronics,Bluetooth Speaker,1,2799,0,2799,546.26,Cash on Delivery
+ORD-11273,2025-09-21,2025-09-28,CUST-1053,Consumer,South,Kochi,Furniture,Bookshelf,1,4599,0.15,3909.15,50.4,Cash on Delivery
+ORD-11274,2025-09-22,2025-09-27,CUST-1434,Consumer,West,Ahmedabad,Office Supplies,Gel Pen Set,1,199,0,199,91.44,Net Banking
+ORD-11275,2025-09-22,2025-09-29,CUST-1444,Consumer,East,Bhubaneswar,Clothing,Hoodie,5,1299,0,6495,2162.29,Cash on Delivery
+ORD-11276,2025-09-24,2025-09-29,CUST-1133,Corporate,West,Surat,Electronics,Bluetooth Speaker,1,2799,0.15,2379.15,146.16,UPI
+ORD-11277,2025-09-25,2025-09-28,CUST-1423,Consumer,West,Surat,Clothing,Formal Shirt,2,999,0,1998,682.68,Card
+ORD-11278,2025-09-26,2025-09-28,CUST-1139,Corporate,West,Ahmedabad,Furniture,Study Table,1,8499,0.1,7649.1,57.37,UPI
+ORD-11279,2025-09-26,2025-10-01,CUST-1203,Consumer,North,Chandigarh,Electronics,Wireless Earbuds,1,1999,0,1999,419.76,Cash on Delivery
+ORD-11280,2025-09-26,2025-10-03,CUST-1450,Corporate,North,Delhi,Furniture,Office Chair,1,6999,0.05,6649.05,509.61,UPI
+ORD-11281,2025-09-26,2025-09-27,CUST-1237,Home Office,West,Surat,Electronics,Mechanical Keyboard,2,3299,0,6598,1098.42,Card
+ORD-11282,2025-09-27,2025-10-02,CUST-1315,Consumer,East,Patna,Office Supplies,Printer Paper A4,1,349,0.15,296.65,59.04,UPI
+ORD-11283,2025-09-28,2025-10-05,CUST-1091,Consumer,East,Bhubaneswar,Clothing,Cotton T-Shirt,2,599,0.05,1138.1,387.14,UPI
+ORD-11284,2025-09-28,2025-10-03,CUST-1294,Consumer,South,Kochi,Office Supplies,Stapler,1,249,0.05,236.55,92.15,Card
+ORD-11285,2025-09-28,2025-09-30,CUST-1069,Corporate,West,Mumbai,Office Supplies,Whiteboard,1,1199,0,1199,338.61,Cash on Delivery
+ORD-11286,2025-09-28,2025-10-02,CUST-1210,Consumer,North,Lucknow,Clothing,Hoodie,2,1299,0.1,2338.2,537.97,UPI
+ORD-11287,2025-09-28,2025-10-04,CUST-1226,Home Office,South,Hyderabad,Electronics,Power Bank,3,1299,0.05,3702.15,748.93,Card
+ORD-11288,2025-09-28,2025-10-04,CUST-1157,Consumer,South,Kochi,Office Supplies,Stapler,2,249,0.2,398.4,89.45,Net Banking
+ORD-11289,2025-09-29,2025-10-03,CUST-1102,Home Office,South,Chennai,Clothing,Hoodie,1,1299,0,1299,396.4,UPI
+ORD-11290,2025-09-29,2025-09-30,CUST-1109,Corporate,North,Lucknow,Electronics,Smartwatch,1,4499,0,4499,820.7,Cash on Delivery
+ORD-11291,2025-09-30,2025-10-06,CUST-1425,Consumer,North,Chandigarh,Clothing,Running Shoes,2,2999,0,5998,1606.73,Net Banking
+ORD-11292,2025-09-30,2025-10-02,CUST-1147,Consumer,West,Mumbai,Office Supplies,Whiteboard,1,1199,0,1199,293.96,Card
+ORD-11293,2025-09-30,2025-10-02,CUST-1406,Consumer,East,Patna,Clothing,Cotton T-Shirt,2,599,0.05,1138.1,422.83,Card
+ORD-11294,2025-10-01,2025-10-07,CUST-1321,Corporate,South,Hyderabad,Office Supplies,Printer Paper A4,3,349,0.1,942.3,210.13,Net Banking
+ORD-11295,2025-10-01,2025-10-06,CUST-1432,Consumer,South,Chennai,Office Supplies,Desk Organizer,2,599,0.1,1078.2,276.44,Card
+ORD-11296,2025-10-01,2025-10-05,CUST-1238,Consumer,West,Mumbai,Office Supplies,Printer Paper A4,5,349,0,1745,459.46,UPI
+ORD-11297,2025-10-01,2025-10-02,CUST-1447,Corporate,South,Hyderabad,Clothing,Hoodie,4,1299,0.1,4676.4,1105.59,UPI
+ORD-11298,2025-10-01,2025-10-05,CUST-1202,Corporate,West,Ahmedabad,Clothing,Hoodie,1,1299,0.1,1169.1,240.62,Cash on Delivery
+ORD-11299,2025-10-01,2025-10-08,CUST-1246,Corporate,South,Bengaluru,Electronics,Laptop Backpack,1,1499,0.15,1274.15,213.33,Cash on Delivery
+ORD-11300,2025-10-01,2025-10-04,CUST-1125,Consumer,South,Chennai,Office Supplies,Gel Pen Set,5,199,0.15,845.75,237.73,UPI
+ORD-11301,2025-10-01,2025-10-03,CUST-1450,Corporate,West,Mumbai,Furniture,Shoe Rack,1,1899,0.05,1804.05,257.14,UPI
+ORD-11302,2025-10-01,2025-10-05,CUST-1418,Consumer,East,Bhubaneswar,Clothing,Cotton T-Shirt,1,599,0,599,217.41,Card
+ORD-11303,2025-10-02,2025-10-06,CUST-1056,Corporate,South,Bengaluru,Electronics,Power Bank,1,1299,0,1299,288.2,Card
+ORD-11304,2025-10-02,2025-10-06,CUST-1245,Consumer,North,Lucknow,Office Supplies,Stapler,1,249,0,249,133.6,Net Banking
+ORD-11305,2025-10-02,2025-10-07,CUST-1190,Consumer,West,Pune,Furniture,Office Chair,2,6999,0.15,11898.3,-156.48,Card
+ORD-11306,2025-10-02,2025-10-07,CUST-1212,Consumer,North,Delhi,Electronics,Smartwatch,2,4499,0.2,7198.4,-24.64,Cash on Delivery
+ORD-11307,2025-10-02,2025-10-07,CUST-1086,Consumer,East,Bhubaneswar,Clothing,Running Shoes,3,2999,0.1,8097.3,1449.15,Card
+ORD-11308,2025-10-03,2025-10-08,CUST-1437,Consumer,West,Mumbai,Office Supplies,Printer Paper A4,1,349,0,349,58.08,UPI
+ORD-11309,2025-10-03,2025-10-08,CUST-1355,Home Office,South,Chennai,Furniture,Bean Bag,3,2499,0.2,5997.6,84.2,Net Banking
+ORD-11310,2025-10-03,2025-10-10,CUST-1075,Consumer,East,Patna,Electronics,Bluetooth Speaker,1,2799,0,2799,597.71,Card
+ORD-11311,2025-10-03,2025-10-07,CUST-1059,Corporate,North,Jaipur,Electronics,Smartwatch,3,4499,0,13497,2419.69,Card
+ORD-11312,2025-10-04,2025-10-06,CUST-1316,Consumer,South,Hyderabad,Clothing,Cotton T-Shirt,5,599,0,2995,1206.7,Card
+ORD-11313,2025-10-04,2025-10-06,CUST-1154,Consumer,South,Bengaluru,Office Supplies,Printer Paper A4,1,349,0,349,97.83,Card
+ORD-11314,2025-10-04,2025-10-06,CUST-1234,Corporate,North,Lucknow,Office Supplies,Gel Pen Set,2,199,0.1,358.2,79.28,Net Banking
+ORD-11315,2025-10-05,2025-10-07,CUST-1311,Consumer,West,Ahmedabad,Electronics,Power Bank,1,1299,0.1,1169.1,160.85,Card
+ORD-11316,2025-10-05,2025-10-08,CUST-1401,Home Office,East,Bhubaneswar,Electronics,Laptop Backpack,3,1499,0.1,4047.3,871.93,UPI
+ORD-11317,2025-10-05,2025-10-09,CUST-1040,Consumer,West,Pune,Clothing,Running Shoes,1,2999,0.1,2699.1,469.18,Cash on Delivery
+ORD-11318,2025-10-05,2025-10-11,CUST-1243,Corporate,East,Bhubaneswar,Electronics,Wireless Earbuds,1,1999,0,1999,470.93,Card
+ORD-11319,2025-10-05,2025-10-08,CUST-1140,Consumer,East,Patna,Office Supplies,Stapler,2,249,0.05,473.1,170.86,Cash on Delivery
+ORD-11320,2025-10-05,2025-10-07,CUST-1356,Consumer,South,Bengaluru,Electronics,Power Bank,1,1299,0.2,1039.2,37.98,Cash on Delivery
+ORD-11321,2025-10-06,2025-10-09,CUST-1431,Consumer,West,Ahmedabad,Electronics,Mechanical Keyboard,1,3299,0.1,2969.1,226.87,Cash on Delivery
+ORD-11322,2025-10-06,2025-10-11,CUST-1399,Consumer,North,Delhi,Office Supplies,Gel Pen Set,2,199,0.15,338.3,82.35,Card
+ORD-11323,2025-10-06,2025-10-11,CUST-1188,Consumer,South,Hyderabad,Office Supplies,Gel Pen Set,1,199,0.15,169.15,23.49,Net Banking
+ORD-11324,2025-10-07,2025-10-13,CUST-1405,Corporate,North,Delhi,Furniture,Bean Bag,1,2499,0.15,2124.15,108.93,UPI
+ORD-11325,2025-10-07,2025-10-12,CUST-1009,Home Office,West,Mumbai,Office Supplies,Notebook Pack,4,299,0.15,1016.6,228.35,Card
+ORD-11326,2025-10-07,2025-10-08,CUST-1347,Consumer,West,Mumbai,Clothing,Cotton T-Shirt,1,599,0.2,479.2,120.69,UPI
+ORD-11327,2025-10-07,2025-10-14,CUST-1095,Corporate,South,Kochi,Electronics,Laptop Backpack,1,1499,0.2,1199.2,158.5,Card
+ORD-11328,2025-10-08,2025-10-11,CUST-1156,Consumer,West,Mumbai,Furniture,Bookshelf,4,4599,0.1,16556.4,810.73,UPI
+ORD-11329,2025-10-08,2025-10-10,CUST-1409,Home Office,West,Ahmedabad,Office Supplies,Printer Paper A4,1,349,0,349,101.23,UPI
+ORD-11330,2025-10-09,2025-10-12,CUST-1447,Home Office,South,Hyderabad,Electronics,Wireless Earbuds,1,1999,0,1999,440.58,Card
+ORD-11331,2025-10-09,2025-10-12,CUST-1094,Home Office,North,Jaipur,Clothing,Cotton T-Shirt,2,599,0,1198,475.85,UPI
+ORD-11332,2025-10-09,2025-10-16,CUST-1002,Home Office,South,Chennai,Electronics,Smartwatch,2,4499,0.05,8548.1,1159.3,Card
+ORD-11333,2025-10-10,2025-10-15,CUST-1048,Consumer,West,Pune,Electronics,Wireless Earbuds,1,1999,0.1,1799.1,229.05,Card
+ORD-11334,2025-10-10,2025-10-11,CUST-1176,Consumer,South,Hyderabad,Electronics,Mechanical Keyboard,1,3299,0.05,3134.05,413.8,Card
+ORD-11335,2025-10-10,2025-10-15,CUST-1014,Consumer,South,Chennai,Electronics,Smartwatch,4,4499,0.05,17096.2,2333.42,UPI
+ORD-11336,2025-10-11,2025-10-14,CUST-1443,Consumer,East,Bhubaneswar,Clothing,Formal Shirt,1,999,0.2,799.2,122.09,Card
+ORD-11337,2025-10-11,2025-10-15,CUST-1263,Consumer,East,Bhubaneswar,Office Supplies,Desk Organizer,2,599,0,1198,372.32,UPI
+ORD-11338,2025-10-12,2025-10-17,CUST-1340,Consumer,West,Pune,Clothing,Formal Shirt,1,999,0,999,334.55,Net Banking
+ORD-11339,2025-10-12,2025-10-13,CUST-1207,Corporate,East,Bhubaneswar,Electronics,Mechanical Keyboard,5,3299,0,16495,2767.66,UPI
+ORD-11340,2025-10-12,2025-10-19,CUST-1410,Corporate,North,Jaipur,Office Supplies,Printer Paper A4,1,349,0.05,331.55,98.59,Cash on Delivery
+ORD-11341,2025-10-13,2025-10-17,CUST-1182,Corporate,North,Delhi,Clothing,Hoodie,2,1299,0.1,2338.2,540.55,Card
+ORD-11342,2025-10-13,2025-10-14,CUST-1070,Corporate,East,Kolkata,Clothing,Formal Shirt,1,999,0.05,949.05,338.29,Card
+ORD-11343,2025-10-13,2025-10-17,CUST-1117,Corporate,East,Patna,Furniture,Bookshelf,1,4599,0.05,4369.05,435.0,Net Banking
+ORD-11344,2025-10-13,2025-10-20,CUST-1423,Consumer,West,Pune,Clothing,Denim Jeans,2,1499,0.05,2848.1,838.48,Card
+ORD-11345,2025-10-14,2025-10-20,CUST-1381,Corporate,North,Jaipur,Clothing,Formal Shirt,2,999,0.15,1698.3,408.97,UPI
+ORD-11346,2025-10-14,2025-10-15,CUST-1294,Consumer,South,Hyderabad,Furniture,Bean Bag,3,2499,0,7497,1475.0,Cash on Delivery
+ORD-11347,2025-10-14,2025-10-20,CUST-1157,Corporate,South,Hyderabad,Electronics,Laptop Backpack,3,1499,0.2,3597.6,437.46,UPI
+ORD-11348,2025-10-14,2025-10-21,CUST-1065,Home Office,South,Bengaluru,Clothing,Formal Shirt,1,999,0,999,388.68,Card
+ORD-11349,2025-10-15,2025-10-17,CUST-1323,Corporate,East,Bhubaneswar,Electronics,Power Bank,4,1299,0.1,4676.4,751.2,UPI
+ORD-11350,2025-10-15,2025-10-22,CUST-1123,Consumer,East,Bhubaneswar,Electronics,Laptop Backpack,4,1499,0,5996,1796.36,Card
+ORD-11351,2025-10-15,2025-10-19,CUST-1150,Consumer,South,Bengaluru,Office Supplies,Gel Pen Set,1,199,0,199,113.15,UPI
+ORD-11352,2025-10-15,2025-10-20,CUST-1204,Consumer,South,Bengaluru,Office Supplies,Notebook Pack,2,299,0.1,538.2,126.49,Net Banking
+ORD-11353,2025-10-15,2025-10-19,CUST-1125,Consumer,North,Lucknow,Furniture,Bean Bag,2,2499,0.2,3998.4,69.64,UPI
+ORD-11354,2025-10-16,2025-10-22,CUST-1282,Consumer,West,Surat,Office Supplies,Stapler,1,249,0.1,224.1,73.94,UPI
+ORD-11355,2025-10-16,2025-10-18,CUST-1244,Corporate,East,Patna,Electronics,Wireless Earbuds,1,1999,0.1,1799.1,226.74,UPI
+ORD-11356,2025-10-17,2025-10-18,CUST-1053,Consumer,East,Patna,Office Supplies,Whiteboard,2,1199,0,2398,661.34,Card
+ORD-11357,2025-10-17,2025-10-22,CUST-1176,Consumer,East,Patna,Office Supplies,Desk Organizer,1,599,0,599,159.29,UPI
+ORD-11358,2025-10-17,2025-10-20,CUST-1105,Corporate,North,Chandigarh,Electronics,Wireless Earbuds,2,1999,0.2,3198.4,131.24,Card
+ORD-11359,2025-10-17,2025-10-18,CUST-1193,Corporate,South,Kochi,Office Supplies,Stapler,2,249,0,498,195.17,Card
+ORD-11360,2025-10-18,2025-10-23,CUST-1203,Corporate,South,Kochi,Office Supplies,Notebook Pack,5,299,0.15,1270.75,239.39,UPI
+ORD-11361,2025-10-18,2025-10-21,CUST-1308,Home Office,South,Bengaluru,Electronics,Laptop Backpack,1,1499,0.05,1424.05,329.9,Card
+ORD-11362,2025-10-18,2025-10-21,CUST-1194,Consumer,South,Hyderabad,Electronics,Bluetooth Speaker,4,2799,0.1,10076.4,1071.01,Card
+ORD-11363,2025-10-18,2025-10-20,CUST-1171,Corporate,South,Hyderabad,Office Supplies,Whiteboard,2,1199,0.2,1918.4,160.41,UPI
+ORD-11364,2025-10-19,2025-10-21,CUST-1295,Consumer,West,Pune,Electronics,Power Bank,1,1299,0,1299,288.1,UPI
+ORD-11365,2025-10-19,2025-10-26,CUST-1242,Corporate,North,Delhi,Clothing,Formal Shirt,1,999,0.2,799.2,167.26,Net Banking
+ORD-11366,2025-10-19,2025-10-24,CUST-1428,Consumer,South,Hyderabad,Clothing,Running Shoes,2,2999,0,5998,1598.21,UPI
+ORD-11367,2025-10-19,2025-10-24,CUST-1233,Corporate,North,Jaipur,Electronics,Power Bank,3,1299,0.1,3507.3,579.77,Card
+ORD-11368,2025-10-20,2025-10-21,CUST-1206,Consumer,South,Kochi,Furniture,Bookshelf,2,4599,0,9198,1281.81,Card
+ORD-11369,2025-10-21,2025-10-24,CUST-1085,Corporate,North,Lucknow,Office Supplies,Desk Organizer,1,599,0.05,569.05,121.15,UPI
+ORD-11370,2025-10-21,2025-10-25,CUST-1059,Home Office,North,Chandigarh,Electronics,Mechanical Keyboard,1,3299,0.05,3134.05,386.99,Card
+ORD-11371,2025-10-22,2025-10-24,CUST-1386,Consumer,East,Guwahati,Office Supplies,Desk Organizer,2,599,0,1198,366.16,Cash on Delivery
+ORD-11372,2025-10-22,2025-10-29,CUST-1149,Corporate,West,Ahmedabad,Electronics,Mechanical Keyboard,1,3299,0.15,2804.15,78.95,Card
+ORD-11373,2025-10-23,2025-10-29,CUST-1171,Corporate,West,Pune,Clothing,Running Shoes,2,2999,0,5998,1613.15,Card
+ORD-11374,2025-10-23,2025-10-29,CUST-1074,Consumer,South,Kochi,Office Supplies,Desk Organizer,2,599,0.1,1078.2,251.8,Cash on Delivery
+ORD-11375,2025-10-23,2025-10-30,CUST-1004,Consumer,East,Kolkata,Electronics,Wireless Earbuds,1,1999,0.05,1899.05,298.03,UPI
+ORD-11376,2025-10-25,2025-10-28,CUST-1056,Consumer,North,Jaipur,Electronics,Bluetooth Speaker,1,2799,0.15,2379.15,183.7,Net Banking
+ORD-11377,2025-10-25,2025-10-27,CUST-1283,Home Office,North,Delhi,Office Supplies,Printer Paper A4,1,349,0.15,296.65,63.69,UPI
+ORD-11378,2025-10-25,2025-10-29,CUST-1269,Corporate,South,Chennai,Office Supplies,Gel Pen Set,2,199,0.15,338.3,120.24,UPI
+ORD-11379,2025-10-25,2025-10-31,CUST-1026,Consumer,South,Hyderabad,Office Supplies,Desk Organizer,2,599,0,1198,359.53,Card
+ORD-11380,2025-10-25,2025-11-01,CUST-1186,Corporate,North,Delhi,Electronics,Smartwatch,1,4499,0.15,3824.15,190.29,Cash on Delivery
+ORD-11381,2025-10-26,2025-10-30,CUST-1138,Consumer,West,Pune,Electronics,Bluetooth Speaker,1,2799,0.05,2659.05,397.95,UPI
+ORD-11382,2025-10-26,2025-10-30,CUST-1206,Consumer,South,Kochi,Office Supplies,Gel Pen Set,2,199,0,398,177.07,Cash on Delivery
+ORD-11383,2025-10-26,2025-11-02,CUST-1002,Corporate,West,Ahmedabad,Clothing,Running Shoes,4,2999,0,11996,3214.26,Card
+ORD-11384,2025-10-26,2025-10-31,CUST-1248,Consumer,West,Surat,Electronics,Mechanical Keyboard,2,3299,0,6598,1090.53,Card
+ORD-11385,2025-10-26,2025-11-01,CUST-1039,Corporate,North,Lucknow,Furniture,Study Table,1,8499,0,8499,815.69,UPI
+ORD-11386,2025-10-27,2025-10-28,CUST-1104,Consumer,North,Lucknow,Clothing,Formal Shirt,1,999,0.15,849.15,184.67,Card
+ORD-11387,2025-10-27,2025-11-01,CUST-1280,Consumer,North,Jaipur,Clothing,Formal Shirt,1,999,0.1,899.1,225.95,Net Banking
+ORD-11388,2025-10-28,2025-10-29,CUST-1148,Consumer,East,Patna,Clothing,Denim Jeans,2,1499,0,2998,1061.47,Card
+ORD-11389,2025-10-28,2025-10-29,CUST-1353,Consumer,East,Patna,Office Supplies,Gel Pen Set,3,199,0,597,202.73,UPI
+ORD-11390,2025-10-28,2025-11-01,CUST-1060,Consumer,South,Hyderabad,Furniture,Study Table,1,8499,0.05,8074.05,416.61,UPI
+ORD-11391,2025-10-29,2025-10-31,CUST-1314,Consumer,North,Jaipur,Clothing,Formal Shirt,1,999,0,999,374.06,UPI
+ORD-11392,2025-10-29,2025-10-30,CUST-1373,Corporate,North,Chandigarh,Clothing,Formal Shirt,1,999,0.15,849.15,208.72,Card
+ORD-11393,2025-10-29,2025-11-05,CUST-1238,Corporate,South,Bengaluru,Electronics,Mechanical Keyboard,1,3299,0.05,3134.05,373.46,UPI
+ORD-11394,2025-10-29,2025-10-30,CUST-1420,Home Office,South,Hyderabad,Furniture,Bookshelf,2,4599,0,9198,1260.37,UPI
+ORD-11395,2025-10-30,2025-11-01,CUST-1072,Corporate,North,Chandigarh,Electronics,Wireless Earbuds,2,1999,0,3998,883.93,Cash on Delivery
+ORD-11396,2025-10-30,2025-11-04,CUST-1109,Consumer,South,Chennai,Furniture,Bookshelf,3,4599,0,13797,1893.05,Cash on Delivery
+ORD-11397,2025-10-30,2025-11-04,CUST-1422,Consumer,North,Chandigarh,Office Supplies,Gel Pen Set,1,199,0.05,189.05,80.01,UPI
+ORD-11398,2025-10-30,2025-11-04,CUST-1234,Consumer,South,Bengaluru,Furniture,Bean Bag,1,2499,0.05,2374.05,380.8,Card
+ORD-11399,2025-10-31,2025-11-05,CUST-1160,Home Office,West,Pune,Clothing,Denim Jeans,3,1499,0.1,4047.3,1039.01,UPI
+ORD-11400,2025-10-31,2025-11-03,CUST-1253,Consumer,North,Lucknow,Office Supplies,Desk Organizer,1,599,0,599,220.57,Net Banking
+ORD-11401,2025-11-01,2025-11-02,CUST-1138,Corporate,East,Kolkata,Furniture,Bean Bag,1,2499,0.1,2249.1,245.28,Cash on Delivery
+ORD-11402,2025-11-01,2025-11-06,CUST-1098,Consumer,South,Bengaluru,Electronics,Smartwatch,1,4499,0,4499,776.08,Cash on Delivery
+ORD-11403,2025-11-02,2025-11-08,CUST-1363,Consumer,South,Kochi,Furniture,Shoe Rack,5,1899,0.05,9020.25,1210.7,Net Banking
+ORD-11404,2025-11-02,2025-11-09,CUST-1257,Consumer,East,Bhubaneswar,Office Supplies,Gel Pen Set,1,199,0,199,79.38,UPI
+ORD-11405,2025-11-02,2025-11-08,CUST-1249,Home Office,South,Kochi,Office Supplies,Whiteboard,4,1199,0,4796,1217.01,Net Banking
+ORD-11406,2025-11-02,2025-11-07,CUST-1059,Home Office,South,Hyderabad,Office Supplies,Desk Organizer,3,599,0.1,1617.3,401.48,UPI
+ORD-11407,2025-11-03,2025-11-10,CUST-1369,Consumer,West,Surat,Office Supplies,Gel Pen Set,1,199,0.05,189.05,71.49,UPI
+ORD-11408,2025-11-03,2025-11-07,CUST-1350,Consumer,West,Mumbai,Furniture,Study Table,1,8499,0.1,7649.1,43.96,Cash on Delivery
+ORD-11409,2025-11-04,2025-11-05,CUST-1169,Corporate,North,Delhi,Electronics,Smartwatch,4,4499,0,17996,3224.57,UPI
+ORD-11410,2025-11-04,2025-11-10,CUST-1278,Consumer,North,Chandigarh,Office Supplies,Gel Pen Set,1,199,0,199,90.45,UPI
+ORD-11411,2025-11-04,2025-11-08,CUST-1142,Consumer,North,Lucknow,Clothing,Hoodie,2,1299,0.1,2338.2,585.63,UPI
+ORD-11412,2025-11-04,2025-11-07,CUST-1310,Corporate,West,Surat,Clothing,Hoodie,4,1299,0,5196,1709.51,UPI
+ORD-11413,2025-11-04,2025-11-11,CUST-1077,Corporate,North,Chandigarh,Office Supplies,Desk Organizer,1,599,0.2,479.2,37.13,UPI
+ORD-11414,2025-11-04,2025-11-10,CUST-1389,Consumer,South,Chennai,Furniture,Bean Bag,1,2499,0,2499,498.67,UPI
+ORD-11415,2025-11-05,2025-11-09,CUST-1149,Home Office,South,Hyderabad,Clothing,Denim Jeans,1,1499,0,1499,550.43,Card
+ORD-11416,2025-11-05,2025-11-07,CUST-1223,Home Office,North,Chandigarh,Office Supplies,Stapler,5,249,0.05,1182.75,436.15,Net Banking
+ORD-11417,2025-11-05,2025-11-10,CUST-1293,Consumer,East,Bhubaneswar,Office Supplies,Desk Organizer,2,599,0.2,958.4,117.24,Card
+ORD-11418,2025-11-05,2025-11-10,CUST-1251,Consumer,North,Chandigarh,Electronics,Smartwatch,3,4499,0,13497,2461.07,UPI
+ORD-11419,2025-11-06,2025-11-11,CUST-1363,Consumer,South,Bengaluru,Electronics,Smartwatch,2,4499,0.05,8548.1,1125.61,UPI
+ORD-11420,2025-11-06,2025-11-12,CUST-1338,Home Office,East,Guwahati,Clothing,Formal Shirt,1,999,0,999,382.48,UPI
+ORD-11421,2025-11-06,2025-11-08,CUST-1365,Home Office,West,Mumbai,Electronics,Bluetooth Speaker,1,2799,0.05,2659.05,448.52,UPI
+ORD-11422,2025-11-06,2025-11-13,CUST-1059,Consumer,West,Ahmedabad,Electronics,Mechanical Keyboard,1,3299,0.15,2804.15,62.17,Cash on Delivery
+ORD-11423,2025-11-06,2025-11-08,CUST-1322,Consumer,South,Hyderabad,Electronics,Laptop Backpack,2,1499,0,2998,934.73,Card
+ORD-11424,2025-11-06,2025-11-07,CUST-1361,Home Office,South,Chennai,Furniture,Bookshelf,1,4599,0.2,3679.2,-150.29,Net Banking
+ORD-11425,2025-11-07,2025-11-12,CUST-1085,Consumer,West,Mumbai,Electronics,Bluetooth Speaker,3,2799,0.15,7137.45,502.7,UPI
+ORD-11426,2025-11-07,2025-11-09,CUST-1096,Consumer,South,Bengaluru,Electronics,Bluetooth Speaker,1,2799,0.15,2379.15,190.91,Card
+ORD-11427,2025-11-08,2025-11-14,CUST-1297,Consumer,West,Pune,Office Supplies,Whiteboard,1,1199,0.05,1139.05,278.49,UPI
+ORD-11428,2025-11-08,2025-11-12,CUST-1088,Corporate,West,Ahmedabad,Clothing,Denim Jeans,2,1499,0.05,2848.1,865.22,Net Banking
+ORD-11429,2025-11-08,2025-11-10,CUST-1447,Consumer,East,Patna,Clothing,Hoodie,3,1299,0.05,3702.15,1085.14,Net Banking
+ORD-11430,2025-11-08,2025-11-11,CUST-1334,Corporate,North,Lucknow,Electronics,Smartwatch,1,4499,0.2,3599.2,-1.59,UPI
+ORD-11431,2025-11-08,2025-11-12,CUST-1084,Consumer,West,Surat,Clothing,Denim Jeans,2,1499,0.05,2848.1,896.9,Card
+ORD-11432,2025-11-08,2025-11-09,CUST-1233,Consumer,South,Bengaluru,Office Supplies,Stapler,3,249,0.1,672.3,219.3,UPI
+ORD-11433,2025-11-09,2025-11-14,CUST-1268,Home Office,South,Bengaluru,Electronics,Smartwatch,2,4499,0,8998,1611.93,UPI
+ORD-11434,2025-11-09,2025-11-13,CUST-1243,Corporate,East,Guwahati,Office Supplies,Whiteboard,5,1199,0.15,5095.75,643.38,Card
+ORD-11435,2025-11-10,2025-11-16,CUST-1248,Consumer,North,Jaipur,Electronics,Laptop Backpack,1,1499,0.05,1424.05,391.48,UPI
+ORD-11436,2025-11-10,2025-11-14,CUST-1086,Consumer,South,Chennai,Clothing,Cotton T-Shirt,2,599,0.05,1138.1,403.52,Card
+ORD-11437,2025-11-10,2025-11-17,CUST-1382,Corporate,East,Guwahati,Office Supplies,Printer Paper A4,1,349,0,349,121.4,Card
+ORD-11438,2025-11-11,2025-11-17,CUST-1009,Consumer,West,Surat,Office Supplies,Gel Pen Set,2,199,0.15,338.3,56.52,UPI
+ORD-11439,2025-11-11,2025-11-15,CUST-1208,Consumer,South,Kochi,Clothing,Formal Shirt,1,999,0,999,321.15,Card
+ORD-11440,2025-11-11,2025-11-12,CUST-1056,Consumer,North,Delhi,Clothing,Cotton T-Shirt,3,599,0.2,1437.6,322.33,UPI
+ORD-11441,2025-11-11,2025-11-15,CUST-1310,Consumer,West,Ahmedabad,Clothing,Cotton T-Shirt,1,599,0.05,569.05,189.06,Card
+ORD-11442,2025-11-11,2025-11-17,CUST-1055,Home Office,South,Hyderabad,Clothing,Cotton T-Shirt,1,599,0,599,208.56,Card
+ORD-11443,2025-11-11,2025-11-14,CUST-1033,Corporate,East,Guwahati,Electronics,Bluetooth Speaker,1,2799,0.15,2379.15,119.75,Cash on Delivery
+ORD-11444,2025-11-12,2025-11-17,CUST-1241,Consumer,East,Kolkata,Electronics,Bluetooth Speaker,3,2799,0.1,7557.3,822.63,Card
+ORD-11445,2025-11-12,2025-11-16,CUST-1136,Corporate,East,Kolkata,Office Supplies,Whiteboard,1,1199,0,1199,273.47,Card
+ORD-11446,2025-11-12,2025-11-15,CUST-1408,Consumer,West,Ahmedabad,Clothing,Hoodie,1,1299,0,1299,421.69,UPI
+ORD-11447,2025-11-12,2025-11-13,CUST-1104,Home Office,East,Bhubaneswar,Furniture,Shoe Rack,1,1899,0,1899,376.0,UPI
+ORD-11448,2025-11-12,2025-11-18,CUST-1039,Corporate,West,Pune,Office Supplies,Stapler,1,249,0.1,224.1,61.16,Net Banking
+ORD-11449,2025-11-13,2025-11-18,CUST-1398,Consumer,North,Lucknow,Office Supplies,Printer Paper A4,1,349,0,349,61.42,Net Banking
+ORD-11450,2025-11-13,2025-11-17,CUST-1444,Consumer,West,Surat,Clothing,Hoodie,1,1299,0,1299,464.4,Net Banking
+ORD-11451,2025-11-13,2025-11-18,CUST-1299,Home Office,West,Mumbai,Office Supplies,Notebook Pack,4,299,0,1196,380.59,Cash on Delivery
+ORD-11452,2025-11-14,2025-11-16,CUST-1233,Consumer,North,Delhi,Electronics,Power Bank,4,1299,0.05,4936.2,1041.35,UPI
+ORD-11453,2025-11-15,2025-11-22,CUST-1331,Consumer,East,Bhubaneswar,Clothing,Formal Shirt,3,999,0,2997,1109.76,UPI
+ORD-11454,2025-11-15,2025-11-17,CUST-1320,Home Office,South,Kochi,Clothing,Hoodie,3,1299,0,3897,1263.68,Cash on Delivery
+ORD-11455,2025-11-15,2025-11-20,CUST-1258,Corporate,East,Bhubaneswar,Electronics,Wireless Earbuds,1,1999,0.05,1899.05,348.93,UPI
+ORD-11456,2025-11-16,2025-11-17,CUST-1314,Corporate,South,Chennai,Clothing,Formal Shirt,1,999,0.1,899.1,277.64,UPI
+ORD-11457,2025-11-16,2025-11-21,CUST-1448,Corporate,North,Delhi,Clothing,Cotton T-Shirt,1,599,0,599,260.53,UPI
+ORD-11458,2025-11-17,2025-11-19,CUST-1082,Consumer,North,Chandigarh,Office Supplies,Printer Paper A4,2,349,0,698,180.8,UPI
+ORD-11459,2025-11-17,2025-11-24,CUST-1125,Consumer,West,Mumbai,Furniture,Bookshelf,2,4599,0,9198,1311.59,UPI
+ORD-11460,2025-11-17,2025-11-21,CUST-1105,Corporate,West,Surat,Clothing,Cotton T-Shirt,3,599,0.1,1617.3,470.57,Card
+ORD-11461,2025-11-17,2025-11-23,CUST-1312,Consumer,South,Kochi,Clothing,Cotton T-Shirt,1,599,0,599,277.88,Net Banking
+ORD-11462,2025-11-17,2025-11-22,CUST-1410,Consumer,East,Guwahati,Clothing,Denim Jeans,1,1499,0.05,1424.05,418.84,UPI
+ORD-11463,2025-11-17,2025-11-18,CUST-1295,Consumer,North,Jaipur,Electronics,Power Bank,1,1299,0.05,1234.05,236.11,UPI
+ORD-11464,2025-11-17,2025-11-20,CUST-1330,Consumer,East,Guwahati,Clothing,Hoodie,2,1299,0,2598,857.55,Cash on Delivery
+ORD-11465,2025-11-19,2025-11-24,CUST-1310,Consumer,South,Kochi,Furniture,Bookshelf,5,4599,0.05,21845.25,2092.17,UPI
+ORD-11466,2025-11-19,2025-11-23,CUST-1068,Consumer,North,Delhi,Office Supplies,Printer Paper A4,1,349,0.1,314.1,86.91,Net Banking
+ORD-11467,2025-11-19,2025-11-21,CUST-1318,Corporate,East,Guwahati,Electronics,Laptop Backpack,2,1499,0,2998,895.89,UPI
+ORD-11468,2025-11-20,2025-11-27,CUST-1321,Home Office,North,Delhi,Office Supplies,Whiteboard,1,1199,0,1199,333.85,Net Banking
+ORD-11469,2025-11-20,2025-11-21,CUST-1002,Corporate,North,Chandigarh,Clothing,Running Shoes,2,2999,0.1,5398.2,1008.78,Cash on Delivery
+ORD-11470,2025-11-21,2025-11-24,CUST-1377,Consumer,South,Bengaluru,Office Supplies,Notebook Pack,4,299,0.1,1076.4,257.69,Card
+ORD-11471,2025-11-21,2025-11-26,CUST-1343,Consumer,West,Pune,Office Supplies,Stapler,1,249,0,249,120.6,Card
+ORD-11472,2025-11-21,2025-11-24,CUST-1345,Corporate,North,Delhi,Furniture,Study Table,3,8499,0.05,24222.15,1307.75,Net Banking
+ORD-11473,2025-11-21,2025-11-24,CUST-1131,Consumer,West,Surat,Clothing,Hoodie,4,1299,0.15,4416.6,880.65,Card
+ORD-11474,2025-11-21,2025-11-26,CUST-1288,Corporate,South,Kochi,Furniture,Bookshelf,2,4599,0.05,8738.1,793.01,Card
+ORD-11475,2025-11-22,2025-11-23,CUST-1418,Consumer,South,Chennai,Clothing,Denim Jeans,1,1499,0.1,1349.1,330.12,Net Banking
+ORD-11476,2025-11-22,2025-11-23,CUST-1200,Corporate,West,Surat,Office Supplies,Notebook Pack,2,299,0,598,201.0,Net Banking
+ORD-11477,2025-11-22,2025-11-29,CUST-1179,Consumer,South,Bengaluru,Office Supplies,Stapler,1,249,0.15,211.65,66.64,UPI
+ORD-11478,2025-11-22,2025-11-24,CUST-1328,Corporate,East,Kolkata,Electronics,Smartwatch,2,4499,0,8998,1655.93,Card
+ORD-11479,2025-11-23,2025-11-25,CUST-1355,Consumer,West,Ahmedabad,Electronics,Mechanical Keyboard,4,3299,0.1,11876.4,934.61,UPI
+ORD-11480,2025-11-23,2025-11-26,CUST-1264,Consumer,West,Pune,Electronics,Laptop Backpack,4,1499,0,5996,1760.4,Cash on Delivery
+ORD-11481,2025-11-23,2025-11-30,CUST-1060,Consumer,West,Surat,Clothing,Hoodie,3,1299,0,3897,1286.21,UPI
+ORD-11482,2025-11-23,2025-11-24,CUST-1313,Corporate,South,Kochi,Electronics,Wireless Earbuds,2,1999,0,3998,882.98,Card
+ORD-11483,2025-11-23,2025-11-25,CUST-1121,Corporate,West,Surat,Electronics,Laptop Backpack,1,1499,0.05,1424.05,366.24,Card
+ORD-11484,2025-11-24,2025-11-26,CUST-1419,Consumer,West,Mumbai,Clothing,Cotton T-Shirt,1,599,0,599,252.55,UPI
+ORD-11485,2025-11-24,2025-11-28,CUST-1268,Corporate,North,Delhi,Office Supplies,Desk Organizer,1,599,0.1,539.1,85.5,Card
+ORD-11486,2025-11-25,2025-11-29,CUST-1249,Consumer,West,Mumbai,Furniture,Bean Bag,1,2499,0.2,1999.2,51.73,Card
+ORD-11487,2025-11-25,2025-12-02,CUST-1402,Consumer,South,Bengaluru,Clothing,Cotton T-Shirt,2,599,0,1198,444.89,UPI
+ORD-11488,2025-11-25,2025-11-27,CUST-1328,Consumer,South,Kochi,Electronics,Smartwatch,3,4499,0.1,12147.3,1121.26,Net Banking
+ORD-11489,2025-11-25,2025-12-02,CUST-1439,Consumer,South,Chennai,Clothing,Denim Jeans,5,1499,0.2,5996.0,1053.78,Card
+ORD-11490,2025-11-25,2025-11-30,CUST-1039,Consumer,North,Lucknow,Office Supplies,Desk Organizer,5,599,0.1,2695.5,622.03,Card
+ORD-11491,2025-11-25,2025-11-27,CUST-1324,Corporate,East,Kolkata,Clothing,Cotton T-Shirt,2,599,0.05,1138.1,387.89,Net Banking
+ORD-11492,2025-11-25,2025-11-30,CUST-1350,Consumer,West,Mumbai,Clothing,Running Shoes,1,2999,0.1,2699.1,459.77,Net Banking
+ORD-11493,2025-11-25,2025-11-27,CUST-1252,Corporate,North,Delhi,Furniture,Study Table,1,8499,0.05,8074.05,434.39,UPI
+ORD-11494,2025-11-25,2025-12-01,CUST-1299,Home Office,East,Patna,Office Supplies,Stapler,3,249,0.1,672.3,160.73,Cash on Delivery
+ORD-11495,2025-11-25,2025-11-26,CUST-1031,Consumer,North,Lucknow,Electronics,Laptop Backpack,1,1499,0,1499,454.64,Card
+ORD-11496,2025-11-25,2025-11-29,CUST-1390,Corporate,South,Chennai,Clothing,Formal Shirt,2,999,0.05,1898.1,637.32,Cash on Delivery
+ORD-11497,2025-11-26,2025-11-28,CUST-1308,Corporate,North,Lucknow,Clothing,Hoodie,1,1299,0,1299,417.26,UPI
+ORD-11498,2025-11-26,2025-11-30,CUST-1005,Consumer,South,Kochi,Furniture,Bookshelf,4,4599,0,18396,2611.64,Net Banking
+ORD-11499,2025-11-27,2025-12-04,CUST-1356,Corporate,West,Pune,Electronics,Power Bank,1,1299,0.05,1234.05,272.57,UPI
+ORD-11500,2025-11-28,2025-11-30,CUST-1069,Consumer,East,Guwahati,Office Supplies,Stapler,1,249,0.1,224.1,27.08,Card
+ORD-11501,2025-11-28,2025-12-05,CUST-1302,Consumer,East,Kolkata,Office Supplies,Gel Pen Set,2,199,0,398,132.16,UPI
+ORD-11502,2025-11-28,2025-12-04,CUST-1016,Corporate,East,Guwahati,Office Supplies,Notebook Pack,2,299,0.05,568.1,207.78,UPI
+ORD-11503,2025-11-29,2025-12-01,CUST-1014,Home Office,South,Hyderabad,Electronics,Bluetooth Speaker,1,2799,0.15,2379.15,126.65,UPI
+ORD-11504,2025-11-29,2025-12-03,CUST-1321,Home Office,South,Bengaluru,Office Supplies,Stapler,1,249,0.15,211.65,74.61,Card
+ORD-11505,2025-11-29,2025-12-04,CUST-1447,Consumer,North,Lucknow,Electronics,Bluetooth Speaker,1,2799,0.05,2659.05,372.51,UPI
+ORD-11506,2025-11-30,2025-12-06,CUST-1004,Consumer,North,Jaipur,Electronics,Laptop Backpack,1,1499,0.2,1199.2,132.68,UPI
+ORD-11507,2025-11-30,2025-12-01,CUST-1352,Corporate,South,Hyderabad,Clothing,Denim Jeans,1,1499,0,1499,526.2,UPI
+ORD-11508,2025-11-30,2025-12-04,CUST-1333,Corporate,South,Chennai,Furniture,Shoe Rack,1,1899,0.1,1709.1,155.65,Net Banking
+ORD-11509,2025-11-30,2025-12-01,CUST-1196,Corporate,North,Lucknow,Office Supplies,Notebook Pack,2,299,0.1,538.2,167.74,Net Banking
+ORD-11510,2025-11-30,2025-12-05,CUST-1144,Home Office,South,Kochi,Clothing,Formal Shirt,2,999,0,1998,741.04,UPI
+ORD-11511,2025-11-30,2025-12-04,CUST-1216,Corporate,West,Surat,Electronics,Laptop Backpack,1,1499,0.05,1424.05,355.05,UPI
+ORD-11512,2025-11-30,2025-12-04,CUST-1259,Corporate,West,Surat,Furniture,Bookshelf,2,4599,0.2,7358.4,-332.18,Card
+ORD-11513,2025-11-30,2025-12-04,CUST-1060,Consumer,North,Lucknow,Clothing,Denim Jeans,5,1499,0,7495,2658.61,Card
+ORD-11514,2025-12-01,2025-12-02,CUST-1194,Corporate,North,Chandigarh,Furniture,Study Table,1,8499,0,8499,848.6,UPI
+ORD-11515,2025-12-01,2025-12-02,CUST-1431,Corporate,North,Jaipur,Electronics,Smartwatch,1,4499,0.15,3824.15,161.79,UPI
+ORD-11516,2025-12-01,2025-12-06,CUST-1343,Consumer,South,Chennai,Electronics,Bluetooth Speaker,3,2799,0.05,7977.15,1221.54,UPI
+ORD-11517,2025-12-01,2025-12-06,CUST-1025,Consumer,South,Bengaluru,Furniture,Office Chair,1,6999,0.05,6649.05,506.02,Card
+ORD-11518,2025-12-01,2025-12-06,CUST-1180,Home Office,North,Delhi,Furniture,Shoe Rack,4,1899,0.1,6836.4,619.72,Net Banking
+ORD-11519,2025-12-02,2025-12-08,CUST-1111,Corporate,North,Lucknow,Office Supplies,Stapler,3,249,0.05,709.65,199.75,Card
+ORD-11520,2025-12-02,2025-12-07,CUST-1165,Corporate,East,Bhubaneswar,Electronics,Power Bank,3,1299,0.05,3702.15,777.5,Card
+ORD-11521,2025-12-02,2025-12-07,CUST-1144,Consumer,West,Surat,Clothing,Cotton T-Shirt,2,599,0.05,1138.1,429.35,Cash on Delivery
+ORD-11522,2025-12-02,2025-12-09,CUST-1304,Consumer,East,Patna,Clothing,Denim Jeans,1,1499,0,1499,528.1,Card
+ORD-11523,2025-12-03,2025-12-10,CUST-1332,Consumer,East,Guwahati,Clothing,Running Shoes,4,2999,0.15,10196.6,1353.4,Card
+ORD-11524,2025-12-04,2025-12-11,CUST-1275,Corporate,West,Ahmedabad,Office Supplies,Whiteboard,4,1199,0,4796,1258.68,UPI
+ORD-11525,2025-12-04,2025-12-11,CUST-1001,Corporate,South,Hyderabad,Electronics,Wireless Earbuds,3,1999,0,5997,1296.21,UPI
+ORD-11526,2025-12-04,2025-12-08,CUST-1162,Consumer,West,Ahmedabad,Furniture,Bean Bag,4,2499,0,9996,1987.67,Card
+ORD-11527,2025-12-04,2025-12-05,CUST-1034,Consumer,West,Ahmedabad,Electronics,Laptop Backpack,3,1499,0,4497,1369.73,UPI
+ORD-11528,2025-12-04,2025-12-06,CUST-1306,Consumer,East,Kolkata,Furniture,Office Chair,3,6999,0,20997,2554.26,UPI
+ORD-11529,2025-12-04,2025-12-11,CUST-1284,Corporate,North,Lucknow,Furniture,Bookshelf,5,4599,0.05,21845.25,2083.74,UPI
+ORD-11530,2025-12-05,2025-12-11,CUST-1250,Consumer,South,Chennai,Electronics,Mechanical Keyboard,1,3299,0,3299,534.77,UPI
+ORD-11531,2025-12-05,2025-12-07,CUST-1285,Consumer,South,Chennai,Electronics,Mechanical Keyboard,2,3299,0.1,5938.2,495.1,Cash on Delivery
+ORD-11532,2025-12-05,2025-12-12,CUST-1237,Consumer,South,Hyderabad,Office Supplies,Notebook Pack,3,299,0,897,330.12,Card
+ORD-11533,2025-12-06,2025-12-07,CUST-1423,Consumer,South,Bengaluru,Clothing,Denim Jeans,2,1499,0,2998,1030.71,Card
+ORD-11534,2025-12-06,2025-12-09,CUST-1236,Corporate,West,Pune,Clothing,Formal Shirt,1,999,0.15,849.15,180.2,UPI
+ORD-11535,2025-12-07,2025-12-13,CUST-1352,Corporate,East,Bhubaneswar,Furniture,Office Chair,1,6999,0.2,5599.2,-325.74,UPI
+ORD-11536,2025-12-07,2025-12-09,CUST-1073,Consumer,South,Kochi,Office Supplies,Printer Paper A4,4,349,0.2,1116.8,138.65,UPI
+ORD-11537,2025-12-07,2025-12-09,CUST-1328,Consumer,East,Kolkata,Electronics,Smartwatch,2,4499,0.05,8548.1,1140.29,Card
+ORD-11538,2025-12-08,2025-12-09,CUST-1178,Consumer,South,Kochi,Office Supplies,Printer Paper A4,3,349,0,1047,321.99,Cash on Delivery
+ORD-11539,2025-12-08,2025-12-14,CUST-1419,Home Office,North,Lucknow,Electronics,Smartwatch,2,4499,0,8998,1584.09,Cash on Delivery
+ORD-11540,2025-12-09,2025-12-13,CUST-1118,Consumer,North,Jaipur,Office Supplies,Notebook Pack,2,299,0.05,568.1,159.18,Card
+ORD-11541,2025-12-10,2025-12-14,CUST-1182,Corporate,East,Bhubaneswar,Electronics,Laptop Backpack,1,1499,0.1,1349.1,305.43,Cash on Delivery
+ORD-11542,2025-12-10,2025-12-14,CUST-1130,Consumer,East,Kolkata,Office Supplies,Gel Pen Set,4,199,0,796,327.6,Cash on Delivery
+ORD-11543,2025-12-10,2025-12-15,CUST-1112,Consumer,North,Jaipur,Office Supplies,Printer Paper A4,1,349,0.1,314.1,65.7,Net Banking
+ORD-11544,2025-12-11,2025-12-16,CUST-1322,Corporate,South,Kochi,Clothing,Formal Shirt,1,999,0.2,799.2,174.62,UPI
+ORD-11545,2025-12-11,2025-12-17,CUST-1432,Consumer,South,Hyderabad,Office Supplies,Notebook Pack,4,299,0,1196,398.18,UPI
+ORD-11546,2025-12-11,2025-12-18,CUST-1210,Consumer,North,Delhi,Office Supplies,Desk Organizer,1,599,0,599,200.81,Card
+ORD-11547,2025-12-11,2025-12-12,CUST-1249,Consumer,South,Hyderabad,Office Supplies,Printer Paper A4,1,349,0,349,127.97,Card
+ORD-11548,2025-12-12,2025-12-13,CUST-1303,Home Office,East,Bhubaneswar,Office Supplies,Gel Pen Set,1,199,0.15,169.15,67.14,UPI
+ORD-11549,2025-12-12,2025-12-16,CUST-1239,Consumer,North,Jaipur,Office Supplies,Gel Pen Set,1,199,0.05,189.05,31.47,Net Banking
+ORD-11550,2025-12-13,2025-12-16,CUST-1013,Home Office,West,Pune,Furniture,Bookshelf,1,4599,0.05,4369.05,437.99,Card
+ORD-11551,2025-12-13,2025-12-16,CUST-1223,Consumer,East,Guwahati,Furniture,Shoe Rack,2,1899,0,3798,722.13,Card
+ORD-11552,2025-12-13,2025-12-15,CUST-1135,Consumer,South,Bengaluru,Clothing,Formal Shirt,1,999,0.05,949.05,292.4,UPI
+ORD-11553,2025-12-13,2025-12-18,CUST-1182,Consumer,South,Bengaluru,Clothing,Hoodie,1,1299,0,1299,407.13,Cash on Delivery
+ORD-11554,2025-12-14,2025-12-19,CUST-1346,Home Office,South,Hyderabad,Clothing,Hoodie,2,1299,0,2598,855.15,Net Banking
+ORD-11555,2025-12-14,2025-12-17,CUST-1094,Consumer,North,Jaipur,Office Supplies,Gel Pen Set,3,199,0,597,264.43,Net Banking
+ORD-11556,2025-12-14,2025-12-21,CUST-1157,Corporate,East,Guwahati,Electronics,Laptop Backpack,1,1499,0.1,1349.1,284.01,UPI
+ORD-11557,2025-12-14,2025-12-21,CUST-1284,Consumer,South,Bengaluru,Clothing,Formal Shirt,2,999,0,1998,718.29,UPI
+ORD-11558,2025-12-14,2025-12-15,CUST-1436,Consumer,South,Kochi,Electronics,Laptop Backpack,1,1499,0,1499,447.66,UPI
+ORD-11559,2025-12-15,2025-12-21,CUST-1407,Corporate,North,Jaipur,Electronics,Mechanical Keyboard,3,3299,0.05,9402.15,1207.14,UPI
+ORD-11560,2025-12-15,2025-12-18,CUST-1085,Corporate,West,Pune,Electronics,Smartwatch,4,4499,0.05,17096.2,2285.96,Net Banking
+ORD-11561,2025-12-16,2025-12-19,CUST-1402,Corporate,West,Mumbai,Office Supplies,Notebook Pack,1,299,0.15,254.15,23.72,Card
+ORD-11562,2025-12-16,2025-12-21,CUST-1083,Consumer,West,Surat,Office Supplies,Whiteboard,2,1199,0.1,2158.2,405.02,Cash on Delivery
+ORD-11563,2025-12-16,2025-12-23,CUST-1394,Home Office,West,Pune,Clothing,Hoodie,1,1299,0.15,1104.15,205.32,Card
+ORD-11564,2025-12-16,2025-12-22,CUST-1228,Consumer,West,Ahmedabad,Electronics,Power Bank,3,1299,0.15,3312.45,413.41,Net Banking
+ORD-11565,2025-12-16,2025-12-18,CUST-1432,Consumer,West,Pune,Clothing,Cotton T-Shirt,3,599,0,1797,731.49,Cash on Delivery
+ORD-11566,2025-12-17,2025-12-19,CUST-1161,Corporate,North,Chandigarh,Furniture,Bookshelf,2,4599,0,9198,1307.54,Card
+ORD-11567,2025-12-17,2025-12-18,CUST-1442,Home Office,North,Chandigarh,Clothing,Hoodie,4,1299,0.15,4416.6,876.06,Net Banking
+ORD-11568,2025-12-17,2025-12-22,CUST-1066,Consumer,South,Hyderabad,Electronics,Wireless Earbuds,3,1999,0,5997,1333.36,UPI
+ORD-11569,2025-12-18,2025-12-21,CUST-1431,Consumer,North,Lucknow,Electronics,Smartwatch,3,4499,0.1,12147.3,1121.74,UPI
+ORD-11570,2025-12-18,2025-12-21,CUST-1350,Consumer,South,Bengaluru,Clothing,Cotton T-Shirt,1,599,0.05,569.05,225.4,Cash on Delivery
+ORD-11571,2025-12-18,2025-12-22,CUST-1355,Consumer,South,Kochi,Office Supplies,Notebook Pack,4,299,0,1196,408.15,Card
+ORD-11572,2025-12-20,2025-12-27,CUST-1038,Consumer,West,Ahmedabad,Office Supplies,Stapler,1,249,0,249,121.32,Cash on Delivery
+ORD-11573,2025-12-20,2025-12-23,CUST-1433,Corporate,North,Delhi,Clothing,Running Shoes,1,2999,0.05,2849.05,650.19,Card
+ORD-11574,2025-12-21,2025-12-26,CUST-1249,Consumer,West,Ahmedabad,Clothing,Hoodie,1,1299,0.15,1104.15,246.86,UPI
+ORD-11575,2025-12-21,2025-12-23,CUST-1431,Consumer,North,Lucknow,Furniture,Study Table,1,8499,0.15,7224.15,-280.4,Cash on Delivery
+ORD-11576,2025-12-21,2025-12-22,CUST-1132,Consumer,North,Jaipur,Office Supplies,Desk Organizer,2,599,0.15,1018.3,192.52,Card
+ORD-11577,2025-12-22,2025-12-25,CUST-1428,Corporate,North,Lucknow,Furniture,Study Table,1,8499,0.15,7224.15,-249.79,UPI
+ORD-11578,2025-12-23,2025-12-30,CUST-1283,Consumer,South,Bengaluru,Furniture,Study Table,2,8499,0.2,13598.4,-1080.25,UPI
+ORD-11579,2025-12-23,2025-12-29,CUST-1405,Consumer,West,Ahmedabad,Furniture,Shoe Rack,1,1899,0,1899,302.6,UPI
+ORD-11580,2025-12-23,2025-12-26,CUST-1343,Consumer,South,Bengaluru,Office Supplies,Desk Organizer,1,599,0.05,569.05,136.1,Net Banking
+ORD-11581,2025-12-24,2025-12-28,CUST-1046,Consumer,South,Chennai,Clothing,Running Shoes,1,2999,0,2999,847.7,Card
+ORD-11582,2025-12-24,2025-12-30,CUST-1033,Consumer,West,Pune,Clothing,Denim Jeans,1,1499,0,1499,546.1,UPI
+ORD-11583,2025-12-25,2025-12-28,CUST-1390,Consumer,West,Surat,Office Supplies,Desk Organizer,4,599,0,2396,787.99,Card
+ORD-11584,2025-12-25,2025-12-26,CUST-1266,Home Office,West,Surat,Office Supplies,Stapler,4,249,0.1,896.4,285.09,Card
+ORD-11585,2025-12-26,2025-12-30,CUST-1021,Consumer,West,Surat,Office Supplies,Gel Pen Set,1,199,0,199,43.27,Net Banking
+ORD-11586,2025-12-26,2026-01-01,CUST-1293,Consumer,South,Hyderabad,Office Supplies,Notebook Pack,5,299,0.1,1345.5,354.94,UPI
+ORD-11587,2025-12-26,2025-12-28,CUST-1072,Corporate,South,Hyderabad,Clothing,Denim Jeans,1,1499,0.2,1199.2,183.09,UPI
+ORD-11588,2025-12-26,2026-01-02,CUST-1048,Corporate,North,Delhi,Clothing,Hoodie,1,1299,0,1299,451.61,Net Banking
+ORD-11589,2025-12-26,2025-12-27,CUST-1428,Corporate,North,Jaipur,Office Supplies,Whiteboard,2,1199,0.2,1918.4,173.45,Card
+ORD-11590,2025-12-29,2026-01-03,CUST-1430,Consumer,West,Pune,Clothing,Formal Shirt,3,999,0,2997,1090.94,Net Banking
+ORD-11591,2025-12-29,2026-01-03,CUST-1181,Consumer,North,Delhi,Office Supplies,Gel Pen Set,1,199,0.2,159.2,12.07,Cash on Delivery
+ORD-11592,2025-12-29,2025-12-30,CUST-1325,Corporate,East,Kolkata,Clothing,Running Shoes,1,2999,0,2999,770.23,UPI
+ORD-11593,2025-12-29,2025-12-31,CUST-1055,Corporate,South,Chennai,Furniture,Shoe Rack,1,1899,0.15,1614.15,34.93,UPI
+ORD-11594,2025-12-29,2026-01-05,CUST-1074,Consumer,North,Chandigarh,Electronics,Bluetooth Speaker,2,2799,0.15,4758.3,295.64,UPI
+ORD-11595,2025-12-30,2026-01-06,CUST-1237,Consumer,North,Lucknow,Electronics,Bluetooth Speaker,4,2799,0,11196,2208.03,UPI
+ORD-11596,2025-12-30,2025-12-31,CUST-1448,Consumer,North,Chandigarh,Office Supplies,Printer Paper A4,1,349,0,349,87.04,Net Banking
+ORD-11597,2025-12-30,2026-01-03,CUST-1392,Consumer,South,Bengaluru,Clothing,Formal Shirt,2,999,0.05,1898.1,566.02,Net Banking
+ORD-11598,2025-12-31,2026-01-03,CUST-1193,Consumer,East,Bhubaneswar,Office Supplies,Stapler,1,249,0.1,224.1,64.9,Cash on Delivery
+ORD-11599,2025-12-31,2026-01-03,CUST-1029,Corporate,South,Bengaluru,Clothing,Formal Shirt,1,999,0,999,354.97,UPI
+ORD-11600,2025-12-31,2026-01-07,CUST-1312,Consumer,North,Delhi,Electronics,Smartwatch,4,4499,0,17996,3267.07,Cash on Delivery
